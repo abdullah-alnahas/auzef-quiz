@@ -972,3 +972,119 @@ td {
   .btn, a[href^="#"] { color: #000 !important; text-decoration: underline; }
 }
 
+
+
+/* Course view - concept parity */
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block: var(--space-6) var(--space-5);
+}
+.page-head h1 {
+  font-size: var(--fs-h2);
+  margin: 0;
+}
+.page-head .meta {
+  display: flex;
+  gap: var(--space-4);
+}
+.page-head .pill {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 4px 8px;
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+}
+.course-filter {
+  margin-block: var(--space-5) var(--space-6);
+}
+.course-filter .field-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+}
+.course-filter .search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.course-filter .search input {
+  flex: 1;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: var(--fs-base);
+}
+.course-filter .search .clear {
+  display: none;
+}
+.course-filter .search input:not(:empty) + .clear {
+  display: block;
+}
+.course-filter .search .clear {
+  padding: 6px;
+}
+.scope-section {
+  margin-block: var(--space-5) var(--space-4);
+}
+.scope-section:first-child {
+  margin-top: 0;
+}
+.scope-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+.scope-head h2 {
+  font-size: var(--fs-h3);
+  margin: 0;
+  color: var(--ink);
+}
+.scope-head .count {
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+}
+.exam-grid {
+  display: grid;
+  gap: var(--space-3);
+}
+@media (min-width: 768px) {
+  .exam-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+.exam-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  transition: box-shadow var(--transition-fast);
+}
+.exam-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+.exam-card .name {
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+}
+.exam-card .qcount {
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+  margin-top: var(--space-2);
+}
+.exam-card .badges .pill {
+  margin-right: 4px;
+}
+.exam-actions {
+  margin-top: var(--space-3);
+  display: flex;
+  gap: var(--space-2);
+}
+.empty-note {
+  text-align: center;
+  padding: var(--space-8) var(--space-4);
+  color: var(--ink-soft);
+}
