@@ -264,6 +264,18 @@ export function Quiz({
           </h1>
           <span class="muted"><bdi lang="tr">{exam.course}</bdi></span>
         </div>
+        {exam.sourceUrl ? (
+          <a
+            class="icon-button"
+            href={exam.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t(prefs.lang, "openSource")}
+            title={t(prefs.lang, "openSource")}
+          >
+            ↗
+          </a>
+        ) : null}
         <button
           type="button"
           class="icon-button"

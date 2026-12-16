@@ -50,6 +50,20 @@ test("practice navigator colours correct, wrong and unanswered", async ({ page }
   expect(navigator.violations).toEqual([]);
 });
 
+test("exam header links to the original exam on Lolonolo", async ({ page }) => {
+  const examId = await openFirstExam(page, "practice");
+  const data = await page.evaluate(async (id) => {
+    const response = await fetch(`./data/exams/${id}.json`);
+    return response.json();
+  }, examId);
+  const link = page.getByRole("link", {
+    name: "فتح الامتحان الأصلي على Lolonolo",
+  });
+  await expect(link).toHaveAttribute("href", data.sourceUrl);
+  await expect(link).toHaveAttribute("target", "_blank");
+  await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+});
+
 test("results show every choice with chosen and correct marks", async ({ page }) => {
   await openFirstExam(page, "exam");
   await page.locator(".choice").first().click();
