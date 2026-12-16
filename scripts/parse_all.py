@@ -4,10 +4,12 @@
 Identity comes from the page's own <h1> (most authoritative), falling back to
 the course-list anchor label. Content-identical exams are flagged as duplicates.
 """
+
 import json
 import re
 import sys
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -19,9 +21,15 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config"
 JSONDIR = ROOT / "output/.cache/json"
 
-TYPE_TR = {"vize": "Vize", "final": "Final", "butunleme": "Bütünleme",
-           "yaz-okulu": "Yaz Okulu", "uc-ders": "Üç Ders", "unite": "Ünite",
-           "deneme": "Deneme"}
+TYPE_TR = {
+    "vize": "Vize",
+    "final": "Final",
+    "butunleme": "Bütünleme",
+    "yaz-okulu": "Yaz Okulu",
+    "uc-ders": "Üç Ders",
+    "unite": "Ünite",
+    "deneme": "Deneme",
+}
 
 
 def norm_label(s: str) -> str:
@@ -36,11 +44,8 @@ def question_key(q: dict) -> tuple:
     same correct option, only shuffled. The letter alone would look different,
     so use the correct option's text, not its letter.
     """
-    answer = next((fold(c["text"]) for c in q["choices"]
-                   if c["letter"] == q.get("answer")), None)
-    return (fold(q["stem"]),
-            tuple(sorted(fold(c["text"]) for c in q["choices"])),
-            answer)
+    answer = next((fold(c["text"]) for c in q["choices"] if c["letter"] == q.get("answer")), None)
+    return (fold(q["stem"]), tuple(sorted(fold(c["text"]) for c in q["choices"])), answer)
 
 
 def question_defect(q: dict):
@@ -48,7 +53,7 @@ def question_defect(q: dict):
     letters = [c["letter"] for c in q["choices"]]
     if not (4 <= len(q["choices"]) <= 5):
         return "choice_count"
-    if letters != list("ABCDE"[:len(letters)]):
+    if letters != list("ABCDE"[: len(letters)]):
         # A missing letter means the page collapsed two options onto one line;
         # the text cannot be split without guessing.
         return "option_letters"
@@ -62,8 +67,7 @@ def normalise_numbering(doc: dict) -> list:
     nums = [q["n"] for q in doc["questions"]]
     if nums:
         dup = sum(c - 1 for c in Counter(nums).values() if c > 1)
-        if (nums != list(range(1, len(nums) + 1))
-                and dup <= max(1, len(nums) // 10)):
+        if nums != list(range(1, len(nums) + 1)) and dup <= max(1, len(nums) // 10):
             doc["source_numbers"] = nums
             for i, q in enumerate(doc["questions"], 1):
                 q["n"] = i
@@ -79,19 +83,18 @@ def apply_quality_gate(doc: dict):
     (blocking_reasons, dropped_questions); mutates doc exactly as before.
     """
     nums = normalise_numbering(doc)
-    numbering_ok = bool(nums) and len(nums) == len(set(nums)) \
-        and nums == list(range(1, len(nums) + 1))
+    numbering_ok = (
+        bool(nums) and len(nums) == len(set(nums)) and nums == list(range(1, len(nums) + 1))
+    )
     dropped = []
     if numbering_ok:
         dropped = [q for q in doc["questions"] if question_defect(q)]
         limit = max(1, len(doc["questions"]) // 10)
-        if (dropped and len(dropped) <= limit
-                and len(doc["questions"]) - len(dropped) >= 5):
+        if dropped and len(dropped) <= limit and len(doc["questions"]) - len(dropped) >= 5:
             doc["omitted_questions"] = [
-                {"n": q["n"], "reason": question_defect(q), "stem": q["stem"]}
-                for q in dropped]
-            doc["questions"] = [q for q in doc["questions"]
-                                if question_defect(q) is None]
+                {"n": q["n"], "reason": question_defect(q), "stem": q["stem"]} for q in dropped
+            ]
+            doc["questions"] = [q for q in doc["questions"] if question_defect(q) is None]
             for i, q in enumerate(doc["questions"], 1):
                 q["n"] = i
             doc["question_count"] = len(doc["questions"])
@@ -106,8 +109,10 @@ def apply_quality_gate(doc: dict):
         bad.append("numbering")
     if any(not (4 <= len(q["choices"]) <= 5) for q in doc["questions"]):
         bad.append("choice_count")
-    if any([c["letter"] for c in q["choices"]]
-           != list("ABCDE"[:len(q["choices"])]) for q in doc["questions"]):
+    if any(
+        [c["letter"] for c in q["choices"]] != list("ABCDE"[: len(q["choices"])])
+        for q in doc["questions"]
+    ):
         bad.append("option_letters")
     if any(len(q["stem"]) < 10 for q in doc["questions"]):
         bad.append("short_stem")
@@ -129,8 +134,9 @@ def carry_translations(d: dict, old: dict) -> None:
             continue
         if q["stem"] != o.get("stem"):
             continue
-        if [(c["letter"], c["text"]) for c in q["choices"]] != \
-                [(c.get("letter"), c.get("text")) for c in o.get("choices", [])]:
+        if [(c["letter"], c["text"]) for c in q["choices"]] != [
+            (c.get("letter"), c.get("text")) for c in o.get("choices", [])
+        ]:
             continue
         if o.get("stem_ar"):
             q["stem_ar"] = o["stem_ar"]
@@ -162,12 +168,24 @@ def classify(text: str):
 
 def ascii_fold(s: str) -> str:
     """Lowercase + Turkish-to-ASCII letters, keeping punctuation."""
-    table = str.maketrans({
-        "İ": "i", "I": "i", "ı": "i", "i": "i",
-        "Ş": "s", "ş": "s", "Ğ": "g", "ğ": "g",
-        "Ü": "u", "ü": "u", "Ö": "o", "ö": "o",
-        "Ç": "c", "ç": "c",
-    })
+    table = str.maketrans(
+        {
+            "İ": "i",
+            "I": "i",
+            "ı": "i",
+            "i": "i",
+            "Ş": "s",
+            "ş": "s",
+            "Ğ": "g",
+            "ğ": "g",
+            "Ü": "u",
+            "ü": "u",
+            "Ö": "o",
+            "ö": "o",
+            "Ç": "c",
+            "ç": "c",
+        }
+    )
     return s.translate(table).lower()
 
 
@@ -191,8 +209,7 @@ def is_unit_page(page_title: str) -> bool:
 
 def is_compilation_title(title: str) -> bool:
     """A term-less "Vize Ve Final Soruları" page is a unit study compilation."""
-    return bool(re.search(r"vize\s+ve\s+final", title, re.I)) \
-        and not re.search(r"\d{4}", title)
+    return bool(re.search(r"vize\s+ve\s+final", title, re.I)) and not re.search(r"\d{4}", title)
 
 
 def is_compilation_body(questions: list) -> bool:
@@ -220,7 +237,7 @@ def strip_course(title: str, course: str) -> str:
     t = norm_label(title)
     c = norm_label(course)
     if ascii_fold(t).startswith(ascii_fold(c)):
-        t = t[len(c):].strip(" -–—:")
+        t = t[len(c) :].strip(" -–—:")
     # Titles often append a site suffix after a dash.
     t = re.split(r"\s+[–-]\s+(?:Auzef|AUZEF|Çocuk Gelişimi)", t)[0].strip()
     return t
@@ -248,6 +265,14 @@ def main() -> None:
             continue
         try:
             d = parse(path, e["course"], e["course_slug"], e["label"], e["url"], "tmp")
+            # The page is parsed from cache, not fetched now: keep the original
+            # scrape time (existing JSON) or the cache file's fetch time so a
+            # re-parse never rewrites every canonical file just to bump a clock.
+            d["scraped_at"] = (existing.get(e["url"]) or {}).get(
+                "scraped_at"
+            ) or datetime.fromtimestamp(path.stat().st_mtime).astimezone().isoformat(
+                timespec="seconds"
+            )
             parsed_cache[e["url"]] = d
         except Exception as ex:  # noqa: BLE001
             e["status"] = f"parse_error: {ex}"
@@ -262,23 +287,38 @@ def main() -> None:
         explicit_mock = bool(e.get("mock"))
         explicit_unit = e.get("type") == "unite" or e.get("reason") == "unit"
         if is_mock_page(d["page_title"]) and not explicit_mock:
-            e.update({"status": "skipped_quality", "quality_reason": "mock_page",
-                      "page_title": d["page_title"],
-                      "question_count": d["question_count"]})
+            e.update(
+                {
+                    "status": "skipped_quality",
+                    "quality_reason": "mock_page",
+                    "page_title": d["page_title"],
+                    "question_count": d["question_count"],
+                }
+            )
             out.append(e)
             continue
         if is_unit_page(d["page_title"]) and not explicit_unit:
-            e.update({"status": "skipped_quality", "quality_reason": "unit_page",
-                      "page_title": d["page_title"],
-                      "question_count": d["question_count"]})
+            e.update(
+                {
+                    "status": "skipped_quality",
+                    "quality_reason": "unit_page",
+                    "page_title": d["page_title"],
+                    "question_count": d["question_count"],
+                }
+            )
             out.append(e)
             continue
-        if is_other_programme(d["page_title"], e["course_slug"]) \
-                and not (explicit_mock or explicit_unit):
-            e.update({"status": "skipped_quality",
-                      "quality_reason": "other_programme",
-                      "page_title": d["page_title"],
-                      "question_count": d["question_count"]})
+        if is_other_programme(d["page_title"], e["course_slug"]) and not (
+            explicit_mock or explicit_unit
+        ):
+            e.update(
+                {
+                    "status": "skipped_quality",
+                    "quality_reason": "other_programme",
+                    "page_title": d["page_title"],
+                    "question_count": d["question_count"],
+                }
+            )
             out.append(e)
             continue
         ttype = classify(title) or classify(e["label"]) or e["type"]
@@ -293,33 +333,51 @@ def main() -> None:
         # A term-less page with dozens of questions is a unit question bank,
         # not one sitting (e.g. "Final Soruları-1" with 91 questions).
         if not (explicit_mock or explicit_unit) and d["question_count"] > 60 and tper == "unknown":
-            e.update({"status": "skipped_quality", "quality_reason": "compilation",
-                      "page_title": d["page_title"],
-                      "question_count": d["question_count"]})
+            e.update(
+                {
+                    "status": "skipped_quality",
+                    "quality_reason": "compilation",
+                    "page_title": d["page_title"],
+                    "question_count": d["question_count"],
+                }
+            )
             out.append(e)
             continue
         if not (explicit_mock or explicit_unit) and is_compilation_title(title):
-            e.update({"status": "skipped_quality", "quality_reason": "compilation",
-                      "page_title": d["page_title"],
-                      "question_count": d["question_count"]})
+            e.update(
+                {
+                    "status": "skipped_quality",
+                    "quality_reason": "compilation",
+                    "page_title": d["page_title"],
+                    "question_count": d["question_count"],
+                }
+            )
             out.append(e)
             continue
         # Mock/unit sets keep their own label ("2021 Vize Deneme Sınavı",
         # "Ünite-1"). Real exams keep the normalised term form.
         if explicit_mock or ttype == "unite":
-            display = norm_label(strip_course(d["page_title"], e["course"])) \
-                or norm_label(e["label"])
+            display = norm_label(strip_course(d["page_title"], e["course"])) or norm_label(
+                e["label"]
+            )
             slug = slugify_label(display)
         else:
             tname = f"{TYPE_TR.get(ttype, ttype.title())} Soruları"
             display = tname if tper == "unknown" else f"{tper} {tname}"
             slug = f"{ttype}-{tper}" if ttype != "unknown" else "exam"
-        e.update({"label": display, "type": ttype, "period": tper,
-                  "slug": slug, "page_title": d["page_title"],
-                  "mock": bool(explicit_mock or is_mock_page(d["page_title"])),
-                  "question_count": d["question_count"],
-                  "answer_source": d["answer_source"],
-                  "status": "parsed"})
+        e.update(
+            {
+                "label": display,
+                "type": ttype,
+                "period": tper,
+                "slug": slug,
+                "page_title": d["page_title"],
+                "mock": bool(explicit_mock or is_mock_page(d["page_title"])),
+                "question_count": d["question_count"],
+                "answer_source": d["answer_source"],
+                "status": "parsed",
+            }
+        )
         out.append(e)
 
     # Unique slugs per course; duplicate content detection.
@@ -383,15 +441,15 @@ def main() -> None:
             carry_translations(d, existing[e["url"]])
         JSONDIR.mkdir(parents=True, exist_ok=True)
         (JSONDIR / f"{e['course_slug']}__{e['slug']}.json").write_text(
-            json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
         final.append(e)
 
     # A skipped page can share (course, type, period) with a real exam, e.g.
     # "Anatomi 2020 Vize" (TDS) next to "Anatomi 2020 Vize". Slugs are only
     # allocated for parsed exams, so give the skipped twin a distinct one:
     # identity stays unambiguous and it can never claim the real exam's JSON.
-    used = {(e["course_slug"], e["slug"]) for e in final
-            if e.get("status") == "parsed"}
+    used = {(e["course_slug"], e["slug"]) for e in final if e.get("status") == "parsed"}
     for e in final:
         if e.get("status") != "skipped_quality":
             continue
@@ -406,11 +464,12 @@ def main() -> None:
         used.add((e["course_slug"], e["slug"]))
 
     (CONFIG / "exams.json").write_text(
-        json.dumps({"exams": final, "skipped": data["skipped"]},
-                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        json.dumps({"exams": final, "skipped": data["skipped"]}, ensure_ascii=False, indent=2)
+        + "\n",
+        encoding="utf-8",
+    )
 
-    keep = {f"{e['course_slug']}__{e['slug']}.json" for e in final
-            if e.get("status") == "parsed"}
+    keep = {f"{e['course_slug']}__{e['slug']}.json" for e in final if e.get("status") == "parsed"}
     for f in JSONDIR.glob("*__*.json"):
         if f.name not in keep:
             f.unlink()

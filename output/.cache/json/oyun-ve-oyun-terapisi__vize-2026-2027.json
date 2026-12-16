@@ -1,0 +1,919 @@
+{
+  "course": "OYUN VE OYUN TERAPİSİ",
+  "course_slug": "oyun-ve-oyun-terapisi",
+  "exam": "2026-2027 Vize Soruları",
+  "exam_slug": "vize-2026-2027",
+  "page_title": "Oyun ve Oyun Terapisi 2026-2027 Vize Soruları",
+  "source_url": "https://lolonolo.com/2026/11/21/oyun-ve-oyun-terapisi-2026-2027-vize-sorulari/",
+  "scraped_at": "2026-12-16T17:21:52+03:00",
+  "answer_source": "markup",
+  "question_count": 25,
+  "questions": [
+    {
+      "n": 1,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapilerinde aile çocuğa dair en önemli bilgi kaynağı olarak görülmekte ve aileyi sürece dahil etmek oldukça önemsenmektedir.\nBuna göre aşağıdakilerden hangisi oyun terapisinde aileyi sürece dahil etmenin amaçlarından biri değildir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Ebeveynin var olan soru işaretlerine terapistin rehberlik etmesi",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Terapistin ebeveyne gerekli olan durumlarda bilgi ve beceri öğretmesi",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Ebeveynin sürece dair endişelerinin terapist tarafından anlaşılması ve giderilmesi",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Terapistin ebeveyne de terapi hizmeti vermesi",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Ebeveynlerin daha iyi bir anne/baba olma istekleri ve motivasyonlarının terapist tarafından desteklenmesi",
+          "images": []
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 2,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisinin temel varsayımı aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Oyun, çocuğun bilinçdışı süreçlerini doğal biçimde dışa vurmasını sağlar.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Oyun yalnızca gelişimsel bir etkinliktir, terapötik işlevi yoktur.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Çocuklar duygularını yalnızca sözel iletişimle ifade edebilir.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Çocuğun duygusal gelişimi oyunla ilişkisizdir.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Terapist, oyun sürecini bilişsel yönden analiz etmelidir.",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 3,
+      "type": "multiple_choice_text",
+      "stem": "Aşağıdakilerden hangisi oyun terapisinde süpervizyonun temel amaçlarından biridir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Çocuğun tanı sürecini tamamlamak",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Yeni oyun teknikleri geliştirmek",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Terapötik sınır ihlallerini önlemek ve profesyonel gelişimi desteklemek",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Ebeveyn-çocuk çatışmalarını çözmek",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Terapistin kişisel süreçlerini paylaşması",
+          "images": []
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 4,
+      "type": "multiple_choice_text",
+      "stem": "Lolonolo Ek Soru : Piaget’ye göre çocuğun muzu telefon, sopayı at yerine kullanması gibi nesneleri başka bir şeyi temsil edecek biçimde kullandığı oyun türü aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Alıştırma oyunu",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Sembolik oyun",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Kurallı oyun",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Paralel oyun",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Seyirci oyunu",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 5,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapistinin “koşulsuz kabul” tutumunun çocuğa verdiği mesaj aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Oyun kurallarına uyduğun sürece kabul edilirsin.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Yalnızca iyi davrandığında seni kabul ederim.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Davranışlarını değil, seni olduğun gibi kabul ediyorum.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Kural ihlali yaptığında seni düzeltirim.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Duygularını anlamam ama seni gözlemlerim.",
+          "images": []
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 6,
+      "type": "multiple_choice_text",
+      "stem": "Schiller ve Spencer’ın “Fazla Enerji Kuramı”na göre oyunun temel işlevi aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Sosyal etkileşimi artırmak",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Artan enerjinin dengelenmesi ve boşaltılması",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Zihinsel gelişimi hızlandırmak",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Bireyin toplumsal kuralları öğrenmesini sağlamak",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Duygusal regülasyon becerilerini geliştirmek",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 7,
+      "type": "multiple_choice_text",
+      "stem": "Aşağıdaki durumlardan hangisi terapötik ittifakın (işbirliğinin) zayıfladığını gösterir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Çocuğun terapisti oyuna dahil etmek istememesi",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Çocuğun önceki travmatik oyun temalarını sürdürmesi",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Çocuğun oyun sırasında terapisti rolüne dahil etmesi",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Terapistin çocuğun duygularını yargılayıcı biçimde açıklaması",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Çocuğun terapi ortamında sınırları test etmeye başlaması",
+          "images": []
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 8,
+      "type": "multiple_choice_text",
+      "stem": "Lolonolo Ek Soru : Parten’in sosyal oyun sınıflamasında çocukların yan yana, benzer oyuncaklarla oynadığı ancak birbirleriyle etkileşime girmediği oyun türü aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Tek başına oyun",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Paralel oyun",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "İşbirlikçi oyun",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Seyirci oyunu",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Sembolik oyun",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 9,
+      "type": "multiple_choice_text",
+      "stem": "Lolonolo Ek Soru : Landreth’in sınır koyma için önerdiği ACT modelinde ilk adım olan “A” (Acknowledge) harfi aşağıdakilerden hangisini ifade eder?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Çocuğun duygusunu veya isteğini kabul edip yansıtma",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Sınırı net biçimde söyleme",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Uygun alternatifler sunma",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Çocuğu cezalandırma",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Seansı sonlandırma",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 10,
+      "type": "multiple_choice_text",
+      "stem": "“Oyun, çocuğun dünyayı dönüştürme gücünü deneyimlediği ilk alandır; burada güç, kontrol ve yaratıcılık bir aradadır.”\nBu ifade oyunun hangi iki işlevinin terapötik açıdan bütünleştiğini gösterir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Sosyal öğrenme ve davranışsal gözlem",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "İçe dönüklük ve soyutlama",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Katarsis ve bilişsel yapılandırma",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Modelleme ve yönlendirme",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Kişisel güçlenme ve duygusal regülasyon",
+          "images": []
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "n": 11,
+      "type": "multiple_choice_text",
+      "stem": "Psikanalitik oyun terapisinde “karşı aktarım” (countertransference) terapist açısından hangi riski barındırır?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Terapötik ilişkinin güçlenmesini desteklemesi",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Terapistin içgörüsünü geliştirmesi",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Terapistin kendi çözülmemiş duygularını çocuğa yansıtması",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Çocuğun bilinçdışı materyaline ulaşmayı kolaylaştırması",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Çocuğun oyun içindeki direncini azaltması",
+          "images": []
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 12,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisinde terapötik sürecin merkezinde yer alan en temel unsur aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Kullanılan oyuncak çeşitliliği",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Terapötik ortamın fiziksel düzeni",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Ebeveyn katılım düzeyi",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Seans süresinin uzunluğu",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Terapist ile çocuk arasındaki ilişki",
+          "images": []
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "n": 13,
+      "type": "multiple_choice_text",
+      "stem": "Ebeveyn önce bir yastıkla başlayarak çocuğun üstünde durmasına yardım eder. Dengesini sağlayınca yastıklar ekler. Dengeyi sağlayınca ebeveyn ellerini çeker bununla birlikte çocuk da tek başına dengede kalmayı deneyimler. En sonunda da ebeveynin kollarına ya da aşağıya zıplar.\nYukarıda Theraplay yaklaşımı ile ilgili oyun örneği verilmiştir. Bu oyun Theraplay’ın hangi boyutuna aittir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Yapı",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Mücadele",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "İlgi",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Besleme",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Bağlılık",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 14,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisi odasının fiziksel standartlarını planlayan bir çocuk gelişimi uzmanının, odanın boyutları ve iç düzenlemesiyle ilgili aşağıdakilerden hangisine dikkat etmesi en doğrudur?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Oda çok büyük olmamalı, ancak çocuğun rahat hareket edebileceği genişlikte olmalı; mobilyalar ve raflar çocuğun boyuna ve erişimine uygun seçilmelidir.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Oda çocukların geniş hareket alanına sahip olması için mümkün olduğunca büyük seçilmeli, yetişkin boyutunda mobilyalar kullanılmalıdır.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Dış seslerin odaya girmesi çocuğun gerçek dünya ile bağ kurmasını kolaylaştıracağı için odada ses yalıtımı yapılmamalıdır.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Odadaki öngörülebilirliği azaltarak yaratıcılığı artırmak amacıyla malzemelerin yerleri her seanstan sonra düzenli olarak değiştirilmelidir.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Çocuğun dikkatini çekmek amacıyla odanın duvarlarında koyu renkler tercih edilmeli ve yoğun, parlak ışıklar kullanılmalıdır.",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 15,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisinde materyal seçiminin terapötik işlevi düşünüldüğünde, aşağıdakilerden ifadelerden hangisi en doğru açıklamadır?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Oyuncakların sembolik anlamları çocuğa açıklanmalıdır.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Materyaller çocuğun yaşına ve gelişim düzeyine göre yönlendirici biçimde sınırlandırılmalıdır.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Materyaller, çocuğun iç dünyasını sembolik olarak dışa vurmasına olanak sağlayacak çeşitlilikte ve tarafsızlıkta olmalıdır.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Oyun materyali seçimi terapistin kişisel tercihine bağlıdır.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Her oyuncak belirli bir davranışı öğretmek amacıyla seçilmelidir.",
+          "images": []
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 16,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisi, çocukların kendilerini ifade etmelerine, duygusal sorunlarını işlemelerine ve gelişimsel becerilerini desteklemelerine olanak tanıyan yapılandırılmış bir terapi yöntemidir. Bu sürecin merkezinde, çocuğun duygu ve düşüncelerini sembolik yollarla ortaya koymasına yardımcı olan terapi malzemeleri yer alır. Bu bağlamda, terapi malzemelerinin seçiminde dikkat alınması gereken ilkeler yer almaktadır.\nAşağıdakilerden hangisi terapötik oyun materyali seçiminde dikkate alınması gereken bir etik ilkedir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Tek cinsiyeti temsil eden oyuncakları tercih etmek",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Oyuncakların terapistin tercihine göre seçilmesi",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Karmaşık teknolojik oyuncaklara ağırlık vermek",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Kültürel çeşitliliği yansıtan materyaller bulundurmak",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Duygusal ifadeyi sınırlayan materyalleri seçmek",
+          "images": []
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 17,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisi seansında 6 yaşındaki Can, sürekli olarak oyuncak rafından plastik kılıçları, ejderha ve süper kahraman figürlerini seçmekte ve bu figürlerle savaş sahneleri canlandırmaktadır. Landreth tarafından yapılan sınıflandırmaya göre Can’ın seçtiği bu oyuncaklar hangi kategoride yer alır? (Not: Landreth sınıflandırmasında kılıç ve saldırgan figürler genellikle saldırganlığı dışa vurma (salıverme) oyuncakları arasında sayıldığı için soru itiraza açık olabilir; resmî cevap anahtarında E işaretlenmiştir.)",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Bilişsel ve inşa etmeye yönelik materyaller",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "İfade edici oyuncaklar",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Yapılandırılmamış duyusal malzemeler",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Gerçek yaşamla ilgili oyuncaklar",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Kontrol edici oyuncaklar",
+          "images": []
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "n": 18,
+      "type": "multiple_choice_text",
+      "stem": "“Bu kukla diğerine vuruyor, galiba çok sinirlenmiş.” ifadesi terapistin hangi becerisini gösterir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Empatik yansıtma",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Sınır koyma",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Modelleme",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Gözlemsel analiz",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Davranışsal yönlendirme",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 19,
+      "type": "multiple_choice_text",
+      "stem": "Lolonolo Ek Soru : Jung’un analitik psikolojisinden etkilenerek 1950’lerde “kum oyunu terapisini” geliştiren terapist aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Virginia Axline",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Dora Kalff",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Garry Landreth",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Albert Bandura",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Erik Erikson",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 20,
+      "type": "multiple_choice_text",
+      "stem": "Lolonolo Ek Soru : Carl Rogers’ın yaklaşımından etkilenerek çocuk merkezli (yönlendirici olmayan) oyun terapisini geliştiren ve sekiz temel ilkesiyle tanınan terapist aşağıdakilerden hangisidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Virginia Axline",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Melanie Klein",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Anna Freud",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Dora Kalff",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Jean Piaget",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 21,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisi, çocuk gelişiminin hangi temel ilkesine dayanır?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Duygusal gelişim, oyun deneyimleriyle paralel ilerler.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Gelişim sürecinde oyun terapisi gereksizdir.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Oyun yalnızca eğlence işlevi görür.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Oyun çocukta bilişsel gerilemeye neden olur.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Oyun terapisi yalnızca travma sonrası kullanılabilir.",
+          "images": []
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 22,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisinde Freud’un “tekrarlama zorlantısı (repetition compulsion)” kavramı ile Piaget’nin “asimilasyon” kavramı birlikte düşünüldüğünde, aşağıdakilerden hangisi bu iki kavramın ortak yönünü en doğru biçimde açıklar?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Oyun, davranışsal pekiştirmeyle öğrenilen bir süreçtir.",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Her ikisi de oyunu bilişsel gelişimin bir sonucu olarak görür.",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Oyun, dışsal kontrolü artıran bir etkinliktir.",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Oyun, yalnızca sosyal öğrenmenin gerçekleştiği bir ortamdır.",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Oyun, geçmiş deneyimlerin yeniden işlenmesi ve içsel dengenin kurulması için bir araçtır.",
+          "images": []
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "n": 23,
+      "type": "multiple_choice_text",
+      "stem": "I. Duvarı boyamayı seçersen bugün boyalarınla oynamamayı seçmiş olursun.\nII. Duvarı boyamak istediğini biliyorum.\nIII. Dilersen kağıtları boyayabilirsin.\nIV. Duvar boyamak için değil.\nDuvarı boyamak isteyen bir çocuğa sınır koymak isteyen bir ebeveyn yukarıdaki cümleleri hangi sırayla söylemelidir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "II-I-III-IV",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "II-IV-III-I",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "I-II-IV-III",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "I-IV-III-II",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "III-I-II-IV",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 24,
+      "type": "multiple_choice_text",
+      "stem": "Kum tepsisi terapisinde çocuğun oluşturduğu sahneler genellikle hangi psikolojik süreç hakkında bilgi verir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Sosyal statü farkındalığı",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Dışsal motivasyon",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Motor beceri yeterliliği",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Bilinçdışı çatışmalar ve içsel temsiller",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Bilişsel gelişim düzeyi",
+          "images": []
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 25,
+      "type": "multiple_choice_text",
+      "stem": "Oyun terapisinde uygun malzeme seçimi, terapötik sürecin niteliğini doğrudan etkileyerek çocuğun kendini güvende hissetmesini ve terapiye aktif katılımını kolaylaştırır.\nAşağıdakilerden hangisi, oyun terapisi materyallerinin seçimiyle ilgili temel ilkelerle çelişen bir uygulama olarak değerlendirilir?",
+      "stem_images": [],
+      "tables": [],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Boşanma yaşamış bir çocuk için ev içi eşyalardan oluşan figürlerin oyunda kullanılmasını sağlamak",
+          "images": []
+        },
+        {
+          "letter": "B",
+          "text": "Çocuğun dikkatini sürekli canlı tutmak amacıyla terapi odasına 150’den fazla farklı oyuncak ve materyalin yerleştirilmesi",
+          "images": []
+        },
+        {
+          "letter": "C",
+          "text": "Malzeme seçiminde, çocuğun gelişim düzeyine uygunluk kadar kültürel arka planının da göz önünde bulundurulması",
+          "images": []
+        },
+        {
+          "letter": "D",
+          "text": "Malzemelerin sade, tehditkâr olmayan ve yaratıcı kullanıma açık olacak şekilde tasarlanmış olması",
+          "images": []
+        },
+        {
+          "letter": "E",
+          "text": "Terapi odasında, hem sembolik hem de yapılandırılmamış oyuncaklara yer vererek çocuğun serbest ifadesini teşvik etmek",
+          "images": []
+        }
+      ],
+      "answer": "B"
+    }
+  ],
+  "_debug": {
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "wrappers": 1
+  },
+  "content_hash": "87e68ae495e2718c62741719d5839b37ebee47dd668c643d76e71c2120e32a24"
+}
