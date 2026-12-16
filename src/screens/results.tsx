@@ -97,6 +97,20 @@ export function Results({
     return true;
   });
 
+  // Build summary badge for a review item
+  const summaryBadge = (question: Exam["questions"][number], chosen: string | undefined) => {
+    if (question.answer === null) {
+      return <Badge tone="neutral">{t(prefs.lang, "unknownKey")}</Badge>;
+    }
+    if (chosen === question.answer) {
+      return <Badge tone="ok">{t(prefs.lang, "correct")}</Badge>;
+    }
+    if (chosen) {
+      return <Badge tone="bad">{t(prefs.lang, "incorrect")}</Badge>;
+    }
+    return <Badge tone="warn">{t(prefs.lang, "unanswered")}</Badge>;
+  };
+
   return (
     <div class="stack">
       <button
@@ -201,72 +215,63 @@ export function Results({
       <ol class="review-list">
         {shown.map((question) => {
           const chosen = attempt.answers[question.id];
-          const correct = question.answer;
           return (
-            <li key={question.id} class="review-item">
-              <div class="review-head">
-                <strong>
-                  {t(prefs.lang, "question")} {question.number}
-                </strong>
-                {question.answer === null ? (
-                  <Badge tone="neutral">{t(prefs.lang, "unknownKey")}</Badge>
-                ) : chosen === correct ? (
-                  <Badge tone="ok">{t(prefs.lang, "correct")}</Badge>
-                ) : chosen ? (
-                  <Badge tone="bad">{t(prefs.lang, "incorrect")}</Badge>
-                ) : (
-                  <Badge tone="warn">{t(prefs.lang, "unanswered")}</Badge>
+            <details key={question.id} class="review-item" open>
+              <summary>
+                <span class="rnum">{t(prefs.lang, "question")} {question.number}</span>
+                {summaryBadge(question, chosen)}
+              </summary>
+              <div class="rbody">
+                {question.sourceExam && (
+                  <p class="muted small"><bdi lang="tr">{question.sourceExam}</bdi></p>
                 )}
-              </div>
-              {question.sourceExam && (
-                <p class="muted small"><bdi lang="tr">{question.sourceExam}</bdi></p>
-              )}
-              <RichTextView
-                className="review-tr"
-                content={question.turkish}
-                lang="tr"
-                dir="ltr"
-              />
-              {prefs.showArabic && question.arabic && (
                 <RichTextView
-                  className="review-ar"
-                  content={question.arabic}
-                  lang="ar"
-                  dir="rtl"
+                  className="review-tr"
+                  content={question.turkish}
+                  lang="tr"
+                  dir="ltr"
                 />
-              )}
-              <ol class="review-choices">
-                {question.choices.map((choice) => {
-                  const isChosen = chosen === choice.letter;
-                  const isCorrect = correct === choice.letter;
-                  const isWrong = isChosen && correct !== null && chosen !== correct;
-                  return (
-                    <li
-                      key={choice.letter}
-                      class={[
-                        "review-choice",
-                        isChosen ? "chosen" : "",
-                        isCorrect ? "correct" : "",
-                        isWrong ? "wrong" : "",
-                      ]
+                {prefs.showArabic && question.arabic && (
+                  <RichTextView
+                    className="review-ar"
+                    content={question.arabic}
+                    lang="ar"
+                    dir="rtl"
+                  />
+                )}
+                <ol class="review-choices">
+                  {question.choices.map((choice) => {
+                    const isChosen = chosen === choice.letter;
+                    const isCorrect = question.answer === choice.letter;
+                    const isWrong = isChosen && question.answer !== null && chosen !== question.answer;
+                    return (
+                      <li
+                        key={choice.letter}
+                        class={[
+                          "review-choice",
+                          isChosen ? "chosen" : "",
+                          isCorrect ? "correct" : "",
+                          isWrong ? "wrong" : "",
+                        ]
                         .filter(Boolean)
                         .join(" ")}
-                    >
-                      <span class="choice-letter">{choice.letter}</span>
-                      <ChoiceContent choice={choice} showArabic={prefs.showArabic} />
-                      {isChosen && (
-                        <span class="review-tag">{t(prefs.lang, "yourAnswer")}</span>
-                      )}
-                      {isCorrect && (
-                        <span class="review-tag review-tag-ok">
-                          {t(prefs.lang, "correctAnswer")}
-                        </span>
-                      )}
-                    </li>
-                  );
-                })}
-              </ol>
-            </li>
+                      >
+                        <span class="choice-letter">{choice.letter}</span>
+                        <ChoiceContent choice={choice} showArabic={prefs.showArabic} />
+                        {isChosen && (
+                          <span class="review-tag">{t(prefs.lang, "yourAnswer")}</span>
+                        )}
+                        {isCorrect && (
+                          <span class="review-tag review-tag-ok">
+                            {t(prefs.lang, "correctAnswer")}
+                          </span>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ol>
+              </div>
+            </details>
           );
         })}
       </ol>

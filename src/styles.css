@@ -1,5 +1,20 @@
 @import "./palette.css";
 
+/* Results header layout */
+.results-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-block: var(--space-6) var(--space-5);
+}
+.results-head h1 {
+  font-size: var(--fs-h2);
+  margin: 0;
+}
+
+
 * {
   box-sizing: border-box;
 }
