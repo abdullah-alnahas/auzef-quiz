@@ -22,6 +22,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 14px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="paper"][data-theme="dark"],
 [data-theme="dark"] {
@@ -61,6 +78,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 8px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="slate"][data-theme="dark"] {
   --bg: #121316;
@@ -99,6 +133,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 14px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="forest"][data-theme="dark"] {
   --bg: #191d18;
@@ -137,6 +188,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 14px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="cream"][data-theme="dark"] {
   --bg: #231f19;
@@ -175,6 +243,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 8px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="mono"][data-theme="dark"] {
   --bg: #161616;
@@ -213,6 +298,23 @@
   --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.08), 0 16px 40px rgb(0 0 0 / 0.10);
   --radius: 14px;
+  /* Aliases for legacy variable names used in styles.css */
+  --text: var(--ink);
+  --muted: var(--ink-soft);
+  --border: var(--rule);
+  --control-border: var(--rule);
+  --accent-contrast: var(--ink);
+  --ok: var(--ai);
+  --ok-bg: var(--ai-soft);
+  --on-ok: var(--ink);
+  --bad: var(--warning);
+  --bad-bg: var(--warning-soft);
+  --on-bad: var(--ink);
+  --warn: var(--warning);
+  --warn-bg: var(--warning-soft);
+  --focus: var(--accent);
+  --shadow: var(--shadow-soft);
+  --radius: var(--radius);
 }
 [data-palette="midnight"][data-theme="dark"] {
   --bg: #1a1823;
