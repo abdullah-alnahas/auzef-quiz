@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:09:48+03:00",
+  "generated_at": "2026-12-16T18:46:22+03:00",
   "count": 778,
   "exams": [
     {
@@ -584,17 +584,17 @@
       "question_count": 35,
       "answered_count": 34,
       "unknown_count": 1,
-      "review_flags": 0,
+      "review_flags": 1,
       "answer_source": "inline",
-      "status": "partial",
+      "status": "done",
       "scraped_at": "2026-11-12T16:21:50+03:00",
       "content_hash": "4257db2fa50565754bd5437b7e839acf840d862a4ac02cf4076cf22cb50ac3a0",
-      "file_hash": null,
-      "translated": false,
+      "file_hash": "sha256:c2c997d5bfa9d47891d0aab3ca3a8951d138473d23579061828d269e0dc329b3",
+      "translated": true,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "rendered",
+      "translation_state": "merged",
+      "next_action": "none"
     },
     {
       "course": "Anatomi",
@@ -688,15 +688,15 @@
       "unknown_count": 0,
       "review_flags": 0,
       "answer_source": "inline",
-      "status": "partial",
+      "status": "done",
       "scraped_at": "2026-11-12T16:21:51+03:00",
       "content_hash": "8570aea06b0a6ebbd8954195c6beced9ff42268014daf03f86ef6854b5fbe1f4",
-      "file_hash": null,
-      "translated": false,
+      "file_hash": "sha256:e92a401a4e1277ac96cf5eb0253bac88b4241532463696fe1128fd51890c02a1",
+      "translated": true,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "rendered",
+      "translation_state": "merged",
+      "next_action": "none"
     },
     {
       "course": "Anatomi",
@@ -712,15 +712,15 @@
       "unknown_count": 0,
       "review_flags": 0,
       "answer_source": "inline",
-      "status": "partial",
+      "status": "done",
       "scraped_at": "2026-11-12T16:21:50+03:00",
       "content_hash": "6a4ccb17ebec446fbfa43ee6a4a14d77817563afbe268252d8f4aad8c98f0c45",
-      "file_hash": null,
-      "translated": false,
+      "file_hash": "sha256:6b5e1a42772f6818d845ab13e15b3a265bf1ba3efa1a9e3ffbdc998eda3ec3a5",
+      "translated": true,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "rendered",
+      "translation_state": "merged",
+      "next_action": "none"
     },
     {
       "course": "Anatomi",
@@ -736,11 +736,11 @@
       "unknown_count": 0,
       "review_flags": 0,
       "answer_source": "markup",
-      "status": "partial",
+      "status": "done",
       "scraped_at": "2026-11-12T16:21:50+03:00",
       "content_hash": "5060b75d38da5445e5c7b18a0084efb527660dcfe9c64a6b5ca622ef7064b649",
-      "file_hash": null,
-      "translated": false,
+      "file_hash": "sha256:7abe7b43fb472d09f5ba4e602cb79a847892228b5b9c0fe85167b7af2a1dacd2",
+      "translated": true,
       "omitted_questions": [
         {
           "n": 19,
@@ -748,9 +748,9 @@
           "stem": "Kolun ekstansör kaslarını uyaran n. radialis hangi plexus’un dalıdır?"
         }
       ],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "rendered",
+      "translation_state": "merged",
+      "next_action": "none"
     },
     {
       "course": "Anatomi",
@@ -873,15 +873,15 @@
       "unknown_count": 0,
       "review_flags": 0,
       "answer_source": "inline",
-      "status": "partial",
+      "status": "done",
       "scraped_at": "2026-11-12T16:21:51+03:00",
       "content_hash": "f6b83c3a55ba6d0899d6c8d3fc284a3a86fb328b90c89922a6722bae170579e6",
-      "file_hash": null,
-      "translated": false,
+      "file_hash": "sha256:e21836543d70ba75f03e54ad95ccd0007f9b4556d12bd4ed7bec1dbe143732ae",
+      "translated": true,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "rendered",
+      "translation_state": "merged",
+      "next_action": "none"
     },
     {
       "course": "Anatomi",
@@ -33509,11 +33509,11 @@
     "saved_exams": 778,
     "questions": 16410,
     "unknown": 23,
-    "review": 216,
-    "rendered": 351,
+    "review": 217,
+    "rendered": 356,
     "courses": 54,
     "courses_complete": 2,
     "errors": 0,
-    "warnings": 17
+    "warnings": 6
   }
 }

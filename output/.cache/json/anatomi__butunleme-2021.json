@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Frontal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجبهي"
         },
         {
           "letter": "B",
           "text": "Occipital kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم القذالي"
         },
         {
           "letter": "C",
           "text": "Ethmoid kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الغربالي"
         },
         {
           "letter": "D",
           "text": "Parietal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجداري"
         },
         {
           "letter": "E",
           "text": "Temporal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الصدغي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما العظم الواقع في قاعدة الجمجمة والمفصلي مع الأطلس (الفقرة العنقية الأولى)؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Aynı lenfatiklere sahip oldukları için",
-          "images": []
+          "images": [],
+          "text_ar": "لأن لهما الأوعية اللمفية نفسها"
         },
         {
           "letter": "B",
           "text": "Embriyolojik olarak aynı kabartıdan oluştukları için",
-          "images": []
+          "images": [],
+          "text_ar": "لأنهما يتكونان جنينيًا من النتوء نفسه"
         },
         {
           "letter": "C",
           "text": "Aynı damardan beslendikleri için",
-          "images": []
+          "images": [],
+          "text_ar": "لأنهما تتغذيان من الوريد نفسه"
         },
         {
           "letter": "D",
           "text": "Üriner sistemin hormonal katkılarından dolayı",
-          "images": []
+          "images": [],
+          "text_ar": "بسبب المساهمات الهرمونية للجهاز البولي"
         },
         {
           "letter": "E",
           "text": "Yakın komşuluklarından dolayı",
-          "images": []
+          "images": [],
+          "text_ar": "بسبب جوارهما القريب"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "لماذا يُدرس الجهاز البولي والتناسلي معًا بوصفهما الجهاز البولي التناسلي؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Kalkan şekilli kıkırdak (cartilago tyhroidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الدرقي"
         },
         {
           "letter": "B",
           "text": "İbrik şekilli kıkırdak (cartilago arytenoidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الطرجهالي"
         },
         {
           "letter": "C",
           "text": "Boynuzcuk şekilli kıkırdak (cartilago corniculata)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف القرني"
         },
         {
           "letter": "D",
           "text": "Gırtlak kapağı kıkırdağı (cartilago epiglottica/ epiglottis)",
-          "images": []
+          "images": [],
+          "text_ar": "غضروف لسان المزمار"
         },
         {
           "letter": "E",
           "text": "Yüzük şekilli kıkırdak (cartilago cricoidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الحلقي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما غضروف الحنجرة المعروف عند الرجال بـ«تفاحة آدم»، والمكوّن من غضاريف إسفينية تتلاقى بزاوية أضيق؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Kısa kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام القصيرة"
         },
         {
           "letter": "B",
           "text": "Sesamoid (susamsı) kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام السمسمية"
         },
         {
           "letter": "C",
           "text": "Yassı kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام المسطحة"
         },
         {
           "letter": "D",
           "text": "Uzun kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام الطويلة"
         },
         {
           "letter": "E",
           "text": "Havalı kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام الهوائية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم العظام التي تتربع على أوتار العضلات وأربطتها فترفع وظيفتها؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Planum coronale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الإكليلي"
         },
         {
           "letter": "B",
           "text": "Planum horizontale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الأفقي"
         },
         {
           "letter": "C",
           "text": "Planum transversum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المستعرض"
         },
         {
           "letter": "D",
           "text": "Planum medianum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المتوسط"
         },
         {
           "letter": "E",
           "text": "Planum sagittale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى السهمي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "هو المستوى الذي يمر بمنتصف الجسم تمامًا ويقسمه إلى نصفين متساويين أيمن وأيسر."
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Fasya",
-          "images": []
+          "images": [],
+          "text_ar": "اللفافة"
         },
         {
           "letter": "B",
           "text": "Eklem",
-          "images": []
+          "images": [],
+          "text_ar": "المفصل"
         },
         {
           "letter": "C",
           "text": "Plevra",
-          "images": []
+          "images": [],
+          "text_ar": "الجنبة"
         },
         {
           "letter": "D",
           "text": "Kas",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة"
         },
         {
           "letter": "E",
           "text": "Kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من بنى الجهاز الحركي؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Lenfatik dolaşım",
-          "images": []
+          "images": [],
+          "text_ar": "الدورة اللمفية"
         },
         {
           "letter": "B",
           "text": "Hücresel dolaşım",
-          "images": []
+          "images": [],
+          "text_ar": "الدورة الخلوية"
         },
         {
           "letter": "C",
           "text": "Küçük dolaşım",
-          "images": []
+          "images": [],
+          "text_ar": "الدورة الصغرى"
         },
         {
           "letter": "D",
           "text": "Büyük dolaşım",
-          "images": []
+          "images": [],
+          "text_ar": "الدورة الكبرى"
         },
         {
           "letter": "E",
           "text": "Portal dolaşım",
-          "images": []
+          "images": [],
+          "text_ar": "الدورة البابية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما اسم الدورة التي يُرسَل فيها الدم النقي من القلب الأيسر إلى الجسم كله، ثم يعود الدم غير النقي متجمعًا إلى القلب الأيمن؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Pulmoner kapak",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام الرئوي"
         },
         {
           "letter": "B",
           "text": "Mitral kapak",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام التاجي"
         },
         {
           "letter": "C",
           "text": "Triküspit kapak",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام ثلاثي الشرف"
         },
         {
           "letter": "D",
           "text": "Semilunar kapak",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام الهلالي"
         },
         {
           "letter": "E",
           "text": "Aort kapağı",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام الأبهري"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما الصمام الواقع في القلب بين الأذين الأيسر والبطين الأيسر؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "N. oculomotorius (III. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب المحرك للعين (الثالث)"
         },
         {
           "letter": "B",
           "text": "N. trigeminus (V. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الثلاثي التوائم (الخامس)"
         },
         {
           "letter": "C",
           "text": "N. vestibulocochlearis (VIII. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الدهليزي القوقعي (الثامن)"
         },
         {
           "letter": "D",
           "text": "N. olfactorius (I. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الشمي (الأول)"
         },
         {
           "letter": "E",
           "text": "N. fascialis (VII. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الوجهي (السابع)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من الأعصاب القحفية التالية عصب يحفّز عضلات العين؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Ranvier boğumu",
-          "images": []
+          "images": [],
+          "text_ar": "عقدة رانفييه"
         },
         {
           "letter": "B",
           "text": "Akson",
-          "images": []
+          "images": [],
+          "text_ar": "المحور"
         },
         {
           "letter": "C",
           "text": "Dentrit",
-          "images": []
+          "images": [],
+          "text_ar": "التغصن"
         },
         {
           "letter": "D",
           "text": "Myelin",
-          "images": []
+          "images": [],
+          "text_ar": "الميالين"
         },
         {
           "letter": "E",
           "text": "Çekirdek",
-          "images": []
+          "images": [],
+          "text_ar": "النواة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم الأجزاء التي تستقبل المنبهات في العصبون (الخلية العصبية)؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Bağırsaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الأمعاء"
         },
         {
           "letter": "B",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         },
         {
           "letter": "C",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "D",
           "text": "Yemek borusu",
-          "images": []
+          "images": [],
+          "text_ar": "المريء"
         },
         {
           "letter": "E",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من بنى القناة الهضمية؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Tüm sistemleri yöneten bir ceo görevi görür.",
-          "images": []
+          "images": [],
+          "text_ar": "يعمل كمدير تنفيذي يدير جميع الأنظمة."
         },
         {
           "letter": "B",
           "text": "Etrafı zar ile kaplıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "محيطه مغلّف بالأغشية."
         },
         {
           "letter": "C",
           "text": "Kemik yapılar tarafından korunmuştur.",
-          "images": []
+          "images": [],
+          "text_ar": "محمي بالبنى العظمية."
         },
         {
           "letter": "D",
           "text": "Cerebellum merkezi sinir sistemine ait bir yapı değildir.",
-          "images": []
+          "images": [],
+          "text_ar": "المخيخ ليس بنية تابعة للجهاز العصبي المركزي."
         },
         {
           "letter": "E",
           "text": "Beyin ve omurilik’ten oluşur",
-          "images": []
+          "images": [],
+          "text_ar": "يتكوّن من الدماغ والنخاع الشوكي."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من العبارات التالية عن الجهاز العصبي المركزي خطأ؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Nefron",
-          "images": []
+          "images": [],
+          "text_ar": "النفرون"
         },
         {
           "letter": "B",
           "text": "Purkinje hücresi",
-          "images": []
+          "images": [],
+          "text_ar": "خلية بركنجي"
         },
         {
           "letter": "C",
           "text": "Alveol",
-          "images": []
+          "images": [],
+          "text_ar": "الحويصلة السنخية"
         },
         {
           "letter": "D",
           "text": "Nöron",
-          "images": []
+          "images": [],
+          "text_ar": "العصبون"
         },
         {
           "letter": "E",
           "text": "Osteosit",
-          "images": []
+          "images": [],
+          "text_ar": "الخلايا العظمية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم الوحدة البنيوية الوظيفية الصغرى للكلية، التي يتكوّن فيها البول؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Temporal lob",
-          "images": []
+          "images": [],
+          "text_ar": "الفص الصدغي"
         },
         {
           "letter": "B",
           "text": "Frontal lob",
-          "images": []
+          "images": [],
+          "text_ar": "الفص الجبهي"
         },
         {
           "letter": "C",
           "text": "Cerebellum",
-          "images": []
+          "images": [],
+          "text_ar": "المخيخ"
         },
         {
           "letter": "D",
           "text": "Talamus",
-          "images": []
+          "images": [],
+          "text_ar": "المهاد"
         },
         {
           "letter": "E",
           "text": "Bulbus",
-          "images": []
+          "images": [],
+          "text_ar": "البصلة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما بنية الجهاز العصبي المركزي المتعلقة بالتوازن وتنسيق الحركات الحركية؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Mikroglia",
-          "images": []
+          "images": [],
+          "text_ar": "الدبقيات الصغيرة"
         },
         {
           "letter": "B",
           "text": "Akson",
-          "images": []
+          "images": [],
+          "text_ar": "المحور"
         },
         {
           "letter": "C",
           "text": "Myelin",
-          "images": []
+          "images": [],
+          "text_ar": "الميالين"
         },
         {
           "letter": "D",
           "text": "Astrosit",
-          "images": []
+          "images": [],
+          "text_ar": "الخلية النجمية"
         },
         {
           "letter": "E",
           "text": "Nöron",
-          "images": []
+          "images": [],
+          "text_ar": "العصبون"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما الوحدة البنيوية الوظيفية الصغرى للجهاز العصبي؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Spinal sinirler",
-          "images": []
+          "images": [],
+          "text_ar": "الأعصاب الشوكية"
         },
         {
           "letter": "B",
           "text": "Beyin sapı",
-          "images": []
+          "images": [],
+          "text_ar": "جذع الدماغ"
         },
         {
           "letter": "C",
           "text": "Hipokampüs",
-          "images": []
+          "images": [],
+          "text_ar": "الحصين"
         },
         {
           "letter": "D",
           "text": "Cerebellum",
-          "images": []
+          "images": [],
+          "text_ar": "المخيخ"
         },
         {
           "letter": "E",
           "text": "Talamus",
-          "images": []
+          "images": [],
+          "text_ar": "المهاد"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من البنى التالية من بنى الجهاز المحيطي؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Duysal sinir",
-          "images": []
+          "images": [],
+          "text_ar": "عصب حسي"
         },
         {
           "letter": "B",
           "text": "Motor sinir",
-          "images": []
+          "images": [],
+          "text_ar": "عصب حركي"
         },
         {
           "letter": "C",
           "text": "Çoğunlukla motor sinir",
-          "images": []
+          "images": [],
+          "text_ar": "غالبًا عصب حركي"
         },
         {
           "letter": "D",
           "text": "Mikst (karma) sinir",
-          "images": []
+          "images": [],
+          "text_ar": "عصب مختلط"
         },
         {
           "letter": "E",
           "text": "Çoğunlukla duysal sinir",
-          "images": []
+          "images": [],
+          "text_ar": "غالبًا عصب حسي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما نوع الأعصاب الشوكية؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Talamus",
-          "images": []
+          "images": [],
+          "text_ar": "المهاد"
         },
         {
           "letter": "B",
           "text": "Hipotalamus",
-          "images": []
+          "images": [],
+          "text_ar": "الوطاء"
         },
         {
           "letter": "C",
           "text": "Bulbus",
-          "images": []
+          "images": [],
+          "text_ar": "البصلة"
         },
         {
           "letter": "D",
           "text": "Epiz",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة الصنوبرية"
         },
         {
           "letter": "E",
           "text": "Hipoz",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة النخامية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما جزء الجهاز العصبي المركزي الذي تُعالَج فيه الحواس قبل وصولها إلى القشرة؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Beyin",
-          "images": []
+          "images": [],
+          "text_ar": "الدماغ"
         },
         {
           "letter": "B",
           "text": "Akciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الرئة"
         },
         {
           "letter": "C",
           "text": "Kalp",
-          "images": []
+          "images": [],
+          "text_ar": "القلب"
         },
         {
           "letter": "D",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "E",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما العضو الذي يُعدّ مركز الجهاز الدوري ويضخ الدم النقي من المركز إلى جميع الأنسجة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Akciğer toplardamarı (pulmoner ven)",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الرئوي"
         },
         {
           "letter": "B",
           "text": "Aorta",
-          "images": []
+          "images": [],
+          "text_ar": "الأبهر"
         },
         {
           "letter": "C",
           "text": "Akciğer atardamarı (pulmoner arter)",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الرئوي"
         },
         {
           "letter": "D",
           "text": "Vena cava superior",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الأجوف العلوي"
         },
         {
           "letter": "E",
           "text": "Vertebral arter",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الفقري"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من الأوعية التالية يصب في الأذين الأيمن؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Aldosteron",
-          "images": []
+          "images": [],
+          "text_ar": "الألدوستيرون"
         },
         {
           "letter": "B",
           "text": "Eritropoetin",
-          "images": []
+          "images": [],
+          "text_ar": "الإريثروبويتين"
         },
         {
           "letter": "C",
           "text": "Testosteron",
-          "images": []
+          "images": [],
+          "text_ar": "التستوستيرون"
         },
         {
           "letter": "D",
           "text": "Progesteron",
-          "images": []
+          "images": [],
+          "text_ar": "البروجسترون"
         },
         {
           "letter": "E",
           "text": "Östrojen",
-          "images": []
+          "images": [],
+          "text_ar": "الإستروجين"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "الكليتان أيضًا عضو صمّاوي. أي من الهرمونات التالية تفرزه الكليتان؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "N. olfactorius (I. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الشمي (الأول)"
         },
         {
           "letter": "B",
           "text": "N. fascialis (VII. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الوجهي (السابع)"
         },
         {
           "letter": "C",
           "text": "N. vestibulocochlearis (VIII. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الدهليزي القوقعي (الثامن)"
         },
         {
           "letter": "D",
           "text": "N. trigeminus (V. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الثلاثي التوائم (الخامس)"
         },
         {
           "letter": "E",
           "text": "N. oculomotorius (III. kranyal sinir)",
-          "images": []
+          "images": [],
+          "text_ar": "العصب المحرك للعين (الثالث)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من الأعصاب القحفية التالية يتعلق بحاسة الشم؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Vücudun mekanik işleyişi ile",
-          "images": []
+          "images": [],
+          "text_ar": "بالعمل الميكانيكي للجسم"
         },
         {
           "letter": "B",
           "text": "Vücudun hastalıkları ile",
-          "images": []
+          "images": [],
+          "text_ar": "بأمراض الجسم"
         },
         {
           "letter": "C",
           "text": "Vücudun morfolojik yapısı ile",
-          "images": []
+          "images": [],
+          "text_ar": "بالبنية الشكلية للجسم"
         },
         {
           "letter": "D",
           "text": "Mikroorganizmalar ile",
-          "images": []
+          "images": [],
+          "text_ar": "بالكائنات الدقيقة"
         },
         {
           "letter": "E",
           "text": "Mikroskobik olarak hücre yapısı ile",
-          "images": []
+          "images": [],
+          "text_ar": "ببنية الخلية مجهريًا"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "بأي مجال يهتم فرع علم التشريح؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Cavitas oris propria",
-          "images": []
+          "images": [],
+          "text_ar": "تجويف الفم الحقيقي"
         },
         {
           "letter": "B",
           "text": "Vestibulum oris",
-          "images": []
+          "images": [],
+          "text_ar": "دهليز الفم"
         },
         {
           "letter": "C",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "D",
           "text": "Yumuşak damak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنك الرخو"
         },
         {
           "letter": "E",
           "text": "Sert damak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنك الصلب"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم الفراغ المتبقي في الفم بين الأسنان وضيق البلعوم الخلفي (isthmus faucium)؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Mesane",
-          "images": []
+          "images": [],
+          "text_ar": "المثانة"
         },
         {
           "letter": "B",
           "text": "Ureter",
-          "images": []
+          "images": [],
+          "text_ar": "الحالب"
         },
         {
           "letter": "C",
           "text": "Böbrekler",
-          "images": []
+          "images": [],
+          "text_ar": "الكليتان"
         },
         {
           "letter": "D",
           "text": "T(e)stis",
-          "images": []
+          "images": [],
+          "text_ar": "الخصية"
         },
         {
           "letter": "E",
           "text": "Urethra",
-          "images": []
+          "images": [],
+          "text_ar": "الإحليل"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من الأعضاء التالية لا ينتمي إلى الجهاز البولي؟"
     },
     {
       "n": 26,
@@ -894,30 +1044,36 @@
         {
           "letter": "A",
           "text": "Vesalius",
-          "images": []
+          "images": [],
+          "text_ar": "فيزاليوس"
         },
         {
           "letter": "B",
           "text": "Einstein",
-          "images": []
+          "images": [],
+          "text_ar": "أينشتاين"
         },
         {
           "letter": "C",
           "text": "Paracelsus",
-          "images": []
+          "images": [],
+          "text_ar": "باراسيلسوس"
         },
         {
           "letter": "D",
           "text": "Edison",
-          "images": []
+          "images": [],
+          "text_ar": "إديسون"
         },
         {
           "letter": "E",
           "text": "Maxim",
-          "images": []
+          "images": [],
+          "text_ar": "مكسيم"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "من العالم المعروف بأنه مؤسس علم التشريح الحديث والذي عمل في هذا المجال؟"
     },
     {
       "n": 27,
@@ -929,30 +1085,36 @@
         {
           "letter": "A",
           "text": "Besinin sindirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "هضم الطعام"
         },
         {
           "letter": "B",
           "text": "Besinin dışarı atılması (dışkılama)",
-          "images": []
+          "images": [],
+          "text_ar": "إخراج الطعام (التغوّط)"
         },
         {
           "letter": "C",
           "text": "Besinin alınması",
-          "images": []
+          "images": [],
+          "text_ar": "تناول الطعام"
         },
         {
           "letter": "D",
           "text": "Besinin yakılması ve enerjiye dönüştürülmesi",
-          "images": []
+          "images": [],
+          "text_ar": "احتراق الطعام وتحويله إلى طاقة"
         },
         {
           "letter": "E",
           "text": "Besinin taşınması",
-          "images": []
+          "images": [],
+          "text_ar": "نقل الطعام"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من مراحل الجهاز الهضمي؟"
     },
     {
       "n": 28,
@@ -964,30 +1126,36 @@
         {
           "letter": "A",
           "text": "Vena porta hepatis",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد البابي الكبدي"
         },
         {
           "letter": "B",
           "text": "Vena cava inferior",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الأجوف السفلي"
         },
         {
           "letter": "C",
           "text": "Vena cava superior",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الأجوف العلوي"
         },
         {
           "letter": "D",
           "text": "Vena iliaca communis",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الحرقفي المشترك"
         },
         {
           "letter": "E",
           "text": "Vena hepatica",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الكبدي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "إلى أي وريد يصب الدم الوريدي للكليتين عبر الوريد الكلوي؟"
     },
     {
       "n": 29,
@@ -999,30 +1167,36 @@
         {
           "letter": "A",
           "text": "Ürogenital sistem",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز البولي التناسلي"
         },
         {
           "letter": "B",
           "text": "Solunum sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز التنفسي"
         },
         {
           "letter": "C",
           "text": "Sindirim sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز الهضمي"
         },
         {
           "letter": "D",
           "text": "Sinir sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز العصبي"
         },
         {
           "letter": "E",
           "text": "Hareket sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز الحركي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم الجهاز الذي يوفّر إدخال الأكسجين اللازم لاحتراق الأغذية وتوليد الطاقة إلى الجسم، وإخراج ثاني أكسيد الكربون المتحرر؟"
     },
     {
       "n": 30,
@@ -1034,30 +1208,36 @@
         {
           "letter": "A",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         },
         {
           "letter": "B",
           "text": "Akciğerler",
-          "images": []
+          "images": [],
+          "text_ar": "الرئتان"
         },
         {
           "letter": "C",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "D",
           "text": "Bronş",
-          "images": []
+          "images": [],
+          "text_ar": "القصبات"
         },
         {
           "letter": "E",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي من البنى التالية لا تنتمي إلى الجهاز التنفسي؟"
     },
     {
       "n": 31,
@@ -1069,30 +1249,36 @@
         {
           "letter": "A",
           "text": "5",
-          "images": []
+          "images": [],
+          "text_ar": "5 بطينات"
         },
         {
           "letter": "B",
           "text": "4",
-          "images": []
+          "images": [],
+          "text_ar": "4 بطينات"
         },
         {
           "letter": "C",
           "text": "2",
-          "images": []
+          "images": [],
+          "text_ar": "2 بطين"
         },
         {
           "letter": "D",
           "text": "1",
-          "images": []
+          "images": [],
+          "text_ar": "1 بطين"
         },
         {
           "letter": "E",
           "text": "3",
-          "images": []
+          "images": [],
+          "text_ar": "3 بطينات"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "كم عدد البطينات في القلب؟"
     },
     {
       "n": 32,
@@ -1104,30 +1290,36 @@
         {
           "letter": "A",
           "text": "Arteria radialis",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الكعبري"
         },
         {
           "letter": "B",
           "text": "Arteria dorsalis pedis",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الظهري للقدم"
         },
         {
           "letter": "C",
           "text": "Arteria femoralis",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الفخذي"
         },
         {
           "letter": "D",
           "text": "Arteria axillaris",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الإبطي"
         },
         {
           "letter": "E",
           "text": "Arteria carotis communis (şah damarı)",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان السباتي المشترك"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي من الأوعية التالية يمكن أخذ النبض منه في منطقة العنق؟"
     },
     {
       "n": 33,
@@ -1139,30 +1331,36 @@
         {
           "letter": "A",
           "text": "Hepatik arter",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الكبدي"
         },
         {
           "letter": "B",
           "text": "Mesenterik arter",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان المساريقي"
         },
         {
           "letter": "C",
           "text": "Çölyak arter",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان البطني"
         },
         {
           "letter": "D",
           "text": "Aorta",
-          "images": []
+          "images": [],
+          "text_ar": "الأبهر"
         },
         {
           "letter": "E",
           "text": "Splenik arter",
-          "images": []
+          "images": [],
+          "text_ar": "الشريان الطحالي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "من أي شريان ينشأ الشريان الكلوي الذي يغذّي الكليتين؟"
     },
     {
       "n": 34,
@@ -1174,30 +1372,36 @@
         {
           "letter": "A",
           "text": "Sinoatrial düğüm",
-          "images": []
+          "images": [],
+          "text_ar": "العقدة الجيبية الأذينية"
         },
         {
           "letter": "B",
           "text": "Mitral kapak",
-          "images": []
+          "images": [],
+          "text_ar": "الصمام التاجي"
         },
         {
           "letter": "C",
           "text": "Atriyoventriküler düğüm",
-          "images": []
+          "images": [],
+          "text_ar": "العقدة الأذينية البطينية"
         },
         {
           "letter": "D",
           "text": "Purkinje hücreleri",
-          "images": []
+          "images": [],
+          "text_ar": "خلايا بركنجي"
         },
         {
           "letter": "E",
           "text": "His demeti",
-          "images": []
+          "images": [],
+          "text_ar": "حزمة هيس"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من مسارات التوصيل في القلب؟"
     },
     {
       "n": 35,
@@ -1209,30 +1413,39 @@
         {
           "letter": "A",
           "text": "Proksimal tüp",
-          "images": []
+          "images": [],
+          "text_ar": "الأنبوب القريب"
         },
         {
           "letter": "B",
           "text": "Toplayıcı kanallar",
-          "images": []
+          "images": [],
+          "text_ar": "القنوات الجامعة"
         },
         {
           "letter": "C",
           "text": "Glomerul",
-          "images": []
+          "images": [],
+          "text_ar": "الكبيبة"
         },
         {
           "letter": "D",
           "text": "Distal tüp",
-          "images": []
+          "images": [],
+          "text_ar": "الأنبوب البعيد"
         },
         {
           "letter": "E",
           "text": "Henle kulpu Cevap : Glomerul Anatomi 2021 Bütünleme",
-          "images": []
+          "images": [],
+          "text_ar": "عروة هنلي. الإجابة: الكبيبة. تشريح 2021 التكميلي"
         }
       ],
-      "answer": "UNKNOWN"
+      "answer": "UNKNOWN",
+      "stem_ar": "في أي وحدة يحدث الترشيح، وهو الخطوة الأولى في تكوّن البول؟",
+      "review": [
+        "q35.E: يتضمن نص الخيار بقايا من مفتاح الإجابة في المصدر"
+      ]
     }
   ],
   "_debug": {

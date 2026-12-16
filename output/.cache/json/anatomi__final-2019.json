@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Hipofiz",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة النخامية"
         },
         {
           "letter": "B",
           "text": "Tükürük",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة اللعابية"
         },
         {
           "letter": "C",
           "text": "Paratiroid",
-          "images": []
+          "images": [],
+          "text_ar": "الغدد جارات الدرقية"
         },
         {
           "letter": "D",
           "text": "Gh",
-          "images": []
+          "images": [],
+          "text_ar": "هرمون النمو (GH)"
         },
         {
           "letter": "E",
           "text": "Tiroid",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة الدرقية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ينظّم إفرازات هرمونية متنوعة؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Perikard",
-          "images": []
+          "images": [],
+          "text_ar": "التامور"
         },
         {
           "letter": "B",
           "text": "Miyokard",
-          "images": []
+          "images": [],
+          "text_ar": "عضلة القلب"
         },
         {
           "letter": "C",
           "text": "Endokard",
-          "images": []
+          "images": [],
+          "text_ar": "الشغاف"
         },
         {
           "letter": "D",
           "text": "Pendokard",
-          "images": []
+          "images": [],
+          "text_ar": "بندوكارد"
         },
         {
           "letter": "E",
           "text": "Pyrokard",
-          "images": []
+          "images": [],
+          "text_ar": "بيروكارد"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما الجزء الأوسط من القلب المكوّن من خلايا عضلة القلب؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "12,5 cm",
-          "images": []
+          "images": [],
+          "text_ar": "12,5 سم"
         },
         {
           "letter": "B",
           "text": "15 cm",
-          "images": []
+          "images": [],
+          "text_ar": "15 سم"
         },
         {
           "letter": "C",
           "text": "25 cm",
-          "images": []
+          "images": [],
+          "text_ar": "25 سم"
         },
         {
           "letter": "D",
           "text": "10 cm",
-          "images": []
+          "images": [],
+          "text_ar": "10 سم"
         },
         {
           "letter": "E",
           "text": "35 cm",
-          "images": []
+          "images": [],
+          "text_ar": "35 سم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "كم يبلغ طول المريء؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "İntramural",
-          "images": []
+          "images": [],
+          "text_ar": "الجزء داخل الجدار"
         },
         {
           "letter": "B",
           "text": "Ampulle",
-          "images": []
+          "images": [],
+          "text_ar": "الأمبولة"
         },
         {
           "letter": "C",
           "text": "Pubes",
-          "images": []
+          "images": [],
+          "text_ar": "العانة"
         },
         {
           "letter": "D",
           "text": "İnfundibulum",
-          "images": []
+          "images": [],
+          "text_ar": "القمع"
         },
         {
           "letter": "E",
           "text": "Fimbria",
-          "images": []
+          "images": [],
+          "text_ar": "الخمل"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من أجزاء قناتي فالوب؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Kalp",
-          "images": []
+          "images": [],
+          "text_ar": "القلب"
         },
         {
           "letter": "B",
           "text": "Akciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الرئة"
         },
         {
           "letter": "C",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         },
         {
           "letter": "D",
           "text": "Dalak",
-          "images": []
+          "images": [],
+          "text_ar": "الطحال"
         },
         {
           "letter": "E",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "في أي عضو يوجد «الصمام ثلاثي الشرف»؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Mesane",
-          "images": []
+          "images": [],
+          "text_ar": "المثانة"
         },
         {
           "letter": "B",
           "text": "Overler",
-          "images": []
+          "images": [],
+          "text_ar": "المبيضان"
         },
         {
           "letter": "C",
           "text": "Pankreas",
-          "images": []
+          "images": [],
+          "text_ar": "البنكرياس"
         },
         {
           "letter": "D",
           "text": "Safra kesesi",
-          "images": []
+          "images": [],
+          "text_ar": "المرارة"
         },
         {
           "letter": "E",
           "text": "Duedonum",
-          "images": []
+          "images": [],
+          "text_ar": "الاثنا عشر"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما العضو الذي يُفرَّغ فيه البول المتكوّن في الكليتين ويُخزَّن فيه عبر الحالبين؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "40-50 cm",
-          "images": []
+          "images": [],
+          "text_ar": "40-50 سم"
         },
         {
           "letter": "B",
           "text": "80 cm",
-          "images": []
+          "images": [],
+          "text_ar": "80 سم"
         },
         {
           "letter": "C",
           "text": "100 cm",
-          "images": []
+          "images": [],
+          "text_ar": "100 سم"
         },
         {
           "letter": "D",
           "text": "110 cm",
-          "images": []
+          "images": [],
+          "text_ar": "110 سم"
         },
         {
           "letter": "E",
           "text": "120 cm",
-          "images": []
+          "images": [],
+          "text_ar": "120 سم"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "كم يبلغ طول النخاع الشوكي؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Yüz Kemikleri",
-          "images": []
+          "images": [],
+          "text_ar": "عظام الوجه"
         },
         {
           "letter": "B",
           "text": "Baş Kemikleri",
-          "images": []
+          "images": [],
+          "text_ar": "عظام الرأس"
         },
         {
           "letter": "C",
           "text": "Kafatası Kemikleri",
-          "images": []
+          "images": [],
+          "text_ar": "عظام الجمجمة"
         },
         {
           "letter": "D",
           "text": "Temel Kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الأساسي"
         },
         {
           "letter": "E",
           "text": "Duvar Kemik",
-          "images": []
+          "images": [],
+          "text_ar": "عظم الجدار"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما العظام التي تحمي الدماغ وأعضاء الحس والبدايات الأولى للجهازين التنفسي والهضمي من المؤثرات الخارجية؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Plevra",
-          "images": []
+          "images": [],
+          "text_ar": "الجنبة"
         },
         {
           "letter": "B",
           "text": "Dura mater",
-          "images": []
+          "images": [],
+          "text_ar": "الأم الجافية"
         },
         {
           "letter": "C",
           "text": "Sinoviyal",
-          "images": []
+          "images": [],
+          "text_ar": "الغشاء الزليلي"
         },
         {
           "letter": "D",
           "text": "Meninks",
-          "images": []
+          "images": [],
+          "text_ar": "السحايا"
         },
         {
           "letter": "E",
           "text": "Perikard",
-          "images": []
+          "images": [],
+          "text_ar": "التامور"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم الغشاء المكوّن من طبقتين الذي يحيط بالرئة؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Omurilik",
-          "images": []
+          "images": [],
+          "text_ar": "النخاع الشوكي"
         },
         {
           "letter": "B",
           "text": "Plexus choroideus",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة المشيمية"
         },
         {
           "letter": "C",
           "text": "Ventrikül",
-          "images": []
+          "images": [],
+          "text_ar": "البطين"
         },
         {
           "letter": "D",
           "text": "Pankreas",
-          "images": []
+          "images": [],
+          "text_ar": "البنكرياس"
         },
         {
           "letter": "E",
           "text": "Akciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الرئة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أين يُنتَج السائل الدماغي الشوكي؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Makroskobik Anatomi",
-          "images": []
+          "images": [],
+          "text_ar": "التشريح العياني"
         },
         {
           "letter": "B",
           "text": "Fonksiyonel Anatomi",
-          "images": []
+          "images": [],
+          "text_ar": "التشريح الوظيفي"
         },
         {
           "letter": "C",
           "text": "Embriyolojik Anatomi",
-          "images": []
+          "images": [],
+          "text_ar": "التشريح الجنيني"
         },
         {
           "letter": "D",
           "text": "Patolojik Anatomi",
-          "images": []
+          "images": [],
+          "text_ar": "التشريح المرضي"
         },
         {
           "letter": "E",
           "text": "Normal Anatomi",
-          "images": []
+          "images": [],
+          "text_ar": "التشريح الطبيعي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما فرع التشريح الذي يدرس الفترة من تكوّن اللاقحة الناتجة عن اندماج الخلايا الجنسية الأنثوية والذكرية حتى الولادة؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Prolaktin",
-          "images": []
+          "images": [],
+          "text_ar": "البرولاكتين"
         },
         {
           "letter": "B",
           "text": "Oksitosin",
-          "images": []
+          "images": [],
+          "text_ar": "الأوكسيتوسين"
         },
         {
           "letter": "C",
           "text": "ACTH",
-          "images": []
+          "images": [],
+          "text_ar": "الهرمون الموجه لقشر الكظر (ACTH)"
         },
         {
           "letter": "D",
           "text": "Tiroid",
-          "images": []
+          "images": [],
+          "text_ar": "الغدة الدرقية"
         },
         {
           "letter": "E",
           "text": "Paratiroid",
-          "images": []
+          "images": [],
+          "text_ar": "الغدد جارات الدرقية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما الهرمون الذي يحفّز نسيج الثدي لإنتاج الحليب؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Plexus Brachialis",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة العضدية"
         },
         {
           "letter": "B",
           "text": "Plexus Pundendalis",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة الفرجية"
         },
         {
           "letter": "C",
           "text": "Plexus Coccygeus",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة العصعية"
         },
         {
           "letter": "D",
           "text": "Sakralis",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة العجزية"
         },
         {
           "letter": "E",
           "text": "Cervicalis",
-          "images": []
+          "images": [],
+          "text_ar": "الضفيرة الرقبية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما الاسم اللاتيني للضفيرة العصبية العضدية؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Sklera",
-          "images": []
+          "images": [],
+          "text_ar": "الصلبة"
         },
         {
           "letter": "B",
           "text": "Koroid",
-          "images": []
+          "images": [],
+          "text_ar": "المشيمية"
         },
         {
           "letter": "C",
           "text": "Silier cisim",
-          "images": []
+          "images": [],
+          "text_ar": "الجسم الهدبي"
         },
         {
           "letter": "D",
           "text": "Papille fungiformes",
-          "images": []
+          "images": [],
+          "text_ar": "الحليمات اللسانية الفطرية"
         },
         {
           "letter": "E",
           "text": "Uvea",
-          "images": []
+          "images": [],
+          "text_ar": "العنبية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من أجزاء العين؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         },
         {
           "letter": "B",
           "text": "Dalak",
-          "images": []
+          "images": [],
+          "text_ar": "الطحال"
         },
         {
           "letter": "C",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "D",
           "text": "Gırtlak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنجرة"
         },
         {
           "letter": "E",
           "text": "Akciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الرئة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي عضو يعمل في الجهازين التنفسي والهضمي؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Kalp",
-          "images": []
+          "images": [],
+          "text_ar": "القلب"
         },
         {
           "letter": "B",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "C",
           "text": "Akciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الرئة"
         },
         {
           "letter": "D",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "E",
           "text": "Gırtlak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنجرة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "الغضروف الورقي جزء من أي عضو؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Duedonum",
-          "images": []
+          "images": [],
+          "text_ar": "الاثنا عشر"
         },
         {
           "letter": "B",
           "text": "Çekum",
-          "images": []
+          "images": [],
+          "text_ar": "الأعور"
         },
         {
           "letter": "C",
           "text": "İleum",
-          "images": []
+          "images": [],
+          "text_ar": "اللفائفي"
         },
         {
           "letter": "D",
           "text": "Rektum",
-          "images": []
+          "images": [],
+          "text_ar": "المستقيم"
         },
         {
           "letter": "E",
           "text": "Kolon",
-          "images": []
+          "images": [],
+          "text_ar": "القولون"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما أول أجزاء الأمعاء الغليظة وأوسعها؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Kaval",
-          "images": []
+          "images": [],
+          "text_ar": "الظنبوب"
         },
         {
           "letter": "B",
           "text": "Kol",
-          "images": []
+          "images": [],
+          "text_ar": "العضد"
         },
         {
           "letter": "C",
           "text": "Uyluk",
-          "images": []
+          "images": [],
+          "text_ar": "عظم الفخذ"
         },
         {
           "letter": "D",
           "text": "Kamiş",
-          "images": []
+          "images": [],
+          "text_ar": "الشظية"
         },
         {
           "letter": "E",
           "text": "Ayak",
-          "images": []
+          "images": [],
+          "text_ar": "القدم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "Os Femur هو الاسم اللاتيني لأي عظم؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Trigeminus",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الثلاثي التوائم"
         },
         {
           "letter": "B",
           "text": "Facialis",
-          "images": []
+          "images": [],
+          "text_ar": "العصب الوجهي"
         },
         {
           "letter": "C",
           "text": "Hypogiossus",
-          "images": []
+          "images": [],
+          "text_ar": "العصب تحت اللسان"
         },
         {
           "letter": "D",
           "text": "Vagus",
-          "images": []
+          "images": [],
+          "text_ar": "العصب المبهم"
         },
         {
           "letter": "E",
           "text": "Opticus",
-          "images": []
+          "images": [],
+          "text_ar": "العصب البصري"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما العصب الذي يتفرّع في تجويف الصدر إلى القلب والرئتين والقصب والقصبة الهوائية والحنجرة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Göz",
-          "images": []
+          "images": [],
+          "text_ar": "العين"
         },
         {
           "letter": "B",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "C",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         },
         {
           "letter": "D",
           "text": "Deri",
-          "images": []
+          "images": [],
+          "text_ar": "الجلد"
         },
         {
           "letter": "E",
           "text": "Kulak",
-          "images": []
+          "images": [],
+          "text_ar": "الأذن"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "صيوان الأذن جزء من أي عضو؟"
     }
   ],
   "_debug": {

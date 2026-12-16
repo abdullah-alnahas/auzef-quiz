@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "septum",
-          "images": []
+          "images": [],
+          "text_ar": "الحاجز"
         },
         {
           "letter": "B",
           "text": "vestibulum",
-          "images": []
+          "images": [],
+          "text_ar": "الدهليز"
         },
         {
           "letter": "C",
           "text": "ostium",
-          "images": []
+          "images": [],
+          "text_ar": "الفوهة"
         },
         {
           "letter": "D",
           "text": "konka",
-          "images": []
+          "images": [],
+          "text_ar": "القرن الأنفي"
         },
         {
           "letter": "E",
           "text": "sinüs",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم الحاجز الذي يفصل بين تجويفي الأنف؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Ductus thoracicus",
-          "images": []
+          "images": [],
+          "text_ar": "القناة الصدرية"
         },
         {
           "letter": "B",
           "text": "Ductus hepaticus dexter",
-          "images": []
+          "images": [],
+          "text_ar": "القناة الكبدية اليمنى"
         },
         {
           "letter": "C",
           "text": "Ductus hepaticus sinister",
-          "images": []
+          "images": [],
+          "text_ar": "القناة الكبدية اليسرى"
         },
         {
           "letter": "D",
           "text": "Sistik kanal (ductus cysticus)",
-          "images": []
+          "images": [],
+          "text_ar": "القناة المرارية"
         },
         {
           "letter": "E",
           "text": "Koledok kanalı (ductus choledochus)",
-          "images": []
+          "images": [],
+          "text_ar": "القناة الصفراوية المشتركة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما اسم القناة الخارجة من المرارة والمتّحدة مع القنوات القادمة من الكبد؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         },
         {
           "letter": "B",
           "text": "Çıkan kolon",
-          "images": []
+          "images": [],
+          "text_ar": "القولون الصاعد"
         },
         {
           "letter": "C",
           "text": "Vena cava inferior",
-          "images": []
+          "images": [],
+          "text_ar": "الوريد الأجوف السفلي"
         },
         {
           "letter": "D",
           "text": "Yatay kolon",
-          "images": []
+          "images": [],
+          "text_ar": "القولون المستعرض"
         },
         {
           "letter": "E",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي من أعضاء البطن التالية من الأعضاء خلف الصفاق الثانوية؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Zeki Zeren",
-          "images": []
+          "images": [],
+          "text_ar": "زكي زرن"
         },
         {
           "letter": "B",
           "text": "Şerafettin Sabuncuoğlu",
-          "images": []
+          "images": [],
+          "text_ar": "شرف الدين صابونج أوغلو"
         },
         {
           "letter": "C",
           "text": "Sami Zan",
-          "images": []
+          "images": [],
+          "text_ar": "سامي زان"
         },
         {
           "letter": "D",
           "text": "Mazhar Paşa",
-          "images": []
+          "images": [],
+          "text_ar": "مظهر باشا"
         },
         {
           "letter": "E",
           "text": "Hulusi Behçet",
-          "images": []
+          "images": [],
+          "text_ar": "خلوصي بهجت"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "من العالم المعروف أيضًا بأنه مؤسس علم التشريح في بلدنا؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Ethmoid kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الغربالي"
         },
         {
           "letter": "B",
           "text": "Parietal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجداري"
         },
         {
           "letter": "C",
           "text": "Frontal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجبهي"
         },
         {
           "letter": "D",
           "text": "Occipital kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم القذالي"
         },
         {
           "letter": "E",
           "text": "Temporal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الصدغي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "مع أي عظم يتفصل الفك السفلي (mandibula)؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         },
         {
           "letter": "B",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "C",
           "text": "Çıkan kolon",
-          "images": []
+          "images": [],
+          "text_ar": "القولون الصاعد"
         },
         {
           "letter": "D",
           "text": "Yatay kolon",
-          "images": []
+          "images": [],
+          "text_ar": "القولون المستعرض"
         },
         {
           "letter": "E",
           "text": "Böbrekler",
-          "images": []
+          "images": [],
+          "text_ar": "الكليتان"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي من أعضاء البطن التالية من الأعضاء خلف الصفاق الأولية؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "sindirim sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز الهضمي"
         },
         {
           "letter": "B",
           "text": "hareket sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز الحركي"
         },
         {
           "letter": "C",
           "text": "solunum sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز التنفسي"
         },
         {
           "letter": "D",
           "text": "üregenital sistem",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز البولي التناسلي"
         },
         {
           "letter": "E",
           "text": "sinir sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "الجهاز العصبي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم الجهاز الذي يوفّر إدخال الأكسجين اللازم لاحتراق الأغذية وتوليد الطاقة إلى الجسم، وإخراج ثاني أكسيد الكربون المتحرر؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "B",
           "text": "gırtlak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنجرة"
         },
         {
           "letter": "C",
           "text": "alveol",
-          "images": []
+          "images": [],
+          "text_ar": "الحويصلات السنخية"
         },
         {
           "letter": "D",
           "text": "bronşiol",
-          "images": []
+          "images": [],
+          "text_ar": "القصيبات"
         },
         {
           "letter": "E",
           "text": "bronş",
-          "images": []
+          "images": [],
+          "text_ar": "القصبات"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما اسم المسار الهوائي المتجه إلى الرئتين بعد انقسام القصبة الهوائية إلى قسمين؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         },
         {
           "letter": "B",
           "text": "Gırtlak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنجرة"
         },
         {
           "letter": "C",
           "text": "Soluk borusu",
-          "images": []
+          "images": [],
+          "text_ar": "القصبة الهوائية"
         },
         {
           "letter": "D",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "E",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أين توجد الأوتار الصوتية؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "septum",
-          "images": []
+          "images": [],
+          "text_ar": "الحاجز"
         },
         {
           "letter": "B",
           "text": "konka",
-          "images": []
+          "images": [],
+          "text_ar": "القرن الأنفي"
         },
         {
           "letter": "C",
           "text": "ostum",
-          "images": []
+          "images": [],
+          "text_ar": "الفوهة"
         },
         {
           "letter": "D",
           "text": "sinüs",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب"
         },
         {
           "letter": "E",
           "text": "vestibulum",
-          "images": []
+          "images": [],
+          "text_ar": "الدهليز"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم البنى الشبيهة بجناح الطائرة الموجودة على الجدار الخارجي للأنف، والتي تكوّن تيارًا مضطربًا للهواء عند التنفس فيُدفع الهواء إلى الأعلى؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "yemek borusu",
-          "images": []
+          "images": [],
+          "text_ar": "المريء"
         },
         {
           "letter": "B",
           "text": "tükürük bezleri",
-          "images": []
+          "images": [],
+          "text_ar": "الغدد اللعابية"
         },
         {
           "letter": "C",
           "text": "ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "D",
           "text": "bağırsaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الأمعاء"
         },
         {
           "letter": "E",
           "text": "mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي من بنى الأعضاء الملحقة بالجهاز الهضمي؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "occipital kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم القذالي"
         },
         {
           "letter": "B",
           "text": "mandibula",
-          "images": []
+          "images": [],
+          "text_ar": "الفك السفلي"
         },
         {
           "letter": "C",
           "text": "parietal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجداري"
         },
         {
           "letter": "D",
           "text": "frontal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الجبهي"
         },
         {
           "letter": "E",
           "text": "temporal kemik",
-          "images": []
+          "images": [],
+          "text_ar": "العظم الصدغي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما العظم الواقع في منطقة الجبهة، والمعروف أيضًا بعظم الجبهة، والواقع فوق الحاجبين؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "m.rectus abdominis",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة المستقيمة البطنية"
         },
         {
           "letter": "B",
           "text": "m.restus femoris",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة المستقيمة الفخذية"
         },
         {
           "letter": "C",
           "text": "m.erector spinae",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة الناصبة للفقرات"
         },
         {
           "letter": "D",
           "text": "m.iliopsoas",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة الحرقفية القطنية"
         },
         {
           "letter": "E",
           "text": "m.quardriceps femoris",
-          "images": []
+          "images": [],
+          "text_ar": "العضلة الرباعية الفخذية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما أقوى عضلة قابضة للجذع؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "kısa kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام القصيرة"
         },
         {
           "letter": "B",
           "text": "havalı kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام الهوائية"
         },
         {
           "letter": "C",
           "text": "yassı kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام المسطحة"
         },
         {
           "letter": "D",
           "text": "uzun kemikler",
-          "images": []
+          "images": [],
+          "text_ar": "العظام الطويلة"
         },
         {
           "letter": "E",
           "text": "susamsı kemikler (sesamoid)",
-          "images": []
+          "images": [],
+          "text_ar": "العظام السمسمية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما اسم العظام التي تتربع على أوتار العضلات وأربطتها فترفع وظيفتها؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Edison",
-          "images": []
+          "images": [],
+          "text_ar": "إديسون"
         },
         {
           "letter": "B",
           "text": "Vesalius",
-          "images": []
+          "images": [],
+          "text_ar": "فيزاليوس"
         },
         {
           "letter": "C",
           "text": "Maxim",
-          "images": []
+          "images": [],
+          "text_ar": "مكسيم"
         },
         {
           "letter": "D",
           "text": "Einstein",
-          "images": []
+          "images": [],
+          "text_ar": "أينشتاين"
         },
         {
           "letter": "E",
           "text": "Paracelcus",
-          "images": []
+          "images": [],
+          "text_ar": "باراسيلسوس"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "من العالم المعروف بأنه مؤسس علم التشريح الحديث والذي عمل في هذا المجال؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "planum horizontole",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الأفقي"
         },
         {
           "letter": "B",
           "text": "planum sagittale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى السهمي"
         },
         {
           "letter": "C",
           "text": "planum transversum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المستعرض"
         },
         {
           "letter": "D",
           "text": "planum coronale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الإكليلي"
         },
         {
           "letter": "E",
           "text": "planum medianum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المتوسط"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم المستوى الذي يقسم الجسم إلى نصفين غير متساويين، أيمن وأيسر؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "B",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "C",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         },
         {
           "letter": "D",
           "text": "Yemek borusu",
-          "images": []
+          "images": [],
+          "text_ar": "المريء"
         },
         {
           "letter": "E",
           "text": "Gırtlak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنجرة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما المنطقة التي يتقاطع فيها الجهازان الهضمي والتنفسي؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "İbrik şekilli kıkırdak (cartilago arytennoidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الطرجهالي"
         },
         {
           "letter": "B",
           "text": "Yüzük şekilli kıkırdak (cartilago cricoidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الحلقي"
         },
         {
           "letter": "C",
           "text": "Boynuzcuk şekilli kıkırdak (cartilago corniculata)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف القرني"
         },
         {
           "letter": "D",
           "text": "Kalkan şekili kıkırdak (cartilago tyhroidea)",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف الدرقي"
         },
         {
           "letter": "E",
           "text": "Gırtlak kapağı kıkırdağı (cartilago epiglottica)",
-          "images": []
+          "images": [],
+          "text_ar": "غضروف لسان المزمار"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما غضروف الحنجرة المعروف عند الرجال بتفاحة آدم، والمكوّن من غضاريف إسفينية تتلاقى بزاوية أضيق؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Planum sagittale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى السهمي"
         },
         {
           "letter": "B",
           "text": "Planum transversum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المستعرض"
         },
         {
           "letter": "C",
           "text": "Planum medianum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المتوسط"
         },
         {
           "letter": "D",
           "text": "Planum coronale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الإكليلي"
         },
         {
           "letter": "E",
           "text": "Planum horizontale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الأفقي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما اسم المستوى المار بالتوازي مع الأرض والذي يقسم الجسم إلى جزأين علوي وسفلي؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Duedonum",
-          "images": []
+          "images": [],
+          "text_ar": "الاثنا عشر"
         },
         {
           "letter": "B",
           "text": "İleum",
-          "images": []
+          "images": [],
+          "text_ar": "اللفائفي"
         },
         {
           "letter": "C",
           "text": "Jejunum",
-          "images": []
+          "images": [],
+          "text_ar": "الصائم"
         },
         {
           "letter": "D",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "E",
           "text": "Caecum",
-          "images": []
+          "images": [],
+          "text_ar": "الأعور"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "القناة الصفراوية الرئيسية، المعروفة بالقناة الصفراوية المشتركة (ductus choledochus)، تصب في أي جزء من القنوات الهضمية؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Mide",
-          "images": []
+          "images": [],
+          "text_ar": "المعدة"
         },
         {
           "letter": "B",
           "text": "Bağırsaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الأمعاء"
         },
         {
           "letter": "C",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "D",
           "text": "Karaciğer",
-          "images": []
+          "images": [],
+          "text_ar": "الكبد"
         },
         {
           "letter": "E",
           "text": "Yemek borusu",
-          "images": []
+          "images": [],
+          "text_ar": "المريء"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من بنى القناة الهضمية؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Nazofarenks",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم الأنفي"
         },
         {
           "letter": "B",
           "text": "Paranasal sinüsler",
-          "images": []
+          "images": [],
+          "text_ar": "الجيوب الأنفية"
         },
         {
           "letter": "C",
           "text": "Trachea (soluk borusu)",
-          "images": []
+          "images": [],
+          "text_ar": "القصبة الهوائية"
         },
         {
           "letter": "D",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "E",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي من البنى التالية تنتمي إلى المسالك التنفسية السفلى؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Bronş",
-          "images": []
+          "images": [],
+          "text_ar": "القصبات"
         },
         {
           "letter": "B",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "C",
           "text": "Akciğerler",
-          "images": []
+          "images": [],
+          "text_ar": "الرئتان"
         },
         {
           "letter": "D",
           "text": "Ağız",
-          "images": []
+          "images": [],
+          "text_ar": "الفم"
         },
         {
           "letter": "E",
           "text": "Burun",
-          "images": []
+          "images": [],
+          "text_ar": "الأنف"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي لا ينتمي إلى الجهاز التنفسي؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Besinin alınması",
-          "images": []
+          "images": [],
+          "text_ar": "تناول الطعام"
         },
         {
           "letter": "B",
           "text": "Besinin sindirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "هضم الطعام"
         },
         {
           "letter": "C",
           "text": "Besinin yakılması ve enerjiye dönüştürülmesi",
-          "images": []
+          "images": [],
+          "text_ar": "احتراق الطعام وتحويله إلى طاقة"
         },
         {
           "letter": "D",
           "text": "Besinin dışarı atılması (dışkılama)",
-          "images": []
+          "images": [],
+          "text_ar": "إخراج الطعام (التغوّط)"
         },
         {
           "letter": "E",
           "text": "Besinin taşınması",
-          "images": []
+          "images": [],
+          "text_ar": "نقل الطعام"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من مراحل الجهاز الهضمي؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Sinus sphenoidalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الوتدي"
         },
         {
           "letter": "B",
           "text": "Sinus maxillaris",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الفكي"
         },
         {
           "letter": "C",
           "text": "Sinus frontalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الجبهي"
         },
         {
           "letter": "D",
           "text": "Sinus ethmoidalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الغربالي"
         },
         {
           "letter": "E",
           "text": "Sinus cavernosus",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الكهفي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من الجيوب الأنفية؟"
     },
     {
       "n": 26,
@@ -894,30 +1044,36 @@
         {
           "letter": "A",
           "text": "Besinlerin mekanik sindirimini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تحقيق الهضم الميكانيكي للأغذية"
         },
         {
           "letter": "B",
           "text": "Mikroorganizmalara karşı vücudun korunmasını sağlamak.",
-          "images": []
+          "images": [],
+          "text_ar": "حماية الجسم من الكائنات الدقيقة."
         },
         {
           "letter": "C",
           "text": "Vücudun dengesi (homeostaz) için gerekli olan oksijen ve karbondioksit değişiminin sağlanması",
-          "images": []
+          "images": [],
+          "text_ar": "تحقيق تبادل الأكسجين وثاني أكسيد الكربون اللازم لتوازن الجسم (الاستقرار الداخلي)"
         },
         {
           "letter": "D",
           "text": "Sesin oluşumunu (fonasyon) sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تحقيق تكوّن الصوت (التصويت)"
         },
         {
           "letter": "E",
           "text": "Vücudun hidrojen konsantrasyonunun düzenlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم تركيز الهيدروجين في الجسم"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من وظائف الجهاز التنفسي؟"
     },
     {
       "n": 27,
@@ -929,30 +1085,36 @@
         {
           "letter": "A",
           "text": "Epiglottis",
-          "images": []
+          "images": [],
+          "text_ar": "لسان المزمار"
         },
         {
           "letter": "B",
           "text": "Menisküs",
-          "images": []
+          "images": [],
+          "text_ar": "الهلالة"
         },
         {
           "letter": "C",
           "text": "Bursa",
-          "images": []
+          "images": [],
+          "text_ar": "الجراب"
         },
         {
           "letter": "D",
           "text": "Farenks",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "E",
           "text": "Plica",
-          "images": []
+          "images": [],
+          "text_ar": "الطية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم البنية الغضروفية التي تمنع دخول الطعام المبلوع إلى القصبة الهوائية؟"
     },
     {
       "n": 28,
@@ -964,30 +1126,36 @@
         {
           "letter": "A",
           "text": "Oropharynx",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم الفموي"
         },
         {
           "letter": "B",
           "text": "Laringopharynx",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم الحنجري"
         },
         {
           "letter": "C",
           "text": "Nasopharynx",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم الأنفي"
         },
         {
           "letter": "D",
           "text": "Yalancı ağız boşluğu",
-          "images": []
+          "images": [],
+          "text_ar": "تجويف الفم الكاذب"
         },
         {
           "letter": "E",
           "text": "Gerçek ağız boşluğu",
-          "images": []
+          "images": [],
+          "text_ar": "تجويف الفم الحقيقي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما اسم الفراغ الواقع بين الشفتين والأسنان؟"
     },
     {
       "n": 29,
@@ -999,30 +1167,36 @@
         {
           "letter": "A",
           "text": "Planum medianum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المتوسط"
         },
         {
           "letter": "B",
           "text": "Planum coronale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الإكليلي"
         },
         {
           "letter": "C",
           "text": "Planum transversum",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى المستعرض"
         },
         {
           "letter": "D",
           "text": "Planum sagittale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى السهمي"
         },
         {
           "letter": "E",
           "text": "Planum horizontale",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى الأفقي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم المستوى المار من يمين الجسم إلى يساره أو من يساره إلى يمينه، والذي يقسم الجسم إلى جزأين أمامي وخلفي؟"
     },
     {
       "n": 30,
@@ -1034,30 +1208,36 @@
         {
           "letter": "A",
           "text": "Yumuşak damak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنك الرخو"
         },
         {
           "letter": "B",
           "text": "Vestibulum oris",
-          "images": []
+          "images": [],
+          "text_ar": "دهليز الفم"
         },
         {
           "letter": "C",
           "text": "Cavitas oris propria",
-          "images": []
+          "images": [],
+          "text_ar": "تجويف الفم الحقيقي"
         },
         {
           "letter": "D",
           "text": "Yutak",
-          "images": []
+          "images": [],
+          "text_ar": "البلعوم"
         },
         {
           "letter": "E",
           "text": "Sert damak",
-          "images": []
+          "images": [],
+          "text_ar": "الحنك الصلب"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم الفراغ المتبقي في الفم بين الأسنان وضيق البلعوم الخلفي (isthmus faucium)؟"
     },
     {
       "n": 31,
@@ -1069,30 +1249,36 @@
         {
           "letter": "A",
           "text": "Eklem kıkırdağı",
-          "images": []
+          "images": [],
+          "text_ar": "الغضروف المفصلي"
         },
         {
           "letter": "B",
           "text": "Kapsül",
-          "images": []
+          "images": [],
+          "text_ar": "المحفظة"
         },
         {
           "letter": "C",
           "text": "Discus",
-          "images": []
+          "images": [],
+          "text_ar": "القرص"
         },
         {
           "letter": "D",
           "text": "Menisküs",
-          "images": []
+          "images": [],
+          "text_ar": "الهلالة"
         },
         {
           "letter": "E",
           "text": "Labrum",
-          "images": []
+          "images": [],
+          "text_ar": "الشفة المفصلية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم البنية الواقعة بين أجسام الفقرات، والمكوّنة من شريط ليفي حلقي يحيط بمادة هلامية؟"
     },
     {
       "n": 32,
@@ -1104,30 +1290,36 @@
         {
           "letter": "A",
           "text": "Plevra",
-          "images": []
+          "images": [],
+          "text_ar": "الجنبة"
         },
         {
           "letter": "B",
           "text": "Periton",
-          "images": []
+          "images": [],
+          "text_ar": "الصفاق"
         },
         {
           "letter": "C",
           "text": "Pia mater",
-          "images": []
+          "images": [],
+          "text_ar": "الأم الحنون"
         },
         {
           "letter": "D",
           "text": "Periost",
-          "images": []
+          "images": [],
+          "text_ar": "السمحاق"
         },
         {
           "letter": "E",
           "text": "Perikard",
-          "images": []
+          "images": [],
+          "text_ar": "التامور"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم الغشاء الذي يغلّف سطح الأمعاء وتجويف البطن؟"
     },
     {
       "n": 33,
@@ -1139,30 +1331,36 @@
         {
           "letter": "A",
           "text": "Perikard",
-          "images": []
+          "images": [],
+          "text_ar": "التامور"
         },
         {
           "letter": "B",
           "text": "Pia mater",
-          "images": []
+          "images": [],
+          "text_ar": "الأم الحنون"
         },
         {
           "letter": "C",
           "text": "Plevra",
-          "images": []
+          "images": [],
+          "text_ar": "الجنبة"
         },
         {
           "letter": "D",
           "text": "Periton",
-          "images": []
+          "images": [],
+          "text_ar": "الصفاق"
         },
         {
           "letter": "E",
           "text": "Periosteum",
-          "images": []
+          "images": [],
+          "text_ar": "السمحاق"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم الغشاء الذي يغطي الرئة؟"
     },
     {
       "n": 34,
@@ -1174,30 +1372,36 @@
         {
           "letter": "A",
           "text": "Bronşit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب القصبات"
         },
         {
           "letter": "B",
           "text": "Tonsillit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب اللوزتين"
         },
         {
           "letter": "C",
           "text": "Sinüzit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب الجيوب الأنفية"
         },
         {
           "letter": "D",
           "text": "Otit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب الأذن"
         },
         {
           "letter": "E",
           "text": "Farenjit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب البلعوم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم تجمّع السائل (المخاط) بدل الهواء داخل الجيوب الأنفية بسبب العدوى؟"
     },
     {
       "n": 35,
@@ -1209,30 +1413,36 @@
         {
           "letter": "A",
           "text": "Reflu",
-          "images": []
+          "images": [],
+          "text_ar": "الارتجاع"
         },
         {
           "letter": "B",
           "text": "Polip",
-          "images": []
+          "images": [],
+          "text_ar": "السليلة"
         },
         {
           "letter": "C",
           "text": "Ulser",
-          "images": []
+          "images": [],
+          "text_ar": "القرحة"
         },
         {
           "letter": "D",
           "text": "Fitik",
-          "images": []
+          "images": [],
+          "text_ar": "الفتق"
         },
         {
           "letter": "E",
           "text": "Gastrit",
-          "images": []
+          "images": [],
+          "text_ar": "التهاب المعدة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما اسم الأمراض التي تصيب مخاطية المعدة بضرر ناتج عن التهاب حاد أو مزمن؟"
     },
     {
       "n": 36,
@@ -1244,30 +1454,36 @@
         {
           "letter": "A",
           "text": "4",
-          "images": []
+          "images": [],
+          "text_ar": "4 فصوص"
         },
         {
           "letter": "B",
           "text": "1",
-          "images": []
+          "images": [],
+          "text_ar": "1 فص"
         },
         {
           "letter": "C",
           "text": "2",
-          "images": []
+          "images": [],
+          "text_ar": "2 فصان"
         },
         {
           "letter": "D",
           "text": "5",
-          "images": []
+          "images": [],
+          "text_ar": "5 فصوص"
         },
         {
           "letter": "E",
           "text": "3",
-          "images": []
+          "images": [],
+          "text_ar": "3 فصوص"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "من كم فصًا تتكوّن الرئة اليمنى؟"
     },
     {
       "n": 37,
@@ -1279,30 +1495,36 @@
         {
           "letter": "A",
           "text": "Sinus sphenoidalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الوتدي"
         },
         {
           "letter": "B",
           "text": "Sinus cavernosus",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الكهفي"
         },
         {
           "letter": "C",
           "text": "Sinus maxillaris",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الفكي"
         },
         {
           "letter": "D",
           "text": "Sinus frontalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الجبهي"
         },
         {
           "letter": "E",
           "text": "Sinus ethmoidalis",
-          "images": []
+          "images": [],
+          "text_ar": "الجيب الغربالي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما أكبر جيب من الجيوب الأنفية؟"
     }
   ],
   "_debug": {
