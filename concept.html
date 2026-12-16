@@ -190,7 +190,23 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
   margin-top: var(--space-8); padding-block: var(--space-5) var(--space-7);
   border-top: 1px solid var(--line);
   color: var(--ink-soft); font-size: var(--fs-label);
-  display:flex; flex-wrap:wrap; gap: var(--space-2) var(--space-5); justify-content:space-between;
+  display:flex; flex-direction:column; gap: var(--space-2);
+}
+.footer-row{
+  display:flex; flex-wrap:wrap; gap: var(--space-2) var(--space-5); justify-content:space-between; align-items:center;
+}
+.footer-stats{ display:flex; flex-wrap:wrap; gap: var(--space-3); }
+.footer-privacy{ color: var(--ink-soft); }
+
+.icon{ width:18px; height:18px; display:block; flex-shrink:0; }
+.icon-sm{ width:15px; height:15px; }
+.icon-xs{ width:10px; height:10px; }
+.icon-lg{ width:20px; height:20px; }
+
+.storage-banner{
+  background: var(--warn-soft); border-bottom: 1px solid var(--warn-line); color: var(--warn);
+  padding: var(--space-2) var(--space-4); font-size: var(--fs-small);
+  display:flex; align-items:center; justify-content:space-between; gap: var(--space-3);
 }
 
 /* ============================================================
@@ -222,7 +238,7 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
   padding: 2px 10px; border-radius: var(--radius-full);
   font-size: var(--fs-label); font-weight: 600;
   border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft);
-  white-space: nowrap;
+  max-width: 100%; overflow-wrap: anywhere;
 }
 .pill-mock{ background: var(--warn-soft); border-color: var(--warn-line); color: var(--warn); }
 .pill-unit{ background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-ink); }
@@ -304,9 +320,12 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
 }
 .crumb:hover{ background: var(--surface-2); color: var(--ink); }
 
-.page-head{ margin-bottom: var(--space-6); }
+.page-head{ margin-bottom: var(--space-5); }
 .page-head h1{ font-size: var(--fs-h1); margin-bottom: var(--space-3); }
 .page-head .meta{ display:flex; flex-wrap:wrap; gap: var(--space-2); }
+.course-filter{ margin-bottom: var(--space-6); }
+.course-filter .search{ min-height: 46px; }
+.course-filter .search input{ min-height: 44px; }
 
 .scope-section{ margin-bottom: var(--space-7); }
 .scope-head{
@@ -405,7 +424,7 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
 }
 .choice:hover{ border-color: var(--accent); background: color-mix(in srgb, var(--accent) 4%, var(--surface)); }
 .choice .letter{
-  width:36px; height:36px; border-radius: var(--radius-full);
+  min-width:36px; height:36px; padding-inline:6px; border-radius: var(--radius-full);
   border:1.5px solid var(--line-strong);
   display:inline-flex; align-items:center; justify-content:center;
   font-weight:700; font-size: var(--fs-small); color: var(--ink-soft);
@@ -475,9 +494,9 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
 .map-cell.correct{ background: var(--ok-soft); border-color: var(--ok-line); color: var(--ok); }
 .map-cell.wrong{ background: var(--bad-soft); border-color: var(--bad-line); color: var(--bad); }
 .map-cell.current{ box-shadow: 0 0 0 2px var(--focus) inset; }
-.map-cell.marked::after{
-  content:"★"; position:absolute; top:1px; inset-inline-end:3px;
-  font-size: 9px; color: var(--gold);
+.map-cell .map-mark{
+  position:absolute; top:2px; inset-inline-end:2px;
+  color: var(--gold); line-height:0;
 }
 .map-legend{ display:flex; flex-wrap:wrap; gap: var(--space-3); margin-top: var(--space-4); color: var(--ink-soft); font-size: var(--fs-label); }
 .map-legend .sw{ display:inline-block; width:12px; height:12px; border-radius:3px; border:1px solid var(--line-strong); vertical-align:-1px; margin-inline-end:4px; }
@@ -485,8 +504,8 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible{ outline: none; }
 /* ============================================================
    8. Results
    ============================================================ */
-.results-head{ margin-block: var(--space-6) var(--space-5); }
-.results-head h1{ font-size: var(--fs-h2); }
+.results-head{ margin-block: var(--space-6) var(--space-5); display:flex; align-items:center; justify-content:space-between; gap: var(--space-4); flex-wrap:wrap; }
+.results-head h1{ font-size: var(--fs-h2); margin:0; }
 
 .score-card{
   display:flex; align-items:center; gap: var(--space-6);
@@ -574,8 +593,10 @@ dialog::backdrop{ background: rgb(20 16 10 / 0.45); backdrop-filter: blur(2px); 
   *, *::before, *::after{ transition: none !important; animation: none !important; }
 }
 @media print{
-  .quiz-nav, .quiz-topbar, .masthead-controls, .footer{ display:none; }
-  body{ background:#fff; }
+  .quiz-nav, .quiz-topbar, .masthead-controls, .footer, .crumbs, .qtools, .filter-tabs, .search, .course-filter, .resume-card, .exam-card .actions, .skip-link, .storage-banner{ display:none !important; }
+  body{ background:#fff; color:#000; }
+  .shell, .quiz-main{ max-width:none; padding: 0; margin: 0; }
+  .qcard, .review-item, .score-card, .stat, .exam-card{ box-shadow:none; break-inside: avoid; border-color:#ccc; background:#fff; }
 }
 </style>
 </head>
@@ -646,7 +667,7 @@ const I18N = {
     cancel: "إلغاء",
     confirm: "تأكيد",
     quitTitle: "إنهاء الجلسة؟",
-    quitBody: "ستُحفظ إجاباتك وتוכל العودة من صفحة المقرر.",
+    quitBody: "ستُحفظ إجاباتك ويمكنك العودة من صفحة المقرر.",
     quitKeep: "متابعة المحاكاة",
     quitLeave: "إنهاء والحفظ",
     bookmark: "حفظ السؤال",
@@ -702,6 +723,13 @@ const I18N = {
     combinedFrom: "مُجمّع من {n} امتحانات",
     noExams: "لا توجد امتحانات.",
     totalLabel: "المجموع",
+    examSearchLabel: "ابحث في امتحانات هذا المقرر",
+    examSearchPlaceholder: "صفِّ حسب اسم الامتحان أو السنة…",
+    noExamSearchResults: "لا يوجد امتحان يطابق «{q}».",
+    privacyNote: "جميع إجاباتك وتفضيلاتك محفوظة محليًا على جهازك فقط — بلا حسابات أو تتبع.",
+    storageWarning: "تعذّر حفظ التقدّم محليًا (امتلأت مساحة التخزين أو حُظرت).",
+    dismiss: "إغلاق",
+    arScriptGlyph: "ع",
   },
   tr: {
     appName: "Müzakere",
@@ -734,7 +762,7 @@ const I18N = {
     unbookmark: "Kaydı kaldır",
     openSource: "Orijinal sınavı Lolonolo'da aç",
     searchLabel: "Ders ara",
-    skipTo: "Skip to content",
+    skipTo: "İçeriğe atla",
     showArabic: "Arapçayı göster",
     hideArabic: "Arapçayı gizle",
     arMissing: "Bu sorunun Arapça çevirisi yok.",
@@ -767,7 +795,7 @@ const I18N = {
     fromExam: "{name} sınavından",
     loading: "Yükleniyor…",
     errorTitle: "Veriler yüklenemedi",
-    errorBody: "Bu kavram sınav dosyalarını public/data klasöründen okur. Repoin kökünden yerel bir sunucuyla açın:",
+    errorBody: "Bu kavram sınav dosyalarını public/data klasöründen okur. Deponun kökünden yerel bir sunucuyla açın:",
     errorRetry: "Yeniden dene",
     switchLanguage: "Arapçaya geç",
     theme: "Tema",
@@ -783,6 +811,13 @@ const I18N = {
     combinedFrom: "{n} sınavdan birleştirildi",
     noExams: "Sınav yok.",
     totalLabel: "Toplam",
+    examSearchLabel: "Bu dersteki sınavlarda ara",
+    examSearchPlaceholder: "Sınav adı veya yıla göre filtrele…",
+    noExamSearchResults: "«{q}» ile eşleşen sınav yok.",
+    privacyNote: "Tüm yanıtlarınız ve tercihleriniz yalnızca cihazınızda yerel olarak saklanır — hesap veya izleme yok.",
+    storageWarning: "İlerleme yerel olarak kaydedilemedi (depolama dolu veya engelli).",
+    dismiss: "Kapat",
+    arScriptGlyph: "ع",
   },
 };
 let lang = "ar";
@@ -806,8 +841,13 @@ lang = prefs.lang === "tr" ? "tr" : "ar";
 let bookmarks = new Set();
 try { bookmarks = new Set(JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || "[]")); } catch (e) {}
 
-function savePrefs() { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) {} }
-function saveBookmarks() { try { localStorage.setItem(BOOKMARKS_KEY, JSON.stringify([...bookmarks])); } catch (e) {} }
+let storageWarning = false;
+function safeSetItem(k, v) {
+  try { localStorage.setItem(k, v); storageWarning = false; return true; }
+  catch (e) { storageWarning = true; return false; }
+}
+function savePrefs() { safeSetItem(PREFS_KEY, JSON.stringify(prefs)); }
+function saveBookmarks() { safeSetItem(BOOKMARKS_KEY, JSON.stringify([...bookmarks])); }
 
 function applyTheme() {
   const dark = prefs.theme === "dark" ||
@@ -866,11 +906,18 @@ function sortExams(exams) {
 /* A session = ordered questions from one or more exams + answers.
    Persisted per route key so reload/resume works without a backend. */
 function sessionKey(mode, examIds) { return mode + "|" + examIds.join(","); }
+function courseIdForExam(examId) {
+  if (manifest?.courses) {
+    const found = manifest.courses.find((c) => c.exams.some((e) => e.examId === examId));
+    if (found) return found.courseId;
+  }
+  return String(examId || "").split("__")[0];
+}
 function loadSessionState(key) {
   try { return JSON.parse(localStorage.getItem(SESSION_PREFIX + key)) || null; } catch (e) { return null; }
 }
 function saveSessionState(key, state) {
-  try { localStorage.setItem(SESSION_PREFIX + key, JSON.stringify(state)); } catch (e) { /* quota */ }
+  safeSetItem(SESSION_PREFIX + key, JSON.stringify(state));
 }
 function clearSessionState(key) { try { localStorage.removeItem(SESSION_PREFIX + key); } catch (e) {} }
 
@@ -894,7 +941,8 @@ async function buildSession(mode, examIds, courseId) {
   if (!state || state.examIds?.join(",") !== examIds.join(",")) {
     state = { mode, examIds, answers: {}, revealed: {}, current: 0, startedAt: Date.now(), submitted: false };
   }
-  return { key, mode, examIds, courseId: courseId || examIds[0].split("__")[0], exams, questions, state };
+  const resolvedCourseId = courseId || exams[0]?.courseId || courseIdForExam(examIds[0]);
+  return { key, mode, examIds, courseId: resolvedCourseId, exams, questions, state };
 }
 
 function computeResults(session) {
@@ -926,7 +974,10 @@ function parseRoute() {
     }
     return { view: "quiz", mode, examIds: [parts[2]] };
   }
-  if (parts[0] === "results" && parts[1]) return { view: "results", key: decodeURIComponent(parts[1]) };
+  if (parts[0] === "results" && parts[1]) {
+    if (parts[2]) return { view: "results", courseId: decodeURIComponent(parts[1]), key: decodeURIComponent(parts[2]) };
+    return { view: "results", key: decodeURIComponent(parts[1]) };
+  }
   return { view: "home" };
 }
 
@@ -962,7 +1013,7 @@ async function render() {
       current = await buildSession(route.mode, examIds, route.courseId);
       app.innerHTML = quizView();
       afterQuizRender();
-    } else if (route.view === "results") app.innerHTML = await resultsView(route.key);
+    } else if (route.view === "results") app.innerHTML = await resultsView(route.key, route.courseId);
     else app.innerHTML = await homeView();
   } catch (err) {
     app.innerHTML = errorView(err);
@@ -976,19 +1027,44 @@ async function render() {
 }
 window.addEventListener("hashchange", render);
 
-/* ---------- 6. Shared fragments ---------- */
+/* ---------- 6. Shared fragments & unified SVG icons ---------- */
+const ICON_PATHS = {
+  search: `<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>`,
+  close: `<path d="M18 6 6 18"/><path d="m6 6 12 12"/>`,
+  "arrow-left": `<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>`,
+  "arrow-right": `<path d="m12 5 7 7-7 7"/><path d="M5 12h14"/>`,
+  sun: `<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>`,
+  moon: `<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>`,
+  star: `<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>`,
+  "star-filled": `<polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>`,
+  external: `<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>`,
+  grid: `<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>`,
+  check: `<path d="M20 6 9 17l-5-5"/>`,
+  x: `<path d="M18 6 6 18"/><path d="m6 6 12 12"/>`,
+  help: `<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>`,
+};
+function icon(name, cls = "") {
+  const body = ICON_PATHS[name] || "";
+  return `<svg class="icon${cls ? " " + cls : ""}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+}
+function storageBanner() {
+  if (!storageWarning) return "";
+  return `<div class="storage-banner" role="alert"><span>${esc(t("storageWarning"))}</span><button class="btn btn-ghost btn-small" data-action="dismiss-storage" aria-label="${esc(t("dismiss"))}">${icon("close", "icon-sm")}</button></div>`;
+}
 function headerControls() {
+  const isDark = document.documentElement.dataset.theme === "dark";
   return `
     <div class="masthead-controls">
       <button class="btn btn-ghost btn-small" data-action="lang" title="${esc(t("switchLanguage"))}">
         <span>${lang === "ar" ? "Türkçe" : "العربية"}</span><span class="visually-hidden"> — ${esc(t("switchLanguage"))}</span>
       </button>
       <button class="btn btn-ghost btn-small" data-action="theme" title="${esc(t("theme"))}"
-        aria-label="${esc(t("theme"))}"><span aria-hidden="true">${document.documentElement.dataset.theme === "dark" ? "☾" : "☀"}</span></button>
+        aria-label="${esc(t("theme"))}">${icon(isDark ? "moon" : "sun")}</button>
     </div>`;
 }
 function masthead() {
   return `
+    ${storageBanner()}
     <header class="masthead shell">
       <div class="masthead-top">
         <div class="brand">
@@ -1002,17 +1078,25 @@ function masthead() {
 function footer() {
   const m = manifest;
   const stats = m ? `
-    <span><b>${fmt(m.courses.length)}</b> ${esc(t("courses"))}</span>
-    <span><b>${fmt(m.courses.reduce((a, c) => a + c.exams.length, 0))}</b> ${esc(t("unitExam"))}</span>
-    <span><b>${fmt(m.courses.reduce((a, c) => a + c.exams.reduce((x, e) => x + e.questionCount, 0), 0))}</b> ${esc(t("unitQuestion"))}</span>` : "";
+    <div class="footer-stats">
+      <span><b>${fmt(m.courses.length)}</b> ${esc(t("courses"))}</span>
+      <span><b>${fmt(m.courses.reduce((a, c) => a + c.exams.length, 0))}</b> ${esc(t("unitExam"))}</span>
+      <span><b>${fmt(m.courses.reduce((a, c) => a + c.exams.reduce((x, e) => x + e.questionCount, 0), 0))}</b> ${esc(t("unitQuestion"))}</span>
+    </div>` : "";
   return `
     <footer class="footer shell">
-      <span>${esc(t("conceptNote"))}</span>
-      <span>${stats}</span>
+      <div class="footer-row">
+        <span>${esc(t("conceptNote"))}</span>
+        ${stats}
+      </div>
+      <div class="footer-row footer-privacy">
+        <span>${esc(t("privacyNote"))}</span>
+        <a href="https://github.com/abdullah-alnahas/auzef-quiz" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </footer>`;
 }
 function crumbs(href, label) {
-  return `<nav class="crumbs shell"><a class="crumb" href="${href}"><span aria-hidden="true">${lang === "ar" ? "→" : "←"}</span> ${esc(label)}</a></nav>`;
+  return `${storageBanner()}<nav class="crumbs shell"><a class="crumb" href="${href}">${icon(lang === "ar" ? "arrow-right" : "arrow-left", "icon-sm")} ${esc(label)}</a></nav>`;
 }
 function arabicBlock(text, images) {
   if (!text && !(images && images.length)) return "";
@@ -1062,18 +1146,21 @@ function properCase(name) {
 }
 
 let searchQuery = "";
+let examSearchQuery = "";
 async function homeView() {
   const m = await loadManifest();
   document.title = t("appName");
   const q = searchQuery.trim().toLocaleLowerCase("tr-TR");
   const courses = m.courses.filter((c) => !q || properCase(c.course).toLocaleLowerCase("tr-TR").includes(q));
   const last = (() => { try { return JSON.parse(localStorage.getItem(LAST_KEY) || "null"); } catch (e) { return null; } })();
+  const lastState = last?.examIds?.length ? loadSessionState(sessionKey(last.mode, last.examIds)) : null;
+  const canResume = Boolean(lastState && !lastState.submitted && Object.keys(lastState.answers || {}).length > 0);
 
-  const resume = last && last.examIds?.length ? `
+  const resume = canResume ? `
     <div class="resume-card">
       <div>
         <div class="label">${esc(t("resume"))}</div>
-        <div class="what">${esc(t("resumeWhat", { mode: last.mode === "exam" ? t("exam") : t("practice"), n: fmt(last.questionCount || 0) }))}</div>
+        <div class="what">${last.title ? `<bdi lang="tr">${esc(last.title)}</bdi> · ` : ""}${esc(t("resumeWhat", { mode: last.mode === "exam" ? t("exam") : t("practice"), n: fmt(last.questionCount || 0) }))}</div>
       </div>
       <a class="btn btn-primary" href="#${esc(last.href)}">${esc(t("resume"))}</a>
     </div>` : "";
@@ -1088,7 +1175,7 @@ async function homeView() {
             <span class="course-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
             <span class="course-name"><bdi lang="tr">${esc(properCase(c.course))}</bdi></span>
             <span class="course-meta">${fmt(c.exams.length)} ${esc(t("unitExam"))} · ${fmt(qs)} ${esc(t("unitQuestion"))}</span>
-            <span class="course-arrow" aria-hidden="true">${lang === "ar" ? "←" : "→"}</span>
+            <span class="course-arrow" aria-hidden="true">${icon(lang === "ar" ? "arrow-left" : "arrow-right", "icon-sm")}</span>
           </a>
         </li>`;
       }).join("")}
@@ -1105,12 +1192,10 @@ async function homeView() {
         <h1>${esc(t("courses"))}</h1>
         <label class="field-label" for="course-search">${esc(t("searchLabel"))}</label>
         <div class="search">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
-          </svg>
+          ${icon("search")}
           <input id="course-search" type="search" placeholder="${esc(t("searchPlaceholder"))}"
             value="${esc(searchQuery)}" data-action="search-input" autocomplete="off" />
-          ${searchQuery ? `<button class="clear" data-action="clear-search" aria-label="${esc(t("clearSearch"))}">×</button>` : ""}
+          ${searchQuery ? `<button class="clear" data-action="clear-search" aria-label="${esc(t("clearSearch"))}">${icon("close", "icon-sm")}</button>` : ""}
         </div>
       </section>
       ${resume}
@@ -1120,17 +1205,22 @@ async function homeView() {
 }
 
 /* ---------- 8. Course view ---------- */
+let lastCourseId = "";
 async function courseView(courseId) {
   const m = await loadManifest();
   const course = courseById(courseId);
   if (!course) throw new Error("course not found: " + courseId);
+  if (lastCourseId !== courseId) { lastCourseId = courseId; examSearchQuery = ""; }
   document.title = `${properCase(course.course)} — ${t("appName")}`;
   const totalQ = course.exams.reduce((a, e) => a + e.questionCount, 0);
+  const eq = examSearchQuery.trim().toLocaleLowerCase("tr-TR");
+  const filteredExams = eq
+    ? course.exams.filter((e) => e.exam.toLocaleLowerCase("tr-TR").includes(eq))
+    : course.exams;
 
   const sections = SCOPE_ORDER.map((scope) => {
-    const exams = sortExams(course.exams.filter((e) => scopeOf(e) === scope));
+    const exams = sortExams(filteredExams.filter((e) => scopeOf(e) === scope));
     if (!exams.length) return "";
-    const ids = exams.map((e) => e.examId).join(",");
     return `
       <section class="scope-section" aria-labelledby="scope-${scope}">
         <div class="scope-head">
@@ -1139,16 +1229,20 @@ async function courseView(courseId) {
         </div>
         <div class="exam-grid">
           ${exams.map((e) => examCard(e, course)).join("")}
-          <div class="exam-card" style="justify-content:center;align-items:center;background:transparent;border-style:dashed">
+          ${!eq ? `<div class="exam-card" style="justify-content:center;align-items:center;background:transparent;border-style:dashed">
             <div class="qcount" style="text-align:center">${esc(t("combinedFrom", { n: fmt(exams.length) }))}</div>
             <div class="actions" style="width:100%">
               <button class="btn" data-action="start-scope" data-mode="practice" data-course="${esc(course.courseId)}" data-groups="${scope}">${esc(t("practice"))}</button>
               <button class="btn" data-action="start-scope" data-mode="exam" data-course="${esc(course.courseId)}" data-groups="${scope}">${esc(t("examShort"))}</button>
             </div>
-          </div>
+          </div>` : ""}
         </div>
       </section>`;
   }).join("");
+
+  const emptyBlock = eq
+    ? `<div class="empty-note"><p>${esc(t("noExamSearchResults", { q: examSearchQuery }))}</p><p style="margin-top:12px"><button class="btn btn-small" data-action="clear-exam-search">${esc(t("clearSearch"))}</button></p></div>`
+    : `<div class="empty-note">${esc(t("noExams"))}</div>`;
 
   return `
     ${crumbs("#/", t("backToCourses"))}
@@ -1160,7 +1254,16 @@ async function courseView(courseId) {
           <span class="pill">${fmt(totalQ)} ${esc(t("unitQuestion"))}</span>
         </div>
       </div>
-      ${sections || `<div class="empty-note">${esc(t("noExams"))}</div>`}
+      <div class="course-filter">
+        <label class="field-label" for="exam-search">${esc(t("examSearchLabel"))}</label>
+        <div class="search">
+          ${icon("search")}
+          <input id="exam-search" type="search" placeholder="${esc(t("examSearchPlaceholder"))}"
+            value="${esc(examSearchQuery)}" data-action="exam-search-input" autocomplete="off" />
+          ${examSearchQuery ? `<button class="clear" data-action="clear-exam-search" aria-label="${esc(t("clearSearch"))}">${icon("close", "icon-sm")}</button>` : ""}
+        </div>
+      </div>
+      ${sections || emptyBlock}
     </main>
     ${footer()}`;
 }
@@ -1191,7 +1294,8 @@ function quizView() {
   const revealed = isPractice && s.state.revealed[q.id];
   const selected = s.state.answers[q.id];
 
-  const choices = q.data.choices.map((c) => {
+  const activeChoiceIdx = Math.max(0, q.data.choices.findIndex((c) => c.letter === selected));
+  const choices = q.data.choices.map((c, idx) => {
     const letter = c.letter;
     let cls = "choice";
     if (revealed && q.data.answer) {
@@ -1200,10 +1304,11 @@ function quizView() {
     }
     const pressed = letter === selected;
     const disabled = revealed ? "disabled" : "";
+    const tabIdx = revealed ? "" : `tabindex="${idx === activeChoiceIdx ? 0 : -1}"`;
     return `
       <li>
         <button class="${cls}" data-action="choose" data-qid="${esc(q.id)}" data-letter="${esc(letter)}"
-          aria-pressed="${pressed}" ${disabled}>
+          aria-pressed="${pressed}" ${tabIdx} ${disabled}>
           <span class="letter" aria-hidden="true">${esc(letter)}</span>
           <span class="body">
             <span class="tr" dir="ltr" lang="tr">${esc(c.turkish?.text || "")}</span>
@@ -1217,7 +1322,7 @@ function quizView() {
   if (revealed && !q.data.answer) {
     feedback = `
       <div class="feedback unk" role="status">
-        <span class="mark" aria-hidden="true">?</span>
+        <span class="mark" aria-hidden="true">${icon("help", "icon-lg")}</span>
         <div>
           <div class="verdict">${esc(t("unknownKey"))}</div>
           <div class="detail">${esc(t("answerUnavailable"))}</div>
@@ -1228,7 +1333,7 @@ function quizView() {
     const correctChoice = q.data.choices.find((c) => c.letter === q.data.answer);
     feedback = `
       <div class="feedback ${ok ? "ok" : "bad"}" role="status">
-        <span class="mark" aria-hidden="true">${ok ? "✓" : "✗"}</span>
+        <span class="mark" aria-hidden="true">${icon(ok ? "check" : "x", "icon-lg")}</span>
         <div>
           <div class="verdict">${esc(ok ? t("correct") : t("incorrect"))}</div>
           ${!ok && q.data.answer ? `<div class="detail">${esc(t("correctAnswer"))}: <bdi>${esc(q.data.answer)}</bdi>${correctChoice?.turkish?.text ? ` — ${esc(correctChoice.turkish.text)}` : ""}</div>` : ""}
@@ -1247,9 +1352,10 @@ function quizView() {
         : `<button class="btn btn-primary" data-action="next">${esc(t("next"))}</button>`);
 
   return `
+    ${storageBanner()}
     <header class="quiz-topbar">
       <div class="quiz-topbar-inner">
-        <button class="btn btn-ghost btn-icon" data-action="quit" aria-label="${esc(t("back"))}">${lang === "ar" ? "→" : "←"}</button>
+        <button class="btn btn-ghost btn-icon" data-action="quit" aria-label="${esc(t("back"))}">${icon(lang === "ar" ? "arrow-right" : "arrow-left")}</button>
         <h1 class="title"><bdi lang="tr">${esc(s.exams.length > 1 ? t("combinedFrom", { n: fmt(s.exams.length) }) : s.exams[0].exam)}</bdi></h1>
         <div class="pos">${esc(t("questionOf", { a: fmt(s.state.current + 1), n: fmt(total) }))}</div>
         ${s.mode === "exam" ? `<button class="btn btn-primary btn-small" data-action="submit">${esc(t("submit"))}</button>` : ""}
@@ -1264,13 +1370,13 @@ function quizView() {
           <span class="spacer"></span>
           <div class="qtools">
             ${q.sourceUrl ? `<a class="tool-btn" href="${esc(q.sourceUrl)}" target="_blank" rel="noopener"
-              aria-label="${esc(t("openSource"))}" title="${esc(t("openSource"))}">↗</a>` : ""}
+              aria-label="${esc(t("openSource"))}" title="${esc(t("openSource"))}">${icon("external", "icon-sm")}</a>` : ""}
             <button class="tool-btn" data-action="bookmark" data-qid="${esc(q.id)}"
               aria-pressed="${bookmarks.has(q.id)}" aria-label="${esc(bookmarks.has(q.id) ? t("unbookmark") : t("bookmark"))}"
-              title="${esc(bookmarks.has(q.id) ? t("unbookmark") : t("bookmark"))}">${bookmarks.has(q.id) ? "★" : "☆"}</button>
+              title="${esc(bookmarks.has(q.id) ? t("unbookmark") : t("bookmark"))}">${icon(bookmarks.has(q.id) ? "star-filled" : "star", "icon-sm")}</button>
             <button class="tool-btn" data-action="toggle-ar" aria-pressed="${prefs.showArabic}"
               aria-label="${esc(prefs.showArabic ? t("hideArabic") : t("showArabic"))}"
-              title="${esc(prefs.showArabic ? t("hideArabic") : t("showArabic"))}">ع</button>
+              title="${esc(prefs.showArabic ? t("hideArabic") : t("showArabic"))}"><span style="font-family:var(--font-serif-ar);font-weight:700">${esc(t("arScriptGlyph"))}</span></button>
           </div>
         </div>
         <div class="stem" id="q-stem" dir="ltr" lang="tr">${esc(q.data.turkish?.text || "")}</div>
@@ -1290,29 +1396,32 @@ function quizView() {
     <nav class="quiz-nav" aria-label="${esc(t("questionNavigator"))}">
       <div class="quiz-nav-inner">
         <button class="btn" data-action="prev" ${s.state.current === 0 ? "disabled" : ""}>${esc(t("previous"))}</button>
-        <button class="btn btn-map" data-action="map" aria-label="${esc(t("questionNavigator"))}" title="${esc(t("questionNavigator"))}">▦</button>
+        <button class="btn btn-map" data-action="map" aria-label="${esc(t("questionNavigator"))}" title="${esc(t("questionNavigator"))}">${icon("grid")}</button>
         ${navButtons}
       </div>
     </nav>`;
 }
 
 function afterQuizRender() {
-  try {
-    localStorage.setItem(LAST_KEY, JSON.stringify({
-      href: location.hash.slice(1),
-      mode: current.mode,
-      questionCount: current.questions.length,
-      examIds: current.examIds,
-    }));
-  } catch (e) {}
+  if (current.state.submitted) return;
+  safeSetItem(LAST_KEY, JSON.stringify({
+    href: location.hash.slice(1),
+    mode: current.mode,
+    questionCount: current.questions.length,
+    examIds: current.examIds,
+    courseId: current.courseId,
+    title: current.exams.length > 1 ? t("combinedFrom", { n: fmt(current.exams.length) }) : current.exams[0]?.exam,
+  }));
 }
 
 /* ---------- 10. Results view ---------- */
 let reviewFilter = "all";
-async function resultsView(key) {
+async function resultsView(key, routeCourseId) {
+  await loadManifest();
   const [mode, idsStr] = key.split("|");
   const examIds = idsStr.split(",");
-  const session = await buildSession(mode === "exam" ? "exam" : "practice", examIds, examIds[0].split("__")[0]);
+  const resolvedCourseId = routeCourseId || courseIdForExam(examIds[0]);
+  const session = await buildSession(mode === "exam" ? "exam" : "practice", examIds, resolvedCourseId);
   current = session; // retry from a freshly loaded results URL must work
   document.title = `${t("results")} — ${t("appName")}`;
   const r = computeResults(session);
@@ -1328,15 +1437,19 @@ async function resultsView(key) {
   const C = 2 * Math.PI * 52;
   const pct = r.percent ?? 0;
   const ringOffset = C * (1 - pct / 100);
+  const backCourseId = session.courseId || resolvedCourseId;
 
   const items = filtered.length ? filtered.map((q) => reviewItem(q, state)).join("") :
     `<div class="empty-note">${esc(t("noReviewItems"))}</div>`;
 
   return `
-    ${crumbs(`#/course/${questions[0]?.examId?.split("__")[0] || ""}`, properCase(courseById(questions[0]?.examId?.split("__")[0])?.course || "") || t("backToCourses"))}
+    ${crumbs(`#/course/${esc(backCourseId)}`, properCase(courseById(backCourseId)?.course || "") || t("backToCourses"))}
     <main class="shell" id="main">
       <div class="results-head">
         <h1>${esc(t("results"))}</h1>
+        <button class="tool-btn" data-action="toggle-ar" aria-pressed="${prefs.showArabic}"
+          aria-label="${esc(prefs.showArabic ? t("hideArabic") : t("showArabic"))}"
+          title="${esc(prefs.showArabic ? t("hideArabic") : t("showArabic"))}"><span style="font-family:var(--font-serif-ar);font-weight:700">${esc(t("arScriptGlyph"))}</span></button>
       </div>
       <div class="score-card">
         <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(t("score"))}: ${r.percent ?? "—"}%">
@@ -1349,7 +1462,7 @@ async function resultsView(key) {
           <div class="note">${esc(t("scoreNote"))}</div>
           <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
             <button class="btn btn-primary" data-action="retry">${esc(t("tryAgain"))}</button>
-            <a class="btn" href="#/course/${esc(questions[0]?.examId?.split("__")[0] || "")}">${esc(t("backToCourses"))}</a>
+            <a class="btn" href="#/course/${esc(backCourseId)}">${esc(t("backToCourses"))}</a>
           </div>
         </div>
       </div>
@@ -1375,9 +1488,9 @@ function reviewItem(q, state) {
   const choices = q.data.choices.map((c) => {
     let cls = "choice";
     let tag = "";
-    if (c.letter === q.data.answer) { cls += " correct"; tag = `<span class="your-answer-tag" style="color:var(--ok)">✓ ${esc(t("correctAnswer"))}</span>`; }
-    if (q.data.answer && c.letter === chosen && c.letter !== q.data.answer) { cls += " wrong"; tag = `<span class="your-answer-tag" style="color:var(--bad)">✗ ${esc(t("yourAnswer"))}</span>`; }
-    if (c.letter === chosen && c.letter === q.data.answer) { tag = `<span class="your-answer-tag" style="color:var(--ok)">✓ ${esc(t("yourAnswer"))}</span>`; }
+    if (c.letter === q.data.answer) { cls += " correct"; tag = `<span class="your-answer-tag" style="color:var(--ok);display:inline-flex;align-items:center;gap:4px">${icon("check", "icon-sm")} ${esc(t("correctAnswer"))}</span>`; }
+    if (q.data.answer && c.letter === chosen && c.letter !== q.data.answer) { cls += " wrong"; tag = `<span class="your-answer-tag" style="color:var(--bad);display:inline-flex;align-items:center;gap:4px">${icon("x", "icon-sm")} ${esc(t("yourAnswer"))}</span>`; }
+    if (c.letter === chosen && c.letter === q.data.answer) { tag = `<span class="your-answer-tag" style="color:var(--ok);display:inline-flex;align-items:center;gap:4px">${icon("check", "icon-sm")} ${esc(t("yourAnswer"))}</span>`; }
     return `
       <li>
         <div class="${cls}">
@@ -1393,12 +1506,12 @@ function reviewItem(q, state) {
 
   const stem = (q.data.turkish?.text || "").slice(0, 90);
   return `
-    <details class="review-item">
+    <details class="review-item" open>
       <summary>
         <span class="rnum">${fmt(q.number)}</span>
         <span class="rtext" dir="ltr" lang="tr">${esc(stem)}${(q.data.turkish?.text || "").length > 90 ? "…" : ""}</span>
-        ${!q.data.answer ? `<span class="pill rtap pill-mock">${esc(t("unknownKey"))}</span>` : ""}
-        ${bookmarks.has(q.id) ? `<span class="rtag" title="${esc(t("bookmark"))}">★</span>` : ""}
+        ${!q.data.answer ? `<span class="pill rtag pill-mock">${esc(t("unknownKey"))}</span>` : ""}
+        ${bookmarks.has(q.id) ? `<span class="rtag" title="${esc(t("bookmark"))}" style="color:var(--gold)">${icon("star-filled", "icon-sm")}</span>` : ""}
       </summary>
       <div class="rbody">
         <div class="stem" dir="ltr" lang="tr">${esc(q.data.turkish?.text || "")}</div>
@@ -1456,8 +1569,9 @@ function openMap() {
     if (isPractice && s.state.revealed[q.id] && hasKey) cls += s.state.answers[q.id] === q.data.answer ? " correct" : " wrong";
     else if (s.state.answers[q.id]) cls += " answered";
     if (i === s.state.current) cls += " current";
-    if (bookmarks.has(q.id)) cls += " marked";
-    return `<button class="${cls}" data-action="goto" data-index="${i}" aria-label="${esc(t("questionOf", { a: fmt(q.number), n: fmt(s.questions.length) }))}">${fmt(q.number)}</button>`;
+    const marked = bookmarks.has(q.id);
+    if (marked) cls += " marked";
+    return `<button class="${cls}" data-action="goto" data-index="${i}" aria-label="${esc(t("questionOf", { a: fmt(q.number), n: fmt(s.questions.length) }))}">${fmt(q.number)}${marked ? `<span class="map-mark" aria-hidden="true">${icon("star-filled", "icon-xs")}</span>` : ""}</button>`;
   }).join("");
   const legend = isPractice
     ? [["correct", t("correct")], ["wrong", t("incorrect")], ["answered", t("answered")]]
@@ -1487,6 +1601,15 @@ document.addEventListener("click", async (e) => {
     case "clear-search": {
       searchQuery = ""; render();
       const input = $("#course-search"); if (input) input.focus();
+      break;
+    }
+    case "clear-exam-search": {
+      examSearchQuery = ""; render();
+      const input = $("#exam-search"); if (input) input.focus();
+      break;
+    }
+    case "dismiss-storage": {
+      storageWarning = false; rerender();
       break;
     }
     case "start-scope": {
@@ -1552,14 +1675,18 @@ document.addEventListener("click", async (e) => {
     }
     case "retry": {
       if (!current) break;
+      const cid = current.courseId || courseIdForExam(current.examIds[0]);
       current.state = { mode: current.mode, examIds: current.examIds, answers: {}, revealed: {}, current: 0, startedAt: Date.now(), submitted: false };
       saveSessionState(current.key, current.state);
-      location.hash = `#/quiz/${current.mode}/${current.examIds.length === 1 ? current.examIds[0] : "scope/" + current.examIds[0].split("__")[0] + "/" + currentScopeGroups()}`;
+      location.hash = `#/quiz/${current.mode}/${current.examIds.length === 1 ? current.examIds[0] : "scope/" + cid + "/" + currentScopeGroups()}`;
       break;
     }
     case "retry-load": { manifest = null; examCache.clear(); render(); break; }
     case "finish": {
       if (!current) break;
+      current.state.submitted = true;
+      saveSessionState(current.key, current.state);
+      try { localStorage.removeItem(LAST_KEY); } catch (e) {}
       goToResults(current);
       break;
     }
@@ -1572,6 +1699,7 @@ document.addEventListener("click", async (e) => {
       }
       current.state.submitted = true;
       saveSessionState(current.key, current.state);
+      try { localStorage.removeItem(LAST_KEY); } catch (e) {}
       goToResults(current);
       break;
     }
@@ -1583,7 +1711,7 @@ document.addEventListener("click", async (e) => {
         if (!ok) break;
       }
       saveSessionState(current.key, current.state);
-      location.hash = "#/course/" + (current.courseId || current.examIds[0].split("__")[0]);
+      location.hash = "#/course/" + (current.courseId || courseIdForExam(current.examIds[0]));
       break;
     }
   }
@@ -1591,7 +1719,7 @@ document.addEventListener("click", async (e) => {
 
 function currentScopeGroups() {
   // derive scope groups from the exam ids of the current session (for retry routing)
-  const course = courseById(current.examIds[0].split("__")[0]);
+  const course = courseById(current.courseId || courseIdForExam(current.examIds[0]));
   if (!course) return "vize";
   const groups = new Set(current.examIds.map((id) => scopeOf(course.exams.find((e) => e.examId === id))).filter(Boolean));
   return [...groups].join(",");
@@ -1599,10 +1727,29 @@ function currentScopeGroups() {
 
 function goToResults(session) {
   const key = encodeURIComponent(sessionKey(session.mode, session.examIds));
-  location.hash = `#/results/${key}`;
+  const cid = encodeURIComponent(session.courseId || courseIdForExam(session.examIds[0]));
+  location.hash = `#/results/${cid}/${key}`;
 }
 
-/* search input */
+/* arrow-key roving navigation inside quiz choices */
+document.addEventListener("keydown", (e) => {
+  const btn = e.target.closest?.(".choices .choice:not(:disabled)");
+  if (!btn) return;
+  const list = $$(".choices .choice:not(:disabled)", btn.closest(".choices"));
+  if (list.length < 2) return;
+  const idx = list.indexOf(btn);
+  let next = -1;
+  if (e.key === "ArrowDown" || e.key === "ArrowRight") next = (idx + 1) % list.length;
+  else if (e.key === "ArrowUp" || e.key === "ArrowLeft") next = (idx - 1 + list.length) % list.length;
+  else if (e.key === "Home") next = 0;
+  else if (e.key === "End") next = list.length - 1;
+  if (next < 0) return;
+  e.preventDefault();
+  list.forEach((b, i) => b.setAttribute("tabindex", i === next ? "0" : "-1"));
+  list[next].focus();
+});
+
+/* search inputs */
 document.addEventListener("input", (e) => {
   if (e.target.matches('[data-action="search-input"]')) {
     searchQuery = e.target.value;
@@ -1610,6 +1757,15 @@ document.addEventListener("input", (e) => {
     rerenderTimer = setTimeout(() => {
       render().then(() => {
         const input = $("#course-search");
+        if (input) { input.focus(); input.setSelectionRange(input.value.length, input.value.length); }
+      });
+    }, 120);
+  } else if (e.target.matches('[data-action="exam-search-input"]')) {
+    examSearchQuery = e.target.value;
+    clearTimeout(rerenderTimer);
+    rerenderTimer = setTimeout(() => {
+      render().then(() => {
+        const input = $("#exam-search");
         if (input) { input.focus(); input.setSelectionRange(input.value.length, input.value.length); }
       });
     }, 120);

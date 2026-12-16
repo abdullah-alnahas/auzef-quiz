@@ -10,7 +10,7 @@ import { writeFileSync } from "node:fs";
 const BASE = process.env.CONCEPT_BASE || "http://127.0.0.1:8124/concept.html";
 const WAITE = { home: ".course-row", course: ".exam-card", quiz: ".qcard", results: ".score-card", error: ".error-view h1", empty: ".empty-note" };
 
-const out = { base: BASE, runs: {}, overflow: [], keyboard: null, dialogs: null, targets: [], motion: null, titles: {}, nav: null, fonts: null, viewportMeta: null };
+const out = { base: BASE, runs: {}, overflow: [], keyboard: null, roving: null, printOk: null, courseFilter: null, resumeAfterSubmit: null, dialogs: null, targets: [], motion: null, titles: {}, nav: null, fonts: null, viewportMeta: null };
 
 const browser = await chromium.launch();
 
@@ -130,7 +130,7 @@ async function axeRun(page, label) {
       return { lcp, cls: Math.round(cls * 1000) / 1000, clickToPaintMs: inp };
     });
     out.perf.externalRequests = reqs.filter((u) => !u.startsWith("http://127.0.0.1:8124/") && !u.startsWith("data:")).length;
-    await page.goBack();
+    await page.goto(BASE + "#/");
     await page.waitForSelector(".course-row");
   }
   out.fonts = await page.evaluate(async () => {
@@ -156,6 +156,34 @@ async function axeRun(page, label) {
     });
   }
   out.keyboard = { choiceFocusRing: hitChoice };
+  // roving arrow-key navigation inside choice group
+  await page.keyboard.press("ArrowDown");
+  out.roving = await page.evaluate(() => ({
+    letter: document.activeElement?.getAttribute("data-letter") || null,
+    tabindex: document.activeElement?.getAttribute("tabindex") || null,
+  }));
+  // print stylesheet check
+  await page.emulateMedia({ media: "print" });
+  out.printOk = await page.evaluate(() => ({
+    navHidden: getComputedStyle(document.querySelector(".quiz-nav")).display === "none",
+    topbarHidden: getComputedStyle(document.querySelector(".quiz-topbar")).display === "none",
+    qcardVisible: getComputedStyle(document.querySelector(".qcard")).display !== "none",
+  }));
+  await page.emulateMedia({ media: "screen" });
+  // per-course exam filter check
+  await gotoState(page, "course");
+  const initialCards = await page.locator(".exam-card").count();
+  await page.fill("#exam-search", "2024");
+  await page.waitForTimeout(220);
+  const filteredCards = await page.locator(".exam-card").count();
+  await page.click('[data-action="clear-exam-search"]');
+  await page.waitForTimeout(100);
+  const restoredCards = await page.locator(".exam-card").count();
+  out.courseFilter = { initialCards, filteredCards, restoredCards };
+  // resume card hidden after submission
+  await gotoState(page, "results");
+  await gotoState(page, "home");
+  out.resumeAfterSubmit = await page.locator(".resume-card").count();
   // dialogs: focus containment, Esc, focus return
   await gotoState(page, "quiz-practice");
   await page.click('[data-action="map"]');
