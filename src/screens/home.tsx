@@ -16,7 +16,7 @@ function fold(value: string): string {
     .toLowerCase();
 }
 
-export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
+export function Home({ manifest, prefs, updatePref: _updatePref, navigate: _navigate }: ScreenProps) {
   const [query, setQuery] = useState("");
   const [sessions, setSessions] = useState<StoredSession[]>([]);
   const [confirmReset, setConfirmReset] = useState(false);
@@ -38,45 +38,42 @@ export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
     .sort((a, b) => b.updatedAt - a.updatedAt)[0];
   const resumeExam = resume ? examById.get(resume.examId) : undefined;
 
-  const touched = new Set(
-    sessions.filter((s) => Object.keys(s.answers).length > 0).map((s) => s.examId),
-  );
+
 
   return (
     <div class="stack">
-      <section class="hero">
-        <h1>{t(prefs.lang, "appName")}</h1>
-        <p class="muted">{t(prefs.lang, "tagline")}</p>
+      <section class="home-hero">
+        <h1>{t(prefs.lang, "courses")}</h1>
+        <label class="field-label" for="course-search">{t(prefs.lang, "searchLabel")}</label>
+        <div class="search">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="course-search" type="search" placeholder={t(prefs.lang, "searchPlaceholder")}
+            value={query} data-action="search-input" autocomplete="off" onInput={(event) => setQuery((event.target as HTMLInputElement).value)} />
+          {query &&
+            <button class="clear" data-action="clear-search" aria-label={t(prefs.lang, "clearSearch")}>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          }
+        </div>
       </section>
 
       {resume && resumeExam && (
-        <button
-          type="button"
-          class="resume-card"
-          onClick={() => navigate(`/quiz/${resume.examId}/${resume.mode}`)}
-        >
-          <span class="resume-label">{t(prefs.lang, "resume")}</span>
-          <strong><bdi lang="tr">{resumeExam.exam}</bdi></strong>
-          <span class="muted">
-            <bdi lang="tr">{resumeExam.course}</bdi> ·{" "}
-            {t(prefs.lang, resume.mode === "exam" ? "exam" : "practice")} ·{" "}
-            {t(prefs.lang, "answeredCount", {
-              a: Object.keys(resume.answers).length,
-              n: resumeExam.questionCount,
-            })}
-          </span>
-        </button>
+        <div class="resume-card">
+          <div>
+            <div class="label">{t(prefs.lang, "resume")}</div>
+            <div class="what">{resumeExam.exam}</div>
+            <span class="muted">
+              <bdi lang="tr">{resumeExam.course}</bdi> ·{" "}
+              {t(prefs.lang, resume.mode === "exam" ? "exam" : "practice")} ·{" "}
+              {t(prefs.lang, "answeredCount", {
+                a: Object.keys(resume.answers).length,
+                n: resumeExam.questionCount,
+              })}
+            </span>
+          </div>
+          <a class="btn btn-primary" href="#/quiz/{resumeExam.examId}/{resume.mode}">{t(prefs.lang, "resume")}</a>
+        </div>
       )}
-
-      <label class="search">
-        <span class="visually-hidden">{t(prefs.lang, "search")}</span>
-        <input
-          type="search"
-          value={query}
-          placeholder={t(prefs.lang, "search")}
-          onInput={(event) => setQuery((event.target as HTMLInputElement).value)}
-        />
-      </label>
 
       <section aria-labelledby="courses-title" class="stack-sm">
         <h2 id="courses-title">{t(prefs.lang, "courses")}</h2>
@@ -93,20 +90,12 @@ export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
           ) : (
             <p class="muted">{t(prefs.lang, "noExams")}</p>
           ))}
-        <ul class="course-list">
+        <ol class="course-list">
           {courses.map((course) => {
-            const done = course.exams.filter((exam) => touched.has(exam.examId)).length;
             const total = course.exams.length;
             return (
               <li key={course.courseId}>
-                <button
-                  type="button"
-                  class="course-row"
-                  onClick={() => {
-                    updatePref("lastCourse", course.courseId);
-                    navigate(`/course/${course.courseId}`);
-                  }}
-                >
+                <a href="#/course/{course.courseId}">
                   <span class="course-text">
                     <strong><bdi lang="tr">{course.course}</bdi></strong>
                     <span class="muted">
@@ -115,47 +104,29 @@ export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
                       {t(prefs.lang, "questionUnit")}
                     </span>
                   </span>
-                  <span class="course-progress" aria-hidden="true">
-                    <span
-                      class="course-progress-bar"
-                      style={{ inlineSize: `${total ? Math.round((done / total) * 100) : 0}%` }}
-                    />
+                  <span class="course-arrow" aria-hidden="true">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
                   </span>
-                  <span class="visually-hidden">
-                    {t(prefs.lang, "answeredCount", { a: done, n: total })}
-                  </span>
-                </button>
+                </a>
               </li>
-            );
-          })}
-        </ul>
+            )
+          }).join("")}
+        </ol>
       </section>
 
-      <footer class="home-footer">
-        <label class="field">
-          <span>{t(prefs.lang, "theme")}</span>
-          <select
-            value={prefs.theme}
-            onChange={(event) =>
-              updatePref(
-                "theme",
-                (event.target as HTMLSelectElement).value as typeof prefs.theme,
-              )
-            }
-          >
-            <option value="system">{t(prefs.lang, "themeSystem")}</option>
-            <option value="light">{t(prefs.lang, "themeLight")}</option>
-            <option value="dark">{t(prefs.lang, "themeDark")}</option>
-          </select>
-        </label>
-        <span class="row-actions">
-          <button type="button" class="ghost" onClick={() => setConfirmDownloads(true)}>
-            {t(prefs.lang, "removeDownloads")}
-          </button>
-          <button type="button" class="ghost" onClick={() => setConfirmReset(true)}>
-            {t(prefs.lang, "resetProgress")}
-          </button>
-        </span>
+      <footer class="footer shell">
+        <div class="footer-row">
+          <span>{t(prefs.lang, "conceptNote")}</span>
+          <div class="footer-stats">
+            <span><b>{manifest.courses.length}</b> {t(prefs.lang, "courses")}</span>
+            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.length, 0)}</b> {t(prefs.lang, "unitExam")}</span>
+            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.reduce((x, e) => x + e.questionCount, 0), 0)}</b> {t(prefs.lang, "unitQuestion")}</span>
+          </div>
+        </div>
+        <div class="footer-row footer-privacy">
+          <span>{t(prefs.lang, "privacyNote")}</span>
+          <a href="https://github.com/abdullah-alnahas/auzef-quiz" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
       </footer>
 
       {confirmDownloads && (
@@ -167,9 +138,8 @@ export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
           confirmLabel={t(prefs.lang, "confirm")}
           onClose={() => setConfirmDownloads(false)}
           onConfirm={() => {
-            void clearDownloads()
-              .catch(() => undefined)
-              .finally(() => setConfirmDownloads(false));
+            void clearDownloads();
+            setConfirmDownloads(false);
           }}
         />
       )}
@@ -183,10 +153,8 @@ export function Home({ manifest, prefs, updatePref, navigate }: ScreenProps) {
           confirmLabel={t(prefs.lang, "confirm")}
           onClose={() => setConfirmReset(false)}
           onConfirm={() => {
-            void resetProgress()
-              .then(() => setSessions([]))
-              .catch(() => undefined)
-              .finally(() => setConfirmReset(false));
+            void resetProgress();
+            setConfirmReset(false);
           }}
         />
       )}

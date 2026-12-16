@@ -275,6 +275,20 @@ export function Results({
           );
         })}
       </ol>
+      <footer class="footer shell">
+        <div class="footer-row">
+          <span>{t(prefs.lang, "conceptNote")}</span>
+          <div class="footer-stats">
+            <span><b>{manifest.courses.length}</b> {t(prefs.lang, "courses")}</span>
+            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.length, 0)}</b> {t(prefs.lang, "unitExam")}</span>
+            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.reduce((x, e) => x + e.questionCount, 0), 0)}</b> {t(prefs.lang, "unitQuestion")}</span>
+          </div>
+        </div>
+        <div class="footer-row footer-privacy">
+          <span>{t(prefs.lang, "privacyNote")}</span>
+          <a href="https://github.com/abdullah-alnahas/auzef-quiz" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </footer>
     </div>
   );
 }
