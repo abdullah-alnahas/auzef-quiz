@@ -30,6 +30,7 @@ type LoadState =
 export function Results({
   attemptId,
   prefs,
+  updatePref,
   navigate,
   manifest,
 }: ScreenProps & { attemptId: number }) {
@@ -106,6 +107,13 @@ export function Results({
         {backArrow(prefs.lang)} {t(prefs.lang, "back")}
       </button>
       <h1>{t(prefs.lang, "results")}</h1>
+      <button
+        type="button"
+        class="ghost small"
+        onClick={() => updatePref("showArabic", !prefs.showArabic)}
+      >
+        {t(prefs.lang, prefs.showArabic ? "hideArabic" : "showArabic")}
+      </button>
       <p class="muted">
         {exam.scope ? (
           <>
