@@ -10,6 +10,7 @@ export interface Prefs {
   lang: Lang;
   theme: "system" | "light" | "dark";
   showArabic: boolean;
+  palette: string;
   lastCourse?: string;
   lastExam?: string;
   lastQuestion?: number;
@@ -45,6 +46,7 @@ export const DEFAULT_PREFS: Prefs = {
   lang: "ar",
   theme: "system",
   showArabic: true,
+  palette: "paper",
 };
 
 let dbPromise: Promise<IDBDatabase> | null = null;

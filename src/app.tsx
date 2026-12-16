@@ -70,7 +70,8 @@ export function App() {
     document.documentElement.lang = prefs.lang;
     document.documentElement.dir = dirOf(prefs.lang);
     document.documentElement.dataset.theme = prefs.theme === "system" ? "" : prefs.theme;
-  }, [prefs.lang, prefs.theme]);
+    document.documentElement.dataset.palette = prefs.palette || DEFAULT_PREFS.palette;
+  }, [prefs.lang, prefs.theme, prefs.palette]);
 
   // Hash routing keeps one document: give every route a distinct title so the
   // tab, history and screen-reader context describe the current screen.
@@ -123,17 +124,35 @@ export function App() {
         <a class="brand" href="#/">
           {t(prefs.lang, "appName")}
         </a>
-        <button
-          type="button"
-          class="ghost"
-          onClick={() => updatePref("lang", prefs.lang === "ar" ? "tr" : "ar")}
-        >
-          {prefs.lang === "ar" ? "Türkçe" : "العربية"}
-          <span class="visually-hidden">
-            {" "}
-            — {t(prefs.lang, "switchLanguage")}
-          </span>
-        </button>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="ghost"
+            onClick={() => updatePref("lang", prefs.lang === "ar" ? "tr" : "ar")}
+          >
+            {prefs.lang === "ar" ? "Türkçe" : "العربية"}
+            <span class="visually-hidden">
+              {" "}
+              — {t(prefs.lang, "switchLanguage")}
+            </span>
+          </button>
+          <select
+            value={prefs.palette || DEFAULT_PREFS.palette}
+            onChange={(e) => {
+              const target = e.target as HTMLSelectElement;
+              updatePref("palette", target.value);
+            }}
+            class="ghost small"
+            aria-label="Color palette"
+          >
+            <option value="paper">Paper</option>
+            <option value="slate">Slate</option>
+            <option value="forest">Forest</option>
+            <option value="cream">Cream</option>
+            <option value="mono">Mono</option>
+            <option value="midnight">Midnight</option>
+          </select>
+        </div>
       </header>
 
       {updateReady && (
