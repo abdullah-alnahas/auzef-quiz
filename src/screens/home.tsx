@@ -95,9 +95,9 @@ export function Home({ manifest, prefs, updatePref: _updatePref, navigate: _navi
             const total = course.exams.length;
             return (
               <li key={course.courseId}>
-                <a href="#/course/{course.courseId}">
+                <a href={"#/course/" + course.courseId}>
                   <span class="course-text">
-                    <strong><bdi lang="tr">String(course.course)</bdi></strong>
+                    <strong><bdi lang="tr">{String(course.course)}</bdi></strong>
                     <span class="muted">
                       {total} {t(prefs.lang, "examUnit")} ·{" "}
                       {course.exams.reduce((n, exam) => n + exam.questionCount, 0)}{" "}
@@ -110,7 +110,7 @@ export function Home({ manifest, prefs, updatePref: _updatePref, navigate: _navi
                 </a>
               </li>
             )
-          }).join("")}
+          })}
         </ol>
       </section>
 
