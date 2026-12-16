@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Çocuğun öz kontrol geliştirmesine katkı sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "المساهمة في تنمية الضبط الذاتي عند الطفل"
         },
         {
           "letter": "B",
           "text": "Çocuğun olumsuz duygular yaşamasını tamamen engellemek",
-          "images": []
+          "images": [],
+          "text_ar": "منع الطفل تمامًا من عيش الانفعالات السلبية"
         },
         {
           "letter": "C",
           "text": "Çocuğun mizacını değiştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير مزاج الطفل"
         },
         {
           "letter": "D",
           "text": "Çocuğun bilişsel gelişimini hızlandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "تسريع النمو المعرفي للطفل"
         },
         {
           "letter": "E",
           "text": "Çocuğun ebeveynine bağımlılığını artırmak",
-          "images": []
+          "images": [],
+          "text_ar": "زيادة تبعية الطفل لوالديه"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "وفق شبيتز، خيبة أمل الوالدين لطفلهما من وقت إلى آخر تخدم أي الأهداف التالية أكثر؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Yakınsak gelişim alanı",
-          "images": []
+          "images": [],
+          "text_ar": "مجال النمو التقاربي"
         },
         {
           "letter": "B",
           "text": "Bireysel farklılık",
-          "images": []
+          "images": [],
+          "text_ar": "الفروق الفردية"
         },
         {
           "letter": "C",
           "text": "Öz düzenleme",
-          "images": []
+          "images": [],
+          "text_ar": "الضبط الذاتي"
         },
         {
           "letter": "D",
           "text": "Hazır oluş",
-          "images": []
+          "images": [],
+          "text_ar": "الجاهزية"
         },
         {
           "letter": "E",
           "text": "Öz yeterllik",
-          "images": []
+          "images": [],
+          "text_ar": "الكفاءة الذاتية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "رأي ج. ستانلي هول بأن التعليم ينبغي أن يتبع النمو كان أساسًا لظهور أي من المفاهيم التالية في التعليم؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Freud",
-          "images": []
+          "images": [],
+          "text_ar": "فرويد"
         },
         {
           "letter": "B",
           "text": "Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "فيغوتسكي"
         },
         {
           "letter": "C",
           "text": "Sullivan",
-          "images": []
+          "images": [],
+          "text_ar": "سوليفان"
         },
         {
           "letter": "D",
           "text": "Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "بياجيه"
         },
         {
           "letter": "E",
           "text": "Bruner",
-          "images": []
+          "images": [],
+          "text_ar": "برونر"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "«الأطفال لا يبتكرون كلامهم، بل يتقنون كلام الكبار.» لمن هذه المقولة؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Elif'in sınıfta dolaşması",
-          "images": []
+          "images": [],
+          "text_ar": "تجول إيليف في الصف"
         },
         {
           "letter": "B",
           "text": "Öğretmenin Elif'i övmesi",
-          "images": []
+          "images": [],
+          "text_ar": "ثناء المعلمة على إيليف"
         },
         {
           "letter": "C",
           "text": "Elif'in yerinde oturması",
-          "images": []
+          "images": [],
+          "text_ar": "جلوس إيليف في مكانها"
         },
         {
           "letter": "D",
           "text": "Öğretmenin davranışı görmezden gelmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تجاهل المعلمة للسلوك"
         },
         {
           "letter": "E",
           "text": "Uzun masa başı etkinlikleri",
-          "images": []
+          "images": [],
+          "text_ar": "أنشطة الطاولة الطويلة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "لاحظت معلمة ما قبل المدرسة أن إيليف تتجول في الصف أثناء النشاط. فحددت أولًا أن هذا السلوك يظهر أكثر في أنشطة الطاولة الطويلة. ثم أثنت عليها عندما جلست في مكانها، ولم تعزز السلوك عندما كانت تتجول في الصف. في العملية التي طبقتها المعلمة، أي مما يلي يعبّر عن السابق (A) في نموذج السلوك ABC؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Skinner'in Edimsel öğrenme kuramı",
-          "images": []
+          "images": [],
+          "text_ar": "نظرية التعلّم الإجرائي لسكينر"
         },
         {
           "letter": "B",
           "text": "Gesell'in Olgunlaşma kuramı",
-          "images": []
+          "images": [],
+          "text_ar": "نظرية النضج لجيسل"
         },
         {
           "letter": "C",
           "text": "Freud'un Psikodinamik kuramı",
-          "images": []
+          "images": [],
+          "text_ar": "النظرية النفسية الدينامية لفرويد"
         },
         {
           "letter": "D",
           "text": "Bruner'in Bilişsel gelişim teorisi",
-          "images": []
+          "images": [],
+          "text_ar": "نظرية النمو المعرفي لبرونر"
         },
         {
           "letter": "E",
           "text": "Watson'un Davranışçı kuramı",
-          "images": []
+          "images": [],
+          "text_ar": "النظرية السلوكية لواطسون"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "بدلًا من تقديم معلومات مباشرة عن المغناطيس، قدّمت المعلمة مواد مختلفة وطلبت من الأطفال التجربة لاكتشاف أي الأشياء ينجذب إلى المغناطيس. استخدم الأطفال معلوماتهم السابقة لتقديم توقعات، ثم جرّبوا وتوصلوا إلى نتائج. أي نظرية أليق بهذا التطبيق؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "II - IV - I - III",
-          "images": []
+          "images": [],
+          "text_ar": "الثاني - الرابع - الأول - الثالث"
         },
         {
           "letter": "B",
           "text": "IV - II - I - III",
-          "images": []
+          "images": [],
+          "text_ar": "الرابع - الثاني - الأول - الثالث"
         },
         {
           "letter": "C",
           "text": "I - II - IV - III",
-          "images": []
+          "images": [],
+          "text_ar": "الأول - الثاني - الرابع - الثالث"
         },
         {
           "letter": "D",
           "text": "IV - I - II - III",
-          "images": []
+          "images": [],
+          "text_ar": "الرابع - الأول - الثاني - الثالث"
         },
         {
           "letter": "E",
           "text": "II - I - IV - III",
-          "images": []
+          "images": [],
+          "text_ar": "الثاني - الأول - الرابع - الثالث"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. الحفظ\nII. دوام الشيء\nIII. التفكير الافتراضي\nIV. التقليد المؤجل\nعند ترتيب المهارات أعلاه وفق مراحل النمو المعرفي لبياجيه، ما الترتيب الصحيح؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Piaget'e",
-          "images": []
+          "images": [],
+          "text_ar": "بياجيه"
         },
         {
           "letter": "B",
           "text": "Bruner'e",
-          "images": []
+          "images": [],
+          "text_ar": "برونر"
         },
         {
           "letter": "C",
           "text": "Vygotsky'ye",
-          "images": []
+          "images": [],
+          "text_ar": "فيغوتسكي"
         },
         {
           "letter": "D",
           "text": "Smilansky'ye",
-          "images": []
+          "images": [],
+          "text_ar": "سميلانسكي"
         },
         {
           "letter": "E",
           "text": "Freud'a",
-          "images": []
+          "images": [],
+          "text_ar": "فرويد"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "وفق …………….. فإن الخبرة الاجتماعية لا تقل عن الخبرة الفيزيائية في تنمية العقل، فالخبرة اجتماعية.\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "İyi ve kötü yılların dönüşümlü yaşanması",
-          "images": []
+          "images": [],
+          "text_ar": "تعاقب السنوات الجيدة والسيئة"
         },
         {
           "letter": "B",
           "text": "Gelişimin büyük ölçüde olgunlaşmaya dayanması",
-          "images": []
+          "images": [],
+          "text_ar": "النمو يعتمد بدرجة كبيرة على النضج"
         },
         {
           "letter": "C",
           "text": "Vücut tiplerinin kişilik gelişimiyle ilişkili olması",
-          "images": []
+          "images": [],
+          "text_ar": "أنماط الجسم مرتبطة بنمو الشخصية"
         },
         {
           "letter": "D",
           "text": "Bilişsel gelişimin sosyal etkileşim yoluyla gerçekleşmesi",
-          "images": []
+          "images": [],
+          "text_ar": "النمو المعرفي يحدث عبر التفاعل الاجتماعي"
         },
         {
           "letter": "E",
           "text": "Gelişimin biyolojik bir temele sahip olması",
-          "images": []
+          "images": [],
+          "text_ar": "للنمو أساس بيولوجي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الافتراضات الأساسية لنظرية النمو لجيسل؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Prososyal davranış",
-          "images": []
+          "images": [],
+          "text_ar": "السلوك الاجتماعي الإيجابي"
         },
         {
           "letter": "B",
           "text": "Benmerkezcilik",
-          "images": []
+          "images": [],
+          "text_ar": "التمركز حول الذات"
         },
         {
           "letter": "C",
           "text": "Duygu düzenleme",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم الانفعالات"
         },
         {
           "letter": "D",
           "text": "Cinsel kimlik",
-          "images": []
+          "images": [],
+          "text_ar": "الهوية الجنسية"
         },
         {
           "letter": "E",
           "text": "Özdeşim",
-          "images": []
+          "images": [],
+          "text_ar": "التوحد بالمثال"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "«أثناء نشاط التلوين، لاحظت المعلمة أن قلم علي قد انكسر. فغضب علي أول الأمر، لكنه انتظر قليلًا ثم طلب من معلمته قلمًا جديدًا وواصل نشاطه.» بأي من المفاهيم التالية يمكن وصف سلوك علي هذا؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Frobel",
-          "images": []
+          "images": [],
+          "text_ar": "فروبل"
         },
         {
           "letter": "B",
           "text": "Spencer",
-          "images": []
+          "images": [],
+          "text_ar": "سبنسر"
         },
         {
           "letter": "C",
           "text": "Freud",
-          "images": []
+          "images": [],
+          "text_ar": "فرويد"
         },
         {
           "letter": "D",
           "text": "Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "بياجيه"
         },
         {
           "letter": "E",
           "text": "Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "باندورا"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "«كل ظاهرة تظهر بالخبرة المباشرة يمكن أن تظهر أيضًا بصورة غير مباشرة عبر ملاحظة نتائج سلوك الآخرين.» لمن هذه المقولة؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "2 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "سنتان"
         },
         {
           "letter": "B",
           "text": "5 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "5 سنوات"
         },
         {
           "letter": "C",
           "text": "3 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3 سنوات"
         },
         {
           "letter": "D",
           "text": "4 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "4 سنوات"
         },
         {
           "letter": "E",
           "text": "6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "6 سنوات"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما سن الأطفال في الصف الذين يُلاحظ أنهم يطرحون أسئلة مثل «هل آخذ القلم؟»، «هل أسأل صديقي عن شيء؟»، «هل آكل من الحلوى؟»، ويشكرون من يعطيهم شيئًا؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         },
         {
           "letter": "B",
           "text": "Kurt Lewin",
-          "images": []
+          "images": [],
+          "text_ar": "كورت لوين"
         },
         {
           "letter": "C",
           "text": "Fredrich Frobel",
-          "images": []
+          "images": [],
+          "text_ar": "فريدريش فروبل"
         },
         {
           "letter": "D",
           "text": "Erik Erikson",
-          "images": []
+          "images": [],
+          "text_ar": "إريك إريكسون"
         },
         {
           "letter": "E",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "«لا شيء أكثر عملية من نظرية جيدة.» لمن هذه المقولة؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         },
         {
           "letter": "B",
           "text": "Mark Twain",
-          "images": []
+          "images": [],
+          "text_ar": "مارك توين"
         },
         {
           "letter": "C",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "D",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         },
         {
           "letter": "E",
           "text": "Jerome Bruner",
-          "images": []
+          "images": [],
+          "text_ar": "جيروم برونر"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "«كل إنسان قمر، وله جانب مظلم لا يريه لأحد.» لمن هذه المقولة؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Benmerkezcilik",
-          "images": []
+          "images": [],
+          "text_ar": "التمركز حول الذات"
         },
         {
           "letter": "B",
           "text": "Ertelenmiş taklit",
-          "images": []
+          "images": [],
+          "text_ar": "التقليد المؤجل"
         },
         {
           "letter": "C",
           "text": "Nesne sürekliliği",
-          "images": []
+          "images": [],
+          "text_ar": "دوام الشيء"
         },
         {
           "letter": "D",
           "text": "Tersine çevrilebilir düşünme",
-          "images": []
+          "images": [],
+          "text_ar": "التفكير القابل للعكس"
         },
         {
           "letter": "E",
           "text": "Korunum",
-          "images": []
+          "images": [],
+          "text_ar": "الحفظ"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "دنيز، البالغة أربع سنوات، تتعجب وتشعر بصعوبة في الفهم عندما تقول لها أمها: «أنت أيضًا ابنة جدتك». وفق بياجيه، بأي من المفاهيم التالية يُفسَّر هذا الموقف عند دنيز؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Akran kabulü",
-          "images": []
+          "images": [],
+          "text_ar": "قبول الأقران"
         },
         {
           "letter": "B",
           "text": "Görsel algı becerileri",
-          "images": []
+          "images": [],
+          "text_ar": "مهارات الإدراك البصري"
         },
         {
           "letter": "C",
           "text": "Akademik başarı",
-          "images": []
+          "images": [],
+          "text_ar": "التحصيل الأكاديمي"
         },
         {
           "letter": "D",
           "text": "Erken okur yazarlık",
-          "images": []
+          "images": [],
+          "text_ar": "القراءة والكتابة المبكرة"
         },
         {
           "letter": "E",
           "text": "İşitsel algı algı beceriler",
-          "images": []
+          "images": [],
+          "text_ar": "مهارات الإدراك السمعي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما أهم نتيجة للتعلّق الآمن الذي تكوّن في مرحلة الرضاعة في مرحلة ما قبل المدرسة؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Bilişsel gelişim kuramcıları",
-          "images": []
+          "images": [],
+          "text_ar": "منظّرو النمو المعرفي"
         },
         {
           "letter": "B",
           "text": "Ekolojik sistemler kuramcıları",
-          "images": []
+          "images": [],
+          "text_ar": "منظّرو النظم الإيكولوجية"
         },
         {
           "letter": "C",
           "text": "Psikanalitik kuramcılar",
-          "images": []
+          "images": [],
+          "text_ar": "منظّرو التحليل النفسي"
         },
         {
           "letter": "D",
           "text": "Sosyal öğrenme kuramcıları",
-          "images": []
+          "images": [],
+          "text_ar": "منظّرو التعلّم الاجتماعي"
         },
         {
           "letter": "E",
           "text": "Davranışçı kuramcılar",
-          "images": []
+          "images": [],
+          "text_ar": "المنظّرون السلوكيون"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "آمن ……….. بأن النمو الانفعالي ناتج جزئيًا عن نمو الأنا في سياق تفاعل الوالدين مع الطفل.\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Eylemsel – İkonik",
-          "images": []
+          "images": [],
+          "text_ar": "الحسّي الحركي – التصويري"
         },
         {
           "letter": "B",
           "text": "Sembolik – Eylemsel",
-          "images": []
+          "images": [],
+          "text_ar": "الرمزي – الحسّي الحركي"
         },
         {
           "letter": "C",
           "text": "İkonik – Eylemsel",
-          "images": []
+          "images": [],
+          "text_ar": "التصويري – الحسّي الحركي"
         },
         {
           "letter": "D",
           "text": "İkonik – Sembolik",
-          "images": []
+          "images": [],
+          "text_ar": "التصويري – الرمزي"
         },
         {
           "letter": "E",
           "text": "Eylemsel – Sembolik",
-          "images": []
+          "images": [],
+          "text_ar": "الحسّي الحركي – الرمزي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "إيليف، البالغة أربع سنوات، تستطيع أن تتخيل وجه جدها في ذهنها رغم أنها لا تراه. أما أخوها الأكبر سنًا فيستطيع أن يعبّر عن أفكاره المتعلقة بجده باستخدام كلمة «جدي». ما أشكال التمثيل التي استخدمها إيليف وأخوها على الترتيب؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Yüksek özerklik – düşük kontrol",
-          "images": []
+          "images": [],
+          "text_ar": "استقلالية عالية – تحكم منخفض"
         },
         {
           "letter": "B",
           "text": "Yüksek duyarlık – yüksek kontrol",
-          "images": []
+          "images": [],
+          "text_ar": "استجابة عالية – تحكم عالٍ"
         },
         {
           "letter": "C",
           "text": "Yüksek duyarlık – düşük kontrol",
-          "images": []
+          "images": [],
+          "text_ar": "استجابة عالية – تحكم منخفض"
         },
         {
           "letter": "D",
           "text": "Düşük duyarlık – düşük kontrol",
-          "images": []
+          "images": [],
+          "text_ar": "استجابة منخفضة – تحكم منخفض"
         },
         {
           "letter": "E",
           "text": "Düşük duyarlık – yüksek kontrol",
-          "images": []
+          "images": [],
+          "text_ar": "استجابة منخفضة – تحكم عالٍ"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي يُتوقع رؤيته في نمط التربية السلطوية؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Yalnız III",
-          "images": []
+          "images": [],
+          "text_ar": "III فقط"
         },
         {
           "letter": "B",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         },
         {
           "letter": "C",
           "text": "Yalnız I",
-          "images": []
+          "images": [],
+          "text_ar": "I فقط"
         },
         {
           "letter": "D",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "E",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "يُناقش نمو الطفل في غرفة المعلمين. المعلم I: تتشكل سلوكيات الأطفال بدرجة كبيرة بالمكافأة والعقاب. المعلم II: النضج البيولوجي هو المحدد في نمو الطفل. المعلم III: تكمن وراء سلوكيات الأطفال دوافع لا واعية. من المعلم/المعلمون الذي يتبنى آراء جون ب. واطسون؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Duygusal gelişim yalnızca biyolojik olgunlaşma ile açıklanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تفسير النمو الانفعالي بالنضج البيولوجي فقط."
         },
         {
           "letter": "B",
           "text": "Okul öncesi dönemde kızlar duygusal ifadeleri yorumlamada erkeklerden daha başarısızdır.",
-          "images": []
+          "images": [],
+          "text_ar": "في مرحلة ما قبل المدرسة تَفشل الفتيات أكثر من الفتيان في تفسير التعبيرات الانفعالية."
         },
         {
           "letter": "C",
           "text": "Erkekler her yaşta kızlardan daha fazla duygu göstermektedir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُظهر الذكور انفعالات أكثر من الإناث في كل الأعمار."
         },
         {
           "letter": "D",
           "text": "Cinsiyet farklılıkları doğumdan itibaren tüm duygusal alanlarda belirgindir.",
-          "images": []
+          "images": [],
+          "text_ar": "الفروق بين الجنسين واضحة في جميع المجالات الانفعالية منذ الولادة."
         },
         {
           "letter": "E",
           "text": "Duygusal ifadelerde cinsiyete bağlı farklılıklar gelişim sürecinde belirginleşebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "قد تتضح الفروق المرتبطة بالجنس في التعبيرات الانفعالية خلال عملية النمو."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أجرى معلم الملاحظات التالية على طلاب صفه: في مرحلة ما قبل المدرسة يُظهر معظم الفتيان والفتيات استجابات انفعالية بمستوى متشابه. وفي المرحلة الابتدائية تعبّر الفتيات عن الفرح والحزن بوضوح أكبر من الفتيان. وفي مرحلة المراهقة تُعبّر الفتيات عن قلق أكبر بشأن الاختبارات والمشكلات الأسرية. أي من الاستنتاجات التالية تدعمه هذه الملاحظات بقوة أكبر؟"
     }
   ],
   "_debug": {

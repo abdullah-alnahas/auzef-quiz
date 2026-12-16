@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Eş zamanlı iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة المتزامنة"
         },
         {
           "letter": "B",
           "text": "Ardıl iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة التتابعية"
         },
         {
           "letter": "C",
           "text": "Eksiltmeli iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الاختزالية"
         },
         {
           "letter": "D",
           "text": "Yarım iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الناقصة (النصفية)"
         },
         {
           "letter": "E",
           "text": "Çekinik iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الراكدة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم الحالة التي يكتسب فيها الطفل لغتين في الوقت نفسه منذ الولادة؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "i - 1",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى i - 1"
         },
         {
           "letter": "B",
           "text": "i + 1",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى i + 1"
         },
         {
           "letter": "C",
           "text": "i + 2",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى i + 2"
         },
         {
           "letter": "D",
           "text": "i x 1",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى i × 1"
         },
         {
           "letter": "E",
           "text": "i = 1",
-          "images": []
+          "images": [],
+          "text_ar": "المستوى i = 1"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق «فرضية المدخلات» لكراشن، يتم اكتساب اللغة بالمدخلات المفهومة التي تكون أعلى بخطوة واحدة من مستوى المتعلّم اللغوي الحالي. بأي رمز تُعبَّر عن هذه المدخلات؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Birinci dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة الأولى"
         },
         {
           "letter": "B",
           "text": "Amaç dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة الهدف"
         },
         {
           "letter": "C",
           "text": "İkinci dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة الثانية"
         },
         {
           "letter": "D",
           "text": "Ara dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة الوسيطة"
         },
         {
           "letter": "E",
           "text": "Kaynak dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة المصدر"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في عملية اكتساب اللغة الثانية، يمكن أن تحمل اللغة التي يُظهرها الأفراد خصائص من لغتهم الأم ومن اللغة الهدف معًا. ووفق سيلينكر تتطور هذه اللغة نحو اللغة الهدف بفضل المدخلات القادمة منها.\nما هذه اللغة التي طرحها سيلينكر؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Ön bilgileri harekete geçirme",
-          "images": []
+          "images": [],
+          "text_ar": "تحريك المعلومات المسبقة"
         },
         {
           "letter": "B",
           "text": "Bağlam oluşturma",
-          "images": []
+          "images": [],
+          "text_ar": "بناء السياق"
         },
         {
           "letter": "C",
           "text": "Materyal inceleme",
-          "images": []
+          "images": [],
+          "text_ar": "فحص المادة"
         },
         {
           "letter": "D",
           "text": "Amaç belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الهدف"
         },
         {
           "letter": "E",
           "text": "Soru belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الأسئلة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس نشاطًا قبل الإنصات؟ (ملاحظة: بما أن تحديد الأسئلة يمكن أن يجري أيضًا قبل الإنصات، فقد يكون السؤال محل اعتراض؛ وقد وُضّحت الإجابة الرسمية على أنها E.)"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "B. F. Skinner",
-          "images": []
+          "images": [],
+          "text_ar": "ب. ف. سكينر"
         },
         {
           "letter": "B",
           "text": "Noam Chomsky",
-          "images": []
+          "images": [],
+          "text_ar": "نعوم تشومسكي"
         },
         {
           "letter": "C",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "D",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         },
         {
           "letter": "E",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: من اللغوي الذي ذهب إلى أن كل إنسان يمتلك منذ الولادة جهازًا لاكتساب اللغة (LAD) وطرح مفهوم القواعد النحوية الكلية؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "ders kitapları",
-          "images": []
+          "images": [],
+          "text_ar": "الكتب المدرسية"
         },
         {
           "letter": "B",
           "text": "yazılı ve sözlü kaynaklar",
-          "images": []
+          "images": [],
+          "text_ar": "المصادر المكتوبة والشفوية"
         },
         {
           "letter": "C",
           "text": "tarihsel metinler",
-          "images": []
+          "images": [],
+          "text_ar": "النصوص التاريخية"
         },
         {
           "letter": "D",
           "text": "televizyon programları",
-          "images": []
+          "images": [],
+          "text_ar": "البرامج التلفزيونية"
         },
         {
           "letter": "E",
           "text": "sokakta konuşulan dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة المنطوقة في الشارع"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "تُحدَّد عناصر المفردات الأكثر استخدامًا في لغة ما بفحص …….‏\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Söz varlığı",
-          "images": []
+          "images": [],
+          "text_ar": "المفردات"
         },
         {
           "letter": "B",
           "text": "Söz kalıbı",
-          "images": []
+          "images": [],
+          "text_ar": "الصيغة الكلامية"
         },
         {
           "letter": "C",
           "text": "Söz ödünçlemesi",
-          "images": []
+          "images": [],
+          "text_ar": "الاستعارة اللفظية"
         },
         {
           "letter": "D",
           "text": "Söz aktarımı",
-          "images": []
+          "images": [],
+          "text_ar": "نقل الكلام"
         },
         {
           "letter": "E",
           "text": "Söz gelişimi",
-          "images": []
+          "images": [],
+          "text_ar": "تطور الكلام"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم مجموع الكلمات الموجودة في لغة، أو التي يستخدمها شخص أو جماعة، أو الموجودة في عمل ما؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Anadilleştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التمكين من اللغة الأم"
         },
         {
           "letter": "B",
           "text": "Karmalaştırma",
-          "images": []
+          "images": [],
+          "text_ar": "الخلط اللغوي"
         },
         {
           "letter": "C",
           "text": "Eklemeli ikidillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الإضافية"
         },
         {
           "letter": "D",
           "text": "Yerlileştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التوطين"
         },
         {
           "letter": "E",
           "text": "Çıkartmalı ikidillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الاختزالية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "من الممكن أن تكون اللغة الثانية المكتسبة حديثًا بلا أي أثر سلبي على اللغة الأولى. فمثلًا، قد لا يسبب بدء طفل يعيش في تركيا بتلقي تعليم بالفرنسية أي أثر سلبي على لغته الأم.\nما اسم الحالة الموصوفة أعلاه التي تتطور فيها اللغة المكتسبة حديثًا دون التأثير سلبًا على اللغة الأخرى؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Bağlam oluşturmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يبني السياق."
         },
         {
           "letter": "B",
           "text": "Dinleme materyali hazırlamalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يُعدّ مواد الإنصات."
         },
         {
           "letter": "C",
           "text": "Dinleme yöntemini belirlemelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يحدد أسلوب الإنصات."
         },
         {
           "letter": "D",
           "text": "Dinleme ortamını incelemelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يفحص بيئة الإنصات."
         },
         {
           "letter": "E",
           "text": "İlgi oluşturmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يثير الاهتمام."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "قد لا تكون بيئة الإنصات في مؤسسات تعليم ما قبل المدرسة بالمستوى المرغوب بسبب الفئة المستهدفة. لذلك ينبغي أولًا مراجعة البيئة المادية ومعالجة النواقص.\nبناءً على ذلك، ما الذي ينبغي للمربي فعله قبل الإنصات؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Avrupa Konseyi",
-          "images": []
+          "images": [],
+          "text_ar": "مجلس أوروبا"
         },
         {
           "letter": "B",
           "text": "UNESCO",
-          "images": []
+          "images": [],
+          "text_ar": "منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو)"
         },
         {
           "letter": "C",
           "text": "OECD",
-          "images": []
+          "images": [],
+          "text_ar": "منظمة التعاون الاقتصادي والتنمية"
         },
         {
           "letter": "D",
           "text": "NATO",
-          "images": []
+          "images": [],
+          "text_ar": "حلف شمال الأطلسي"
         },
         {
           "letter": "E",
           "text": "Dünya Bankası",
-          "images": []
+          "images": [],
+          "text_ar": "البنك الدولي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: من الجهة التي أعدّت الإطار المرجعي الأوروبي المشترك للغات، الذي يتضمن مستويات الكفاءة المشتركة من A1 إلى C2 في تعليم اللغة؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Sadece resmî kurumlarda verilebilen eğitim sürecidir.",
-          "images": []
+          "images": [],
+          "text_ar": "هي عملية تعليمية لا يمكن تقديمها إلا في المؤسسات الرسمية."
         },
         {
           "letter": "B",
           "text": "Çocukların bütün hayatı boyunca önemli etkisi olan bir eğitim sürecidir.",
-          "images": []
+          "images": [],
+          "text_ar": "هي عملية تعليمية لها أثر مهم طوال حياة الأطفال."
         },
         {
           "letter": "C",
           "text": "Bedensel, motor, sosyal duygusal, zihinsel ve dil gelişimlerinin büyük bir kısmının tamamlandığı bir eğitim sürecidir.",
-          "images": []
+          "images": [],
+          "text_ar": "هي عملية تعليمية يكتمل فيها جزء كبير من النمو الجسدي والحركي والاجتماعي-الانفعالي والعقلي واللغوي."
         },
         {
           "letter": "D",
           "text": "Çocukların kişiliklerinin şekil aldığı, bir eğitim sürecidir.",
-          "images": []
+          "images": [],
+          "text_ar": "هي عملية تعليمية تتشكل فيها شخصيات الأطفال."
         },
         {
           "letter": "E",
           "text": "Çocuğun doğumundan ilkokula başlayacağı güne kadar olan yılları kapsar.",
-          "images": []
+          "images": [],
+          "text_ar": "تشمل السنوات من ولادة الطفل حتى اليوم الذي يبدأ فيه المدرسة الابتدائية."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من العبارات التالية عن تعليم ما قبل المدرسة خطأ؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Daldırma programı",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج الانغماس"
         },
         {
           "letter": "B",
           "text": "Çeviri yöntemi",
-          "images": []
+          "images": [],
+          "text_ar": "طريقة الترجمة"
         },
         {
           "letter": "C",
           "text": "Dilbilgisi-çeviri yöntemi",
-          "images": []
+          "images": [],
+          "text_ar": "طريقة القواعد والترجمة"
         },
         {
           "letter": "D",
           "text": "Ezberleme programı",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج الحفظ"
         },
         {
           "letter": "E",
           "text": "Yazılı sınav modeli",
-          "images": []
+          "images": [],
+          "text_ar": "نموذج الاختبار المكتوب"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم النموذج الذي يتعرّض فيه المتعلّم في تعليم اللغة الأجنبية للغة الهدف بكثافة، وتُدرَّس فيه معظم الدروس باللغة الهدف؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Tam zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس الكامل"
         },
         {
           "letter": "B",
           "text": "Tek yönlü daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس أحادي الاتجاه"
         },
         {
           "letter": "C",
           "text": "Yapılandırılmış daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس المنظّم"
         },
         {
           "letter": "D",
           "text": "Kısmi zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس الجزئي"
         },
         {
           "letter": "E",
           "text": "Yerli dillere daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس في اللغات الأصلية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في بعض برامج الانغماس المطبّقة في مؤسسات التعليم ثنائية اللغة، يقضي الأطفال نصف وقتهم (50%) مع اللغة الهدف.\nما اسم هذا النوع من الانغماس؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Psikolojik mesafe",
-          "images": []
+          "images": [],
+          "text_ar": "المسافة النفسية"
         },
         {
           "letter": "B",
           "text": "Toplumsal mesafe",
-          "images": []
+          "images": [],
+          "text_ar": "المسافة الاجتماعية"
         },
         {
           "letter": "C",
           "text": "Yerlileştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التوطين"
         },
         {
           "letter": "D",
           "text": "Ana dilleştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التمكين من اللغة الأم"
         },
         {
           "letter": "E",
           "text": "Karmalaştırma",
-          "images": []
+          "images": [],
+          "text_ar": "الخلط اللغوي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "وفقًا لنموذج التوافق الثقافي، يمكن أن تؤثر عوامل عدة في عملية اكتساب اللغة الثانية. بعض هذه العوامل كالتالي:\n• وجود صدمة لغوية أو عدمها\n• وجود صدمة ثقافية أو عدمها\n• مستوى الدافعية\n• حدود الأنا\nبأي مما يلي ترتبط العوامل المذكورة أعلاه؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Aile iki dilliliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الأسرية"
         },
         {
           "letter": "B",
           "text": "Seçmeli iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الاختيارية"
         },
         {
           "letter": "C",
           "text": "Eklemeli iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الإضافية"
         },
         {
           "letter": "D",
           "text": "Baskın iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الغالبة"
         },
         {
           "letter": "E",
           "text": "Eksiltmeli iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الاختزالية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "«بالنظر إلى نماذج التعليم ثنائي اللغة، يُلاحظ في بعض الحالات أن الأفراد يُدفعون إلى لغات معينة بوصف ذلك سياسة دولة. وفي هذه الحالة تخرج اللغة الأم للفرد من دائرة الاعتبار تمامًا.»\nإلى أي من المفاهيم التالية تنتمي العبارة أعلاه؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Dil öğrenmede fonolojik farkındalık",
-          "images": []
+          "images": [],
+          "text_ar": "الوعي الصوتي في تعلّم اللغة"
         },
         {
           "letter": "B",
           "text": "Türkçe öğretiminin zorluğu",
-          "images": []
+          "images": [],
+          "text_ar": "صعوبة تعليم التركية"
         },
         {
           "letter": "C",
           "text": "Türkçe öğretimin geleceği",
-          "images": []
+          "images": [],
+          "text_ar": "مستقبل تعليم التركية"
         },
         {
           "letter": "D",
           "text": "Dil edinim sürecinin kolaylığı",
-          "images": []
+          "images": [],
+          "text_ar": "سهولة عملية اكتساب اللغة"
         },
         {
           "letter": "E",
           "text": "Türkçe öğretiminde hedef kitlenin özellikleri",
-          "images": []
+          "images": [],
+          "text_ar": "خصائص الفئة المستهدفة في تعليم التركية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "لتحقيق النجاح المرجو في تعليم التركية واستمراره وترسيخه، ينبغي مراعاة أمور مثل جنسية الراغبين في تعلّم التركية، ولغاتهم الأم (العائلات اللغوية التي تنتمي إليها)، ولهجاتهم، وأعمارهم، والبيئة الثقافية التي نشؤوا فيها ومستوياتهم الثقافية، وأنماط تعلّمهم، وأهدافهم من التعلّم.\nما الذي يُؤكَّد عليه في التفسير أعلاه؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Çekinik iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الراكدة"
         },
         {
           "letter": "B",
           "text": "Yarım iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الناقصة (النصفية)"
         },
         {
           "letter": "C",
           "text": "Azınlık iki dilliliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية لغة الأقلية"
         },
         {
           "letter": "D",
           "text": "Aile iki dilliliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة الأسرية"
         },
         {
           "letter": "E",
           "text": "Sıralı iki dillilik",
-          "images": []
+          "images": [],
+          "text_ar": "ثنائية اللغة المتتابعة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما اسم الحالة التي لا يصل فيها ثنائيو اللغة إلى مستوى كفاءة معين في أي من اللغتين اللتين يمتلكانها، ولا يكونون كافيين في الأداء في مجالات القواعد والمعجم والطلاقة والمهارات؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Birden fazla duyuya hitap edecek etkinlikler ile öğrenmenin etkili ve başarılı olabileceğinin göz önünde tutulması",
-          "images": []
+          "images": [],
+          "text_ar": "مراعاة أن التعلّم قد يكون فعّالًا وناجحًا بالأنشطة التي تخاطب أكثر من حاسة"
         },
         {
           "letter": "B",
           "text": "Öğretim sürecinin merkezine oyun yerleştirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "وضع اللعب في مركز العملية التعليمية"
         },
         {
           "letter": "C",
           "text": "Millî Eğitim Bakanlığının Okul Öncesi Eğitim Programı'nın ilkelerinin göz önünde tutulması",
-          "images": []
+          "images": [],
+          "text_ar": "مراعاة مبادئ برنامج تعليم ما قبل المدرسة لوزارة التربية الوطنية"
         },
         {
           "letter": "D",
           "text": "Ezberlenmesi gereken sözcük listelerinin aileye verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تسليم قوائم الكلمات التي يجب حفظها إلى الأسرة"
         },
         {
           "letter": "E",
           "text": "Grup etkinliklerinin öncelenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إعطاء الأولوية للأنشطة الجماعية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الأمور التي ينبغي مراعاتها أولًا في تعليم المفردات في مرحلة ما قبل المدرسة؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس"
         },
         {
           "letter": "B",
           "text": "Karmalaştırma",
-          "images": []
+          "images": [],
+          "text_ar": "الخلط اللغوي"
         },
         {
           "letter": "C",
           "text": "Ana dilleştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التمكين من اللغة الأم"
         },
         {
           "letter": "D",
           "text": "Fosilleşme",
-          "images": []
+          "images": [],
+          "text_ar": "التجمّد اللغوي"
         },
         {
           "letter": "E",
           "text": "Pekiştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التعزيز"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في عملية اكتساب اللغة الثانية، يمكن أن يُدخل الأفراد في لغتهم الثانية قواعد وكلمات من لغتهم الأم. وفي هذه الحالة يمكن أن توجد عناصر من اللغة الأم داخل استخدامات اللغة الهدف.\nما اسم الحالة الموصوفة أعلاه؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Sunu biçimi ve içeriği değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم شكل العرض ومضمونه"
         },
         {
           "letter": "B",
           "text": "Dinleme yöntemini ve biçimini belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد أسلوب الإنصات وشكله"
         },
         {
           "letter": "C",
           "text": "Sözel ve sözel olmayan ipuçlarını değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم الإشارات اللفظية وغير اللفظية"
         },
         {
           "letter": "D",
           "text": "Konuşmada verilen bilgileri değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم المعلومات المقدمة في الحديث"
         },
         {
           "letter": "E",
           "text": "Nedenleri, kaynağını ve bakış açılarını değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم الأسباب والمصدر ووجهات النظر"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس مثالًا على التقنيات المستخدمة بعد الإنصات؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "dinleme öncesi",
-          "images": []
+          "images": [],
+          "text_ar": "ما قبل الإنصات"
         },
         {
           "letter": "B",
           "text": "yazma öncesi",
-          "images": []
+          "images": [],
+          "text_ar": "ما قبل الكتابة"
         },
         {
           "letter": "C",
           "text": "dinleme dönemi",
-          "images": []
+          "images": [],
+          "text_ar": "فترة الإنصات"
         },
         {
           "letter": "D",
           "text": "okuma öncesi",
-          "images": []
+          "images": [],
+          "text_ar": "ما قبل القراءة"
         },
         {
           "letter": "E",
           "text": "dinleme sonrası",
-          "images": []
+          "images": [],
+          "text_ar": "ما بعد الإنصات"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "«تُسمى مرحلة التحضير لنشاط الإنصات …..»\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Ertelenmiş daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس المؤجّل"
         },
         {
           "letter": "B",
           "text": "Geç daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس المتأخر"
         },
         {
           "letter": "C",
           "text": "Tam daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس الكامل"
         },
         {
           "letter": "D",
           "text": "Yarım daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس النصفي"
         },
         {
           "letter": "E",
           "text": "Erken daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس المبكر"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "عندما يبدأ طفل التعليم في مؤسسة تطبّق برنامج الانغماس ثنائي اللغة في مرحلة الرضاعة أو الروضة، كيف يُسمى ذلك بالنظر إلى عامل العمر؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Dinleme eğitiminde arkadaş grubunun rolü",
-          "images": []
+          "images": [],
+          "text_ar": "دور مجموعة الأصدقاء في تعليم الإنصات"
         },
         {
           "letter": "B",
           "text": "Dinleme eğitiminde kurumun rolü",
-          "images": []
+          "images": [],
+          "text_ar": "دور المؤسسة في تعليم الإنصات"
         },
         {
           "letter": "C",
           "text": "Dinleme eğitiminde ailenin rolü",
-          "images": []
+          "images": [],
+          "text_ar": "دور الأسرة في تعليم الإنصات"
         },
         {
           "letter": "D",
           "text": "Dinleme eğitiminde etkinliklerin rolü",
-          "images": []
+          "images": [],
+          "text_ar": "دور الأنشطة في تعليم الإنصات"
         },
         {
           "letter": "E",
           "text": "Dinleme eğitiminde öğretmenin rolü",
-          "images": []
+          "images": [],
+          "text_ar": "دور المعلم في تعليم الإنصات"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ينبغي أن يكون الأطفال فاعلين خلال عملية الإنصات. وإلا تحوّل فعل الإنصات أولًا إلى إنصات انتقائي، ثم إلى عدم الاكتراث بما يُسمع. ولكي يُصبح الطفل فاعلًا في الإنصات، ينبغي أن يقدّم الأبوان الإرشاد. وفي هذه العملية ينبغي أن يكون الأبوان مستمعين جيدين.\nما الذي يُؤكَّد عليه في الفقرة أعلاه؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Anadilleştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التمكين من اللغة الأم"
         },
         {
           "letter": "B",
           "text": "Karmalaştırma",
-          "images": []
+          "images": [],
+          "text_ar": "الخلط اللغوي"
         },
         {
           "letter": "C",
           "text": "Fosilleşme",
-          "images": []
+          "images": [],
+          "text_ar": "التجمّد اللغوي"
         },
         {
           "letter": "D",
           "text": "Yerlileştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التوطين"
         },
         {
           "letter": "E",
           "text": "Daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما اسم الحالة التي يتوقف فيها تطور اللغة في مرحلة معينة أثناء عملية اكتساب اللغة الثانية، أي التي تفقد فيها اللغة الوسيطة قابليتها للنفاذ؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Geç tam zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "انغماس كامل متأخر"
         },
         {
           "letter": "B",
           "text": "Erken tam zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "انغماس كامل مبكر"
         },
         {
           "letter": "C",
           "text": "Yerli dillere daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "الانغماس في اللغات الأصلية"
         },
         {
           "letter": "D",
           "text": "Geç kısmi zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "انغماس جزئي متأخر"
         },
         {
           "letter": "E",
           "text": "Kısmi zamanlı daldırma",
-          "images": []
+          "images": [],
+          "text_ar": "انغماس جزئي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "لغة كري لغة يتحدثها 117,000 شخص في كندا. ومع ذلك، يبقى عدد متحدثيها قليلًا جدًا مقارنة بمتحدثي الإنجليزية والفرنسية في البلاد.\nإذا قُدّم في مدرسة تعليم يُستخدم فيه هذه اللغة بكثافة للحفاظ على لغة كري وثقافتها، فأي نوع من الانغماس يكون قد طُبّق؟"
     }
   ],
   "_debug": {

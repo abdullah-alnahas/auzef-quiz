@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Sadece puanlara bakarak kesin yargılara varmak",
-          "images": []
+          "images": [],
+          "text_ar": "الوصول إلى أحكام قاطعة بالنظر إلى الدرجات فقط"
         },
         {
           "letter": "B",
           "text": "Testin sınırlılıklarını ve olası ölçüm hatalarını dikkate almak",
-          "images": []
+          "images": [],
+          "text_ar": "مراعاة حدود الاختبار وأخطاء القياس المحتملة"
         },
         {
           "letter": "C",
           "text": "Test sonuçlarını başka çocuklarla kıyaslayarak doğrudan yorumlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تفسير نتائج الاختبار مباشرة بمقارنتها بأطفال آخرين"
         },
         {
           "letter": "D",
           "text": "Test deneyimi ve teorik bilgiyi kullanmadan sonuçları raporlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير النتائج دون استخدام خبرة الاختبار والمعرفة النظرية"
         },
         {
           "letter": "E",
           "text": "Çocuğun motivasyonunu, dikkat ve yorgunluk durumunu göz ardı etmek",
-          "images": []
+          "images": [],
+          "text_ar": "تجاهل دافعية الطفل وحالته من حيث الانتباه والتعب"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "إلى أي مما يلي ينبغي أن ينتبه ممارسو الاختبارات النفسية عند تفسير نتائج الاختبار؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Günlük işlev değerlendirmeleri anketlerle doğal ortam performansını ölçer.",
-          "images": []
+          "images": [],
+          "text_ar": "تقييمات الأداء الوظيفي اليومي تقيس الأداء في البيئة الطبيعية عبر الاستبيانات."
         },
         {
           "letter": "B",
           "text": "Sürekli Performans, Stroop ve Wisconsin testleri performansa dayalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "اختبارات الأداء المستمر وستروب وويسكونسن اختبارات قائمة على الأداء."
         },
         {
           "letter": "C",
           "text": "Nöropsikolojik testler tanıda tek başına yeterlidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الاختبارات العصبية-النفسية كافية وحدها في التشخيص."
         },
         {
           "letter": "D",
           "text": "Performansa dayalı testler klinikte uygulanır ve bilişsel performansı ölçer.",
-          "images": []
+          "images": [],
+          "text_ar": "الاختبارات القائمة على الأداء تُطبَّق في العيادة وتقيس الأداء المعرفي."
         },
         {
           "letter": "E",
           "text": "Yürütücü İşlev Davranış Değerlendirme Envanteri günlük işlevleri değerlendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "مخزون تقييم السلوك الوظيفي التنفيذي يقيّم الوظائف اليومية."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي غير صحيح بشأن أساليب تقييم الوظائف التنفيذية في اضطراب نقص الانتباه وفرط الحركة (DEHB) وخصائصها؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Yordama geçerliği, testin gelecekteki performansı tahmin etme gücünü gösterir.",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق التنبؤي يُظهر قدرة الاختبار على التنبؤ بالأداء المستقبلي."
         },
         {
           "letter": "B",
           "text": "Eş zamanlı geçerlik, testin aynı dönemde uygulanan geçerli bir ölçütle ilişkisini inceler.",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق التلازمي يدرس علاقة الاختبار بمعيار صادق طُبّق في الفترة نفسها."
         },
         {
           "letter": "C",
           "text": "Ölçütlere dayalı geçerlik, test sonuçlarının belirlenen bir ölçütle karşılaştırılmasını içerir.",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق المرتبط بالمعايير يتضمن مقارنة نتائج الاختبار بمعيار محدد."
         },
         {
           "letter": "D",
           "text": "Ölçütlere dayalı geçerlik, ölçüm aracının ölçmek istediği değişkeni değerlendirdiğini gösterir.",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق المرتبط بالمعايير يُظهر أن أداة القياس تقيّم المتغير الذي تريد قياسه."
         },
         {
           "letter": "E",
           "text": "Ölçütlere dayalı geçerlik yalnızca nicel ölçümler için geçerlidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق المرتبط بالمعايير صالح للقياسات الكمية فقط."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي غير صحيح بشأن الصدق المرتبط بالمعايير؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Çocuğun gelişimsel aksaklıklarının altında yatan nedenleri anlamak",
-          "images": []
+          "images": [],
+          "text_ar": "فهم الأسباب الكامنة وراء الاضطرابات النمائية عند الطفل"
         },
         {
           "letter": "B",
           "text": "Çocuğun gelişim düzeyini belirlemek ve psikososyal ihtiyaçlarını saptamak",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد مستوى نمو الطفل وتحديد احتياجاته النفسية-الاجتماعية"
         },
         {
           "letter": "C",
           "text": "Davranışların gelişim düzeyine göre değerlendirilmesini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان تقييم السلوكيات وفق المستوى النمائي"
         },
         {
           "letter": "D",
           "text": "Gelişimi hızlandırmak için tüm müdahale seçeneklerini uygulamak",
-          "images": []
+          "images": [],
+          "text_ar": "تطبيق جميع خيارات التدخل لتسريع النمو"
         },
         {
           "letter": "E",
           "text": "Müdahalelerin sonuçlarını değerlendirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم نتائج التدخلات"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الأهداف الأساسية للتقييم النمائي؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Çevresel faktörler, zekâ gelişimi üzerinde önemsizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "العوامل البيئية غير مهمة في تطور الذكاء."
         },
         {
           "letter": "B",
           "text": "Zekâdaki bireysel farklılıklar sadece ev ortamından kaynaklanır.",
-          "images": []
+          "images": [],
+          "text_ar": "الفروق الفردية في الذكاء تنشأ من البيئة المنزلية فقط."
         },
         {
           "letter": "C",
           "text": "Zekâdaki bireysel farklılıkların %90’ı genetik faktörlerle açıklanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تفسير 90% من الفروق الفردية في الذكاء بعوامل وراثية."
         },
         {
           "letter": "D",
           "text": "6 yaş ve sonrası IQ ölçümleri, ileriki yıllardaki IQ ile güçlü ilişkilidir.",
-          "images": []
+          "images": [],
+          "text_ar": "قياسات الذكاء (IQ) في سن 6 سنوات وما بعدها ترتبط بقوة بالذكاء في السنوات اللاحقة."
         },
         {
           "letter": "E",
           "text": "Flynn etkisi, IQ puanlarının zamanla düştüğünü gösterir.",
-          "images": []
+          "images": [],
+          "text_ar": "أثر فلين يُظهر أن درجات الذكاء تنخفض بمرور الزمن."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من المعلومات التالية عن الذكاء صحيحة؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Önceden toplanan bilgileri dikkate almadan test sonuçlarını yorumlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تفسير نتائج الاختبار دون مراعاة المعلومات المجمعة مسبقًا"
         },
         {
           "letter": "B",
           "text": "Sadece çocuğun test performansına dayanarak güçlü ve riskli alanları belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد المجالات القوية والمحفوفة بالمخاطر بناءً على أداء الطفل في الاختبار فقط"
         },
         {
           "letter": "C",
           "text": "Çocuğu yeterince tanımadan testleri uygulamak",
-          "images": []
+          "images": [],
+          "text_ar": "تطبيق الاختبارات دون معرفة كافية بالطفل"
         },
         {
           "letter": "D",
           "text": "Çelişkili bulgular olduğunda hemen kesin sonuç çıkarmak",
-          "images": []
+          "images": [],
+          "text_ar": "الوصول فورًا إلى نتيجة قاطعة عند وجود نتائج متعارضة"
         },
         {
           "letter": "E",
           "text": "Farklı kaynaklardan elde edilen bilgileri bir araya getirip analiz etmek",
-          "images": []
+          "images": [],
+          "text_ar": "جمع المعلومات من مصادر مختلفة وتحليلها معًا"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي تطبيق صحيح للنهج الشامل والمنهجي في التقييم النفسي للأطفال؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Wisconsin Kart Eşleme Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار تصنيف بطاقات ويسكونسن"
         },
         {
           "letter": "B",
           "text": "Peabody Resim Kelime Eşleştirme Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بيبودي لمطابقة الكلمات بالصور"
         },
         {
           "letter": "C",
           "text": "Ankara Artikülasyon Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار أنقرة للنطق"
         },
         {
           "letter": "D",
           "text": "Çocuklar için Algı Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار الإدراك للأطفال"
         },
         {
           "letter": "E",
           "text": "Frankfurter Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار فرانكفورت"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "الاختبارات الإسقاطية أدوات تقييم تهدف إلى الوصول إلى العالم الداخلي للأفراد عبر تقديم مثيرات غامضة لهم.\nأي مما يلي من الاختبارات الإسقاطية المستخدمة في بلدنا؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Psikolojik testler okul öncesi dönemde kullanmaya uygun değildir.",
-          "images": []
+          "images": [],
+          "text_ar": "الاختبارات النفسية غير مناسبة للاستخدام في مرحلة ما قبل المدرسة."
         },
         {
           "letter": "B",
           "text": "Kontrol listeleri, belirli bir durumun varlığını belirlemek amacıyla kullanılan formlardır.",
-          "images": []
+          "images": [],
+          "text_ar": "قوائم المراجعة نماذج تُستخدم لتحديد وجود حالة معينة."
         },
         {
           "letter": "C",
           "text": "Görüşmelerle çocuğun mizacı ve dil gelişimi gibi özellikleri değerlendirilebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تقييم خصائص مثل مزاج الطفل وتطوره اللغوي عبر المقابلات."
         },
         {
           "letter": "D",
           "text": "Kontrol listeleri genellikle çok sayıda maddeden oluşur ve hızlı uygulanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "قوائم المراجعة تتكون عادةً من عدد كبير من البنود ويمكن تطبيقها بسرعة."
         },
         {
           "letter": "E",
           "text": "Derecelendirme ölçekleri, değerlendirilen durumun şiddetini veya sıklığını da ortaya koyar.",
-          "images": []
+          "images": [],
+          "text_ar": "مقاييس التقدير تُظهر أيضًا شدة الحالة المقيَّمة أو تكرارها."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من العبارات التالية عن أدوات التقييم المستخدمة في مرحلة ما قبل المدرسة غير صحيحة؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "80",
-          "images": []
+          "images": [],
+          "text_ar": "80 نقطة"
         },
         {
           "letter": "B",
           "text": "100",
-          "images": []
+          "images": [],
+          "text_ar": "100 نقطة"
         },
         {
           "letter": "C",
           "text": "110",
-          "images": []
+          "images": [],
+          "text_ar": "110 نقاط"
         },
         {
           "letter": "D",
           "text": "125",
-          "images": []
+          "images": [],
+          "text_ar": "125 نقطة"
         },
         {
           "letter": "E",
           "text": "150",
-          "images": []
+          "images": [],
+          "text_ar": "150 نقطة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق الصيغة الكلاسيكية لنسبة الذكاء (IQ)، ما درجة IQ لطفل عمره العقلي 10 وسنه الزمني 8؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Sınıflama (nominal) ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الاسمي (التصنيفي)"
         },
         {
           "letter": "B",
           "text": "Sıralama ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الترتيبي"
         },
         {
           "letter": "C",
           "text": "Eşit aralıklı ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الفتري"
         },
         {
           "letter": "D",
           "text": "Eşit oranlı ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس النسب المتساوية"
         },
         {
           "letter": "E",
           "text": "Derecelendirme ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس التقدير"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما نوع المقياس الذي يقتصر على تقسيم الأشياء أو الأفراد إلى مجموعات، وتكون فيه الأرقام مجرد تسميات؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Ölçüm hataları göz ardı edilebilir ve önemsenmez.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تجاهل أخطاء القياس ولا يُلتفت إليها."
         },
         {
           "letter": "B",
           "text": "Dolaylı ölçümlerde hata payını kontrol etmek her zaman kolaydır.",
-          "images": []
+          "images": [],
+          "text_ar": "من السهل دائمًا التحكم في نسبة الخطأ في القياسات غير المباشرة."
         },
         {
           "letter": "C",
           "text": "Ölçme hataları ölçümü yapan kişi, ölçme aracı ve ölçülen kişiden kaynaklanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن أن تنشأ أخطاء القياس من الشخص المقيّم وأداة القياس والشخص المقيَّم."
         },
         {
           "letter": "D",
           "text": "Ölçülen kişinin durumu, ölçüm sonuçlarını etkilemez.",
-          "images": []
+          "images": [],
+          "text_ar": "حالة الشخص المقيَّم لا تؤثر في نتائج القياس."
         },
         {
           "letter": "E",
           "text": "Ölçme hataları yalnızca ölçüm aracından kaynaklanır.",
-          "images": []
+          "images": [],
+          "text_ar": "تنشأ أخطاء القياس من أداة القياس فقط."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي صحيح بشأن أخطاء القياس؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Ankara Artikülasyon Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار أنقرة للنطق"
         },
         {
           "letter": "B",
           "text": "Çocukluk Çağı Otizm Derecelendirme Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس تقييم التوحد في الطفولة"
         },
         {
           "letter": "C",
           "text": "Çocuklar için Algı Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار الإدراك للأطفال"
         },
         {
           "letter": "D",
           "text": "Peabody Resim Kelime Eşleştirme Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بيبودي لمطابقة الكلمات بالصور"
         },
         {
           "letter": "E",
           "text": "Weiss İşlevsellikte Bozulma Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس فايس لضعف الأداء الوظيفي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي من الاختبارات والمقاييس التالية يُستخدم في تقييم اضطراب نقص الانتباه وفرط الحركة (DEHB)؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Yetişkinlerde kişilik tipini belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد نمط الشخصية عند البالغين"
         },
         {
           "letter": "B",
           "text": "0-6 yaş çocukların gelişimini taramak",
-          "images": []
+          "images": [],
+          "text_ar": "فحص نمو الأطفال من 0-6 سنوات"
         },
         {
           "letter": "C",
           "text": "Ergenlerde mesleki ilgiyi ölçmek",
-          "images": []
+          "images": [],
+          "text_ar": "قياس الميول المهنية عند المراهقين"
         },
         {
           "letter": "D",
           "text": "Üniversite öğrencilerinde akademik başarıyı ölçmek",
-          "images": []
+          "images": [],
+          "text_ar": "قياس التحصيل الأكاديمي عند طلاب الجامعة"
         },
         {
           "letter": "E",
           "text": "Yaşlılarda bellek kaybını değerlendirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم فقدان الذاكرة عند المسنين"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: ل أي غرض أساسي يُستخدم مخزون أنقرة للفحص النمائي (AGTE)؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Öğrencilerin eğitim süreçlerinden ne ölçüde yararlandığını ortaya koymak için kullanılır.",
-          "images": []
+          "images": [],
+          "text_ar": "تُستخدم لإظهار مدى استفادة الطلاب من عملياتهم التعليمية."
         },
         {
           "letter": "B",
           "text": "Öğrencilerin bireysel öğrenme süreçlerini izlemeye yardımcı olur.",
-          "images": []
+          "images": [],
+          "text_ar": "تساعد على متابعة عمليات التعلّم الفردية للطلاب."
         },
         {
           "letter": "C",
           "text": "Eğitim programlarının etkililiğini artırmaya hizmet edebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن أن تخدم زيادة فعالية البرامج التعليمية."
         },
         {
           "letter": "D",
           "text": "Kullanım amacına göre farklı başarı testi çeşitleri vardır.",
-          "images": []
+          "images": [],
+          "text_ar": "توجد أنواع مختلفة من اختبارات التحصيل بحسب غرض استخدامها."
         },
         {
           "letter": "E",
           "text": "Başarı testleri standardize ve iyi yapılandırılmış olmak zorundadır.",
-          "images": []
+          "images": [],
+          "text_ar": "يجب أن تكون اختبارات التحصيل معيارية ومبنية بناءً جيدًا."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "اختبارات التحصيل أدوات تقييم أساسية تهدف إلى قياس ما اكتسبه الأفراد في مجالات معرفة ومهارات معينة بطريقة منهجية.\nأي من العبارات التالية عن اختبارات التحصيل غير صحيحة؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Öğrenime Hazır Oluş Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار الجاهزية للتعلّم"
         },
         {
           "letter": "B",
           "text": "Yabancı Durum Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار الموقف الغريب"
         },
         {
           "letter": "C",
           "text": "Wechsler Çocuklar için Zekâ Ölçeği-R",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس وكسلر لذكاء الأطفال-R"
         },
         {
           "letter": "D",
           "text": "Erken Gelişim Evreleri Ölçeği – Sosyal Duygusal",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس مراحل النمو المبكر – الاجتماعي الانفعالي"
         },
         {
           "letter": "E",
           "text": "Vineland Sosyal-Duygusal Erken Çocukluk Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس فينلاند للطفولة المبكرة الاجتماعي-الانفعالي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من أدوات التقييم المستخدمة في مرحلة ما قبل المدرسة؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Pozitif bilimlerde yaygın olarak tercih edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُفضَّل استخدامها على نطاق واسع في العلوم الإيجابية."
         },
         {
           "letter": "B",
           "text": "Gerçek ve mutlak bir sıfır noktasına sahiptir.",
-          "images": []
+          "images": [],
+          "text_ar": "لها نقطة صفر حقيقية ومطلقة."
         },
         {
           "letter": "C",
           "text": "Negatif değerler alabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن أن تأخذ قيمًا سالبة."
         },
         {
           "letter": "D",
           "text": "Üzerinde tüm matematiksel işlemler anlamlıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "جميع العمليات الرياضية عليها ذات معنى."
         },
         {
           "letter": "E",
           "text": "Ağırlık, boy ve yaş gibi ölçümlerde kullanılır.",
-          "images": []
+          "images": [],
+          "text_ar": "تُستخدم في قياسات مثل الوزن والطول والعمر."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي غير صحيح بشأن مقاييس النسب المتساوية (ratio)؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Testin standarda uygun bir şekilde uygulanmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم تطبيق الاختبار وفق المعايير"
         },
         {
           "letter": "B",
           "text": "Test öncesinde çocuğa ve veliye sürecin amacı hakkında bilgi verilmemesi",
-          "images": []
+          "images": [],
+          "text_ar": "عدم إبلاغ الطفل والوليّ بهدف العملية قبل الاختبار"
         },
         {
           "letter": "C",
           "text": "Test uygulayıcısının gerekli eğitim ve yeterliliğe sahip olmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم امتلاك مطبّق الاختبار التدريب والكفاءة اللازمين"
         },
         {
           "letter": "D",
           "text": "Test sonuçlarının veliye sade ve anlaşılır şekilde aktarılmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم نقل نتائج الاختبار إلى الوليّ بصورة بسيطة وواضحة"
         },
         {
           "letter": "E",
           "text": "Test sırasında çocuğun yönergeyi anlaması için açıklama yapılmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم تقديم توضيح للطفل أثناء الاختبار ليفهم التعليمات"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ميرت طالب في المدرسة الابتدائية عمره 9 سنوات. يخطط مرشده التربوي لتطبيق اختبار نفسي لتقييم مهاراته في الرياضيات والقراءة.\nقبل الاختبار لم يقدّم المعلم لميرت ولوليّه معلومات عن هدف العملية وكيفية إجراء الاختبار. وقد طبّق الممارس الاختبار وفق المعايير، وكان يملك التدريب والكفاءة اللازمين. أما نتائج الاختبار فقد عُرضت على الوليّ بصورة بسيطة وواضحة.\nفي حالة هذا المثال، أي سلوك يخالف القواعد الأخلاقية؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Gelişimsel gerileme",
-          "images": []
+          "images": [],
+          "text_ar": "التراجع النمائي"
         },
         {
           "letter": "B",
           "text": "Gelişimsel sapma",
-          "images": []
+          "images": [],
+          "text_ar": "الانحراف النمائي"
         },
         {
           "letter": "C",
           "text": "Normal gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الطبيعي"
         },
         {
           "letter": "D",
           "text": "Gelişimsel bozukluk",
-          "images": []
+          "images": [],
+          "text_ar": "الاضطراب النمائي"
         },
         {
           "letter": "E",
           "text": "Gelişimsel gecikme",
-          "images": []
+          "images": [],
+          "text_ar": "التأخر النمائي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "هو ظهور سلوكيات أو خصائص غير متوقعة في مسار النمو النموذجي. فمثلًا، تندرج سلوكيات نادرة مثل المصاداة (الإيكولاليا) في هذه الفئة.\nما الذي يعبّر عنه التعريف المذكور أعلاه؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Test uygulayıcısının çalışma saatleri",
-          "images": []
+          "images": [],
+          "text_ar": "ساعات عمل مطبّق الاختبار"
         },
         {
           "letter": "B",
           "text": "Destekleyici yaklaşım",
-          "images": []
+          "images": [],
+          "text_ar": "النهج الداعم"
         },
         {
           "letter": "C",
           "text": "Çevresel bütünlük",
-          "images": []
+          "images": [],
+          "text_ar": "السلامة البيئية"
         },
         {
           "letter": "D",
           "text": "Algı ve farkındalık düzeyi",
-          "images": []
+          "images": [],
+          "text_ar": "مستوى الإدراك والوعي"
         },
         {
           "letter": "E",
           "text": "Dikkat süresi yönetimi",
-          "images": []
+          "images": [],
+          "text_ar": "إدارة مدة الانتباه"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من الفروق في القياس والتقييم الخاصة بمرحلة الطفولة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Norm",
-          "images": []
+          "images": [],
+          "text_ar": "المعيار"
         },
         {
           "letter": "B",
           "text": "Madde analizi",
-          "images": []
+          "images": [],
+          "text_ar": "تحليل البنود"
         },
         {
           "letter": "C",
           "text": "Standardizasyon",
-          "images": []
+          "images": [],
+          "text_ar": "التقنين (الموحدة)"
         },
         {
           "letter": "D",
           "text": "Yordama",
-          "images": []
+          "images": [],
+          "text_ar": "التنبؤ"
         },
         {
           "letter": "E",
           "text": "Faktör analizi",
-          "images": []
+          "images": [],
+          "text_ar": "التحليل العاملي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم إجراء تطبيق أداة القياس وتصحيحها وتفسيرها في الظروف نفسها ووفق القواعد نفسها للجميع؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "İz Sürme Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار تتبّع المسار"
         },
         {
           "letter": "B",
           "text": "Bilişsel Değerlendirme Sistemi",
-          "images": []
+          "images": [],
+          "text_ar": "نظام التقييم المعرفي"
         },
         {
           "letter": "C",
           "text": "Wisconsin Kart Eşleme Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار تصنيف بطاقات ويسكونسن"
         },
         {
           "letter": "D",
           "text": "Güçler ve Güçlükler Anketi",
-          "images": []
+          "images": [],
+          "text_ar": "استبيان القدرات والصعوبات"
         },
         {
           "letter": "E",
           "text": "MOXO d-CPT testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار MOXO d-CPT لقياس الانتباه والنشاط"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي من اختبارات الذكاء المستخدمة في بلدنا؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Zengin uyaranlar sinaptik gelişimi ve öğrenmeyi destekler.",
-          "images": []
+          "images": [],
+          "text_ar": "المثيرات الغنية تدعم النمو المشبكي والتعلّم."
         },
         {
           "letter": "B",
           "text": "Beyin gelişimi tamamen kalıtsal etmenlere bağlıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "نمو الدماغ يعتمد كليًا على عوامل وراثية."
         },
         {
           "letter": "C",
           "text": "Yetişkinlikteki beyin hasarları kolayca telafi edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تعويض أضرار الدماغ في مرحلة الرشد بسهولة."
         },
         {
           "letter": "D",
           "text": "Erken beyin hasarları her zaman kalıcı sonuçlar doğurur.",
-          "images": []
+          "images": [],
+          "text_ar": "أضرار الدماغ المبكرة تُحدث دائمًا نتائج دائمة."
         },
         {
           "letter": "E",
           "text": "Kritik dönemler yalnızca dil gelişimiyle ilgilidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الفترات الحرجة تتعلق فقط بتطور اللغة."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من العبارات التالية عن أهمية نمو الدماغ في التطبيقات العيادية صحيحة؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Ölçüm aracının normatif özellikleri",
-          "images": []
+          "images": [],
+          "text_ar": "الخصائص المعيارية لأداة القياس"
         },
         {
           "letter": "B",
           "text": "Testin kullanışlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "جدوى الاختبار العملية"
         },
         {
           "letter": "C",
           "text": "Ölçüm aracının geçerliliği",
-          "images": []
+          "images": [],
+          "text_ar": "صدق أداة القياس"
         },
         {
           "letter": "D",
           "text": "Ölçüm aracının güvenilirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات أداة القياس"
         },
         {
           "letter": "E",
           "text": "Testin standardizasyonu",
-          "images": []
+          "images": [],
+          "text_ar": "تقنين الاختبار"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "يطبّق باحث اختبار النمو الذي يريد تكييفه بواسطة عالمين نفسيين مختلفين. يرى العالم النفسي A أن الطفل ينمو وفق عمره الزمني، بينما يرى العالم النفسي B تأخرًا في بعض المجالات. ويقيس الباحث توافق نتائج المطبقين المختلفين للتحقق من اتساق التقييمات.\nهذه الحالة تتعلق بأي مما يلي في عملية القياس والتقييم؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Stern, IQ terimini ortaya atarak bireyler arası zihinsel farkları sistematik değerlendirmiştir.",
-          "images": []
+          "images": [],
+          "text_ar": "طرح شتيرن مصطلح IQ وقيّم الفروق الذهنية بين الأفراد بشكل منهجي."
         },
         {
           "letter": "B",
           "text": "Binet’in ilk testi, çocukların akademik başarısını belirlemeye yöneliktir.",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بينيه الأول كان موجهًا إلى تحديد التحصيل الأكاديمي للأطفال."
         },
         {
           "letter": "C",
           "text": "Piaget’e göre zekâ yalnızca genetik olarak belirlenir, çevresel etki yoktur.",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب بياجيه، يتحدد الذكاء وراثيًا فقط ولا تأثير بيئي فيه."
         },
         {
           "letter": "D",
           "text": "Wechsler, zekâyı tek boyutlu bir yetenek olarak tanımlamıştır.",
-          "images": []
+          "images": [],
+          "text_ar": "عرّف وكسلر الذكاء بوصفه قدرة أحادية البعد."
         },
         {
           "letter": "E",
           "text": "Galton, zekâyı yalnızca sözel yetenekle ölçülebileceğini savunmuştur.",
-          "images": []
+          "images": [],
+          "text_ar": "دافع غالتون عن إمكانية قياس الذكاء بالقدرة اللفظية فقط."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي صحيح بشأن تاريخ الذكاء واختبارات الذكاء؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Güvenirlik",
-          "images": []
+          "images": [],
+          "text_ar": "الثبات"
         },
         {
           "letter": "B",
           "text": "Kullanışlılık",
-          "images": []
+          "images": [],
+          "text_ar": "الجدوى العملية"
         },
         {
           "letter": "C",
           "text": "Geçerlik",
-          "images": []
+          "images": [],
+          "text_ar": "الصدق"
         },
         {
           "letter": "D",
           "text": "Objektiflik",
-          "images": []
+          "images": [],
+          "text_ar": "الموضوعية"
         },
         {
           "letter": "E",
           "text": "Standardizasyon",
-          "images": []
+          "images": [],
+          "text_ar": "التقنين"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم درجة قياس أداة القياس للسمة التي تريد قياسها؟"
     }
   ],
   "_debug": {

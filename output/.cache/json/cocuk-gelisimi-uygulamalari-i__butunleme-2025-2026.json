@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Halk Sağlığı Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة للصحة العامة"
         },
         {
           "letter": "B",
           "text": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة لتعزيز الصحة"
         },
         {
           "letter": "C",
           "text": "Kamu Hastaneleri Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة للمستشفيات الحكومية"
         },
         {
           "letter": "D",
           "text": "Sağlık Hizmetleri Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة للخدمات الصحية"
         },
         {
           "letter": "E",
           "text": "Acil Sağlık Hizmetleri Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة لخدمات الصحة الطارئة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "في أي من المؤسسات التابعة لوزارة الصحة لا يعمل اختصاصيو نمو الطفل؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Çocuk İzlem Merkezi (ÇİM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز متابعة الطفل (ÇİM)"
         },
         {
           "letter": "B",
           "text": "Aile Sağlığı Merkezi (ASM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز صحة الأسرة (ASM)"
         },
         {
           "letter": "C",
           "text": "Rehberlik ve Araştırma Merkezi (RAM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز الإرشاد والبحوث (RAM)"
         },
         {
           "letter": "D",
           "text": "Halk Eğitim Merkezi (HEM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز التعليم الشعبي (HEM)"
         },
         {
           "letter": "E",
           "text": "Bilim ve Sanat Merkezi (BİLSEM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز العلوم والفنون (BİLSEM)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم المراكز التي أُنشئت داخل المستشفيات التابعة لوزارة الصحة لمنع تعرّض الأطفال ضحايا الاعتداء الجنسي لصدمة ثانوية بسبب تكرار الإدلاء بشهادتهم في الإجراءات القضائية والطبية، والتي تُقدَّم فيها المقابلة القضائية والفحص الطبي ودعم اختصاصي نمو الطفل تحت سقف واحد؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Bireyselleştirilmiş Eğitim Programı (BEP)",
-          "images": []
+          "images": [],
+          "text_ar": "البرنامج التربوي الفردي (BEP)"
         },
         {
           "letter": "B",
           "text": "Genel Çerçeve Programı",
-          "images": []
+          "images": [],
+          "text_ar": "البرنامج الإطاري العام"
         },
         {
           "letter": "C",
           "text": "Yıllık Zümre Planı",
-          "images": []
+          "images": [],
+          "text_ar": "الخطة السنوية لقسم المادة"
         },
         {
           "letter": "D",
           "text": "Kurum Stratejik Planı",
-          "images": []
+          "images": [],
+          "text_ar": "الخطة الاستراتيجية للمؤسسة"
         },
         {
           "letter": "E",
           "text": "Aylık Gelişim Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير النمو الشهري"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم البرنامج الرسمي الخاص بكل طالب، الذي تُعدّه وحدة تطوير البرنامج التربوي الفردي (BEP) ويشمل مستوى الأداء التعليمي الحالي لكل طالب من ذوي الاحتياجات الخاصة وأهدافه طويلة وقصيرة المدى وخدمات الدعم التعليمي التي سيتلقاها ومعايير التقييم؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Aileler ve çocuklar için sosyal yardım bulmaya çalışmak",
-          "images": []
+          "images": [],
+          "text_ar": "محاولة إيجاد مساعدات اجتماعية للأسر والأطفال"
         },
         {
           "letter": "B",
           "text": "Kuruma gelen çocuklarla ilgilenip, konu ile ilgili veriler toplamak",
-          "images": []
+          "images": [],
+          "text_ar": "العناية بالأطفال الوافدين إلى المؤسسة وجمع البيانات المتعلقة بذلك"
         },
         {
           "letter": "C",
           "text": "Hasta çocukların tedavilerini kurumda uygulamak",
-          "images": []
+          "images": [],
+          "text_ar": "تنفيذ علاجات الأطفال المرضى داخل المؤسسة"
         },
         {
           "letter": "D",
           "text": "Çocuğun ailesindeki bireyleri iş ve meslek sahibi yapmak için çalışmalar yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "العمل على إكساب أفراد أسرة الطفل مهنة وعملًا"
         },
         {
           "letter": "E",
           "text": "Çocukların ilgi ve yeteneklerine uygun kültürel ve sanatsal etkinlikler planlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تخطيط أنشطة ثقافية وفنية تناسب ميول الأطفال وقدراتهم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من مهام اختصاصيي نمو الطفل العاملين في مراكز الطفل والشباب التابعة للبلديات؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Esnek ve çocuk merkezli olması",
-          "images": []
+          "images": [],
+          "text_ar": "أنه مرن ومتمركز حول الطفل"
         },
         {
           "letter": "B",
           "text": "Katı ve öğretmen merkezli olması",
-          "images": []
+          "images": [],
+          "text_ar": "أنه جامد ومتمركز حول المعلم"
         },
         {
           "letter": "C",
           "text": "Sadece akademik sınavlara odaklı olması",
-          "images": []
+          "images": [],
+          "text_ar": "أنه يركز فقط على الاختبارات الأكاديمية"
         },
         {
           "letter": "D",
           "text": "Değiştirilemez tek tip etkinliklerden oluşması",
-          "images": []
+          "images": [],
+          "text_ar": "أنه يتكون من أنشطة موحدة غير قابلة للتغيير"
         },
         {
           "letter": "E",
           "text": "Aile katılımını dışlaması",
-          "images": []
+          "images": [],
+          "text_ar": "أنه يستبعد مشاركة الأسرة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: أي مما يلي هو السمة الأساسية لبرنامج تعليم ما قبل المدرسة لعام 2013، الذي يعبّر عن المشاركة الفعّالة للأطفال في عملية التعلّم، والتعلّم من خلال اللعب، وقابلية الخطط للتكيّف وفق الفروق البيئية والفردية؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Çocuk Koruma Evleri",
-          "images": []
+          "images": [],
+          "text_ar": "دور حماية الطفل"
         },
         {
           "letter": "B",
           "text": "Anne-Çocuk Oyun Merkezleri",
-          "images": []
+          "images": [],
+          "text_ar": "مراكز اللعب للأم والطفل"
         },
         {
           "letter": "C",
           "text": "Engellileri İyileştirme ve Hizmet Merkezleri",
-          "images": []
+          "images": [],
+          "text_ar": "مراكز تأهيل وخدمات ذوي الإعاقة"
         },
         {
           "letter": "D",
           "text": "Sevgi Evleri",
-          "images": []
+          "images": [],
+          "text_ar": "دور المحبة"
         },
         {
           "letter": "E",
           "text": "Çocuk Evleri",
-          "images": []
+          "images": [],
+          "text_ar": "دور الأطفال"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من المؤسسات التالية تعمل تحت إشراف البلديات وتهدف إلى تأهيل الأطفال والشباب المحتاجين إلى الحماية بين 0 و18 عامًا لفترة مؤقتة؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Rehber öğretmen",
-          "images": []
+          "images": [],
+          "text_ar": "معلم مرشد"
         },
         {
           "letter": "B",
           "text": "Danışman öğretmen",
-          "images": []
+          "images": [],
+          "text_ar": "معلم مستشار"
         },
         {
           "letter": "C",
           "text": "Mentor öğretmen",
-          "images": []
+          "images": [],
+          "text_ar": "معلم مِنتور"
         },
         {
           "letter": "D",
           "text": "Koordinatör öğretmen",
-          "images": []
+          "images": [],
+          "text_ar": "معلم منسق"
         },
         {
           "letter": "E",
           "text": "Mesleki eğitim öğretmeni",
-          "images": []
+          "images": [],
+          "text_ar": "معلم التعليم المهني"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "وفقًا لقانون التعليم المهني رقم 3308، أي من الأدوار التالية يتولاها معلمو الدروس المهنية خلال عملية التعاون؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Özel eğitimde birey merkezli yaklaşım benimsenir.",
-          "images": []
+          "images": [],
+          "text_ar": "تُعتمد في التربية الخاصة مقاربة متمركزة حول الفرد."
         },
         {
           "letter": "B",
           "text": "Özel eğitim, bireysel ve gelişimsel özellikleri gözeterek uygun ortamlarda sürdürülen eğitimdir.",
-          "images": []
+          "images": [],
+          "text_ar": "التربية الخاصة هي تعليم يستمر في بيئات مناسبة مع مراعاة الخصائص الفردية والنمائية."
         },
         {
           "letter": "C",
           "text": "Özel eğitimin amacı, özel ihtiyaçları olan kişilere sağlanan eğitim şeklidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الهدف من التربية الخاصة هو شكل التعليم المقدَّم للأشخاص ذوي الاحتياجات الخاصة."
         },
         {
           "letter": "D",
           "text": "Özel olarak yetiştirilmiş personel ile uygun ortamlarda sürdürülen eğitimdir.",
-          "images": []
+          "images": [],
+          "text_ar": "هي تعليم يستمر في بيئات مناسبة مع كوادر مدربة تدريبًا خاصًا."
         },
         {
           "letter": "E",
           "text": "Özel eğitim, sadece fiziksel engelliler için özel olarak tasarlanmış eğitimdir.",
-          "images": []
+          "images": [],
+          "text_ar": "التربية الخاصة هي تعليم مصمم خصيصًا لذوي الإعاقات الجسدية فقط."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من التعريفات الواردة في لائحة خدمات التربية الخاصة؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Yatan Hasta Servisleri",
-          "images": []
+          "images": [],
+          "text_ar": "أقسام المرضى المقيمين"
         },
         {
           "letter": "B",
           "text": "Halk Sağlığı Genel Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "المديرية العامة للصحة العامة"
         },
         {
           "letter": "C",
           "text": "Çocuk Evleri",
-          "images": []
+          "images": [],
+          "text_ar": "دور الأطفال"
         },
         {
           "letter": "D",
           "text": "Kamu Hastaneleri",
-          "images": []
+          "images": [],
+          "text_ar": "المستشفيات الحكومية"
         },
         {
           "letter": "E",
           "text": "Çocuk İzlem Merkezleri",
-          "images": []
+          "images": [],
+          "text_ar": "مراكز متابعة الطفل"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي من المراكز التالية ليس من المراكز التي يمكن أن يعمل فيها اختصاصيو نمو الطفل التابعون لوزارة الصحة؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Rehberlik ve Araştırma Merkezi (RAM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز الإرشاد والبحوث (RAM)"
         },
         {
           "letter": "B",
           "text": "Toplum Sağlığı Merkezi (TSM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز صحة المجتمع (TSM)"
         },
         {
           "letter": "C",
           "text": "Çocuk Evleri Sitesi",
-          "images": []
+          "images": [],
+          "text_ar": "مجمع دور الأطفال"
         },
         {
           "letter": "D",
           "text": "Aile Sağlığı Merkezi (ASM)",
-          "images": []
+          "images": [],
+          "text_ar": "مركز صحة الأسرة (ASM)"
         },
         {
           "letter": "E",
           "text": "Gençlik ve Spor İl Müdürlüğü",
-          "images": []
+          "images": [],
+          "text_ar": "مديرية الشباب والرياضة بالمحافظة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما المؤسسة المختصة على مستوى المحافظة والقضاء التابعة لوزارة التربية الوطنية، التي تُجري التقييم والتشخيص التربوي للأفراد ذوي الاحتياجات الخاصة وتقرر البيئة التعليمية التي سيُوزَّعون فيها وخدمات الدعم التعليمي التي سيستفيدون منها؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "1 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "سنة واحدة"
         },
         {
           "letter": "B",
           "text": "5 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "5 سنوات"
         },
         {
           "letter": "C",
           "text": "3 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3 سنوات"
         },
         {
           "letter": "D",
           "text": "4 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "4 سنوات"
         },
         {
           "letter": "E",
           "text": "2 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "سنتان"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في دور الأطفال التابعة لوزارة الأسرة والخدمات الاجتماعية، ما أقصى فارق عمري مسموح به بين الأطفال للبقاء في المنزل نفسه؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Diğer çocuklarla kıyas yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء مقارنة مع الأطفال الآخرين"
         },
         {
           "letter": "B",
           "text": "Çocuğun ihtiyaçlarını anlamak",
-          "images": []
+          "images": [],
+          "text_ar": "فهم احتياجات الطفل"
         },
         {
           "letter": "C",
           "text": "Gelişimsel destek programları hazırlamak",
-          "images": []
+          "images": [],
+          "text_ar": "إعداد برامج دعم نمائي"
         },
         {
           "letter": "D",
           "text": "Çocuğun gelişimini izlemek",
-          "images": []
+          "images": [],
+          "text_ar": "متابعة نمو الطفل"
         },
         {
           "letter": "E",
           "text": "Çocuğun güçlü yanlarını belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد نقاط القوة لدى الطفل"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من الأهداف الأساسية لمعرفة الطفل وتقييمه؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Genel Kültür",
-          "images": []
+          "images": [],
+          "text_ar": "الثقافة العامة"
         },
         {
           "letter": "B",
           "text": "Mesleki Uygulama",
-          "images": []
+          "images": [],
+          "text_ar": "التطبيق المهني"
         },
         {
           "letter": "C",
           "text": "Mesleki Yönlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "التوجيه المهني"
         },
         {
           "letter": "D",
           "text": "Yükseköğretim Hazırlığı",
-          "images": []
+          "images": [],
+          "text_ar": "التحضير للتعليم العالي"
         },
         {
           "letter": "E",
           "text": "Kişisel Gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الشخصي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مكوّن من مكونات المنهج الإطاري يُتيح للطلاب فرص التعلّم والنمو فرديًا وفقًا لقدراتهم وميولهم وأهدافهم؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "İlkokula Bağlı Anaokulları",
-          "images": []
+          "images": [],
+          "text_ar": "رياض الأطفال التابعة للمدرسة الابتدائية"
         },
         {
           "letter": "B",
           "text": "Bilim ve Sanat Merkezleri",
-          "images": []
+          "images": [],
+          "text_ar": "مراكز العلوم والفنون"
         },
         {
           "letter": "C",
           "text": "Çocuk Gelişim ve Eğitim Merkezleri",
-          "images": []
+          "images": [],
+          "text_ar": "مراكز نمو وتعليم الطفل"
         },
         {
           "letter": "D",
           "text": "Bağımsız Okul Öncesi Eğitim Kurumları",
-          "images": []
+          "images": [],
+          "text_ar": "مؤسسات تعليم ما قبل المدرسة المستقلة"
         },
         {
           "letter": "E",
           "text": "Bakım Evleri",
-          "images": []
+          "images": [],
+          "text_ar": "دور الرعاية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "….. هي مؤسسات أُنشئت بشكل مستقل دون أن تكون تابعة لأي مؤسسة أخرى (كالابتدائية والمتوسطة والثانوية)، وتُعلّم من ناحية البنية الفئات العمرية لما قبل المدرسة فقط.\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Betimleyici Sorular",
-          "images": []
+          "images": [],
+          "text_ar": "الأسئلة الوصفية"
         },
         {
           "letter": "B",
           "text": "Duyuşsal Sorular",
-          "images": []
+          "images": [],
+          "text_ar": "الأسئلة الوجدانية"
         },
         {
           "letter": "C",
           "text": "Kazanıma Yönelik Sorular",
-          "images": []
+          "images": [],
+          "text_ar": "الأسئلة الموجهة نحو مخرجات التعلم"
         },
         {
           "letter": "D",
           "text": "Zeka Temelli Sorular",
-          "images": []
+          "images": [],
+          "text_ar": "الأسئلة القائمة على الذكاء"
         },
         {
           "letter": "E",
           "text": "Yaşamla İlişkilendirme Soruları",
-          "images": []
+          "images": [],
+          "text_ar": "أسئلة الربط بالحياة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من أنواع الأسئلة التالية ليس من أنواع الأسئلة الواردة في برنامج تعليم ما قبل المدرسة لعام 2013؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Bireysel öğretim planı, bireyin gelişim alanlarına bakılmaksızın hazırlanır.",
-          "images": []
+          "images": [],
+          "text_ar": "تُعدّ خطة التعليم الفردي دون النظر إلى مجالات نمو الفرد."
         },
         {
           "letter": "B",
           "text": "Bireysel öğretim süresi Milli Eğitim Bakanlığı'nın alacağı kararlara bağlı olarak sabittir.",
-          "images": []
+          "images": [],
+          "text_ar": "مدة التعليم الفردي ثابتة بحسب القرارات التي تتخذها وزارة التربية الوطنية."
         },
         {
           "letter": "C",
           "text": "Bireysel öğretim, sadece okullarda uygulanır.",
-          "images": []
+          "images": [],
+          "text_ar": "التعليم الفردي يُطبّق في المدارس فقط."
         },
         {
           "letter": "D",
           "text": "BEP, bireyin ihtiyaçlarına uygun destek programı dikkate alınmadan hazırlanır.",
-          "images": []
+          "images": [],
+          "text_ar": "يُعدّ البرنامج التربوي الفردي دون مراعاة برنامج الدعم المناسب لاحتياجات الفرد."
         },
         {
           "letter": "E",
           "text": "Türkiye'de bireysel öğretim için aylık 12 saat süre planlanmıştır.",
-          "images": []
+          "images": [],
+          "text_ar": "خُطط في تركيا لمدة 12 ساعة شهريًا للتعليم الفردي."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي صحيح فيما يتعلق بالتعليم الفردي؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Tek Ebeveynli Aile",
-          "images": []
+          "images": [],
+          "text_ar": "الأسرة أحادية الوالد"
         },
         {
           "letter": "B",
           "text": "Çocuksuz Aile",
-          "images": []
+          "images": [],
+          "text_ar": "الأسرة بلا أطفال"
         },
         {
           "letter": "C",
           "text": "Geniş Aile",
-          "images": []
+          "images": [],
+          "text_ar": "الأسرة الممتدة"
         },
         {
           "letter": "D",
           "text": "Birleşik Aile",
-          "images": []
+          "images": [],
+          "text_ar": "الأسرة المركّبة"
         },
         {
           "letter": "E",
           "text": "Çekirdek Aile",
-          "images": []
+          "images": [],
+          "text_ar": "الأسرة النووية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "هذا النمط الأسري الشائع في المجتمع التركي التقليدي يشير إلى بنية أسرية يعيش فيها الأبوان والأطفال والجدّان والعم/الخال والخالات وأبناء العمومة معًا.\nإلى أي من أنماط الأسرة التالية ينتمي هذا الوصف؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Denver II Gelişimsel Tarama Envanteri",
-          "images": []
+          "images": [],
+          "text_ar": "مخزون دنفر II النمائي للفحص"
         },
         {
           "letter": "B",
           "text": "Ruhsal Uyum Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس التكيف النفسي"
         },
         {
           "letter": "C",
           "text": "Portage Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بورتاج"
         },
         {
           "letter": "D",
           "text": "Çocuk Yetiştirme Anketi",
-          "images": []
+          "images": [],
+          "text_ar": "استبيان تنشئة الطفل"
         },
         {
           "letter": "E",
           "text": "M-CHAT Tarama Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس الفحص M-CHAT لاضطراب طيف التوحد"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي هو الاختبار المطبَّق على الأطفال بين 0-6 سنوات داخل مركز الإرشاد والتربية الأسرية التابع للبلديات، والذي يهدف إلى الكشف المبكر عن التوحد؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "İlkokula Bağlı Anasınıfları",
-          "images": []
+          "images": [],
+          "text_ar": "الصفوف التمهيدية التابعة للمدرسة الابتدائية"
         },
         {
           "letter": "B",
           "text": "Gezici Anaokulu",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال المتنقلة"
         },
         {
           "letter": "C",
           "text": "Kurum Anaokulu",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال المؤسسية"
         },
         {
           "letter": "D",
           "text": "Uygulama Anaokulu",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال التطبيقية"
         },
         {
           "letter": "E",
           "text": "Bağımsız Anaokulu",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال المستقلة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من أنواع مؤسسات تعليم ما قبل المدرسة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Ekonomik ve sosyal sektörlerin işgücü taleplerini karşılamak",
-          "images": []
+          "images": [],
+          "text_ar": "تلبية احتياجات سوق العمل في القطاعات الاقتصادية والاجتماعية"
         },
         {
           "letter": "B",
           "text": "Bilimsel araştırma yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء البحث العلمي"
         },
         {
           "letter": "C",
           "text": "Öğrencilere yabancı dil öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم الطلاب لغة أجنبية"
         },
         {
           "letter": "D",
           "text": "Genel bilgi aktarmak",
-          "images": []
+          "images": [],
+          "text_ar": "نقل المعرفة العامة"
         },
         {
           "letter": "E",
           "text": "Öğrencilere tarih bilgisi kazandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "إكساب الطلاب المعرفة التاريخية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي يعبّر بشكل صحيح عن الهدف الأساسي للتعليم المهني والتقني؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Sigmund Freud",
-          "images": []
+          "images": [],
+          "text_ar": "سيغموند فرويد"
         },
         {
           "letter": "B",
           "text": "Ruth Smith",
-          "images": []
+          "images": [],
+          "text_ar": "روث سميث"
         },
         {
           "letter": "C",
           "text": "Anna Freud",
-          "images": []
+          "images": [],
+          "text_ar": "آنا فرويد"
         },
         {
           "letter": "D",
           "text": "Noam Chomsky",
-          "images": []
+          "images": [],
+          "text_ar": "نعوم تشومسكي"
         },
         {
           "letter": "E",
           "text": "Emmy Werner",
-          "images": []
+          "images": [],
+          "text_ar": "إيمي فيرنر"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي من منظّري اكتساب اللغة؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Denver II Gelişimsel Tarama Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار دنفر II للفحص النمائي"
         },
         {
           "letter": "B",
           "text": "WISC-R Zekâ Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس الذكاء WISC-R لذكاء الأطفال"
         },
         {
           "letter": "C",
           "text": "Bender Gestalt Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بندر-غشتالت"
         },
         {
           "letter": "D",
           "text": "MMPI Kişilik Envanteri",
-          "images": []
+          "images": [],
+          "text_ar": "مخزون الشخصية MMPI"
         },
         {
           "letter": "E",
           "text": "Metropolitan Okul Olgunluğu Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار ميتشوبوليتان للنضج المدرسي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اختبار الفحص النمائي الأكثر استخدامًا في تركيا، الذي يفحص أربعة مجالات نمائية أساسية للأطفال بين 0-6 سنوات: الشخصي-الاجتماعي، والحركي الدقيق-التكيفي، واللغوي، والحركي الكبير، بهدف الكشف المبكر عن التأخر النمائي المحتمل؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Öğrencilere birebir ders verme",
-          "images": []
+          "images": [],
+          "text_ar": "إعطاء دروس فردية للطلاب"
         },
         {
           "letter": "B",
           "text": "Çocuk odaklı aile danışmanlığı yapma",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم إرشاد أسري متمركز حول الطفل"
         },
         {
           "letter": "C",
           "text": "Eğitimler verme",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم تدريبات"
         },
         {
           "letter": "D",
           "text": "Gelişimsel değerlendirmeler yapma",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء تقييمات نمائية"
         },
         {
           "letter": "E",
           "text": "Resmî yazışmaları yürütme",
-          "images": []
+          "images": [],
+          "text_ar": "إدارة المراسلات الرسمية"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من مهام اختصاصيي نمو الطفل في مراكز صحة المجتمع؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Bireyselleştirilmiş Eğitim Programı (BEP) Geliştirme Birimi Toplantı Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير اجتماع وحدة تطوير البرنامج التربوي الفردي (BEP)"
         },
         {
           "letter": "B",
           "text": "Özel Eğitim Değerlendirme Kurulu Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير مجلس تقييم التربية الخاصة"
         },
         {
           "letter": "C",
           "text": "Özel Eğitim Danışma Kurulu Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير مجلس استشارة التربية الخاصة"
         },
         {
           "letter": "D",
           "text": "Özel Gereksinimli Çocukları Yerleştirme Kurulu Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير مجلس توزيع الأطفال ذوي الاحتياجات الخاصة"
         },
         {
           "letter": "E",
           "text": "Kaynaştırma/Bütünleştirme Kurulu Raporu",
-          "images": []
+          "images": [],
+          "text_ar": "تقرير مجلس الدمج/التضمين"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ورد في المادة 22 من لائحة خدمات التربية الخاصة: «يمكن للأفراد ذوي الاحتياجات التعليمية الخاصة مواصلة تعليمهم في جميع الأنواع والمراحل عبر الدمج/التضمين وفقًا لـ ………».\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "6 çocuk",
-          "images": []
+          "images": [],
+          "text_ar": "6 أطفال"
         },
         {
           "letter": "B",
           "text": "10 çocuk",
-          "images": []
+          "images": [],
+          "text_ar": "10 أطفال"
         },
         {
           "letter": "C",
           "text": "14 çocuk",
-          "images": []
+          "images": [],
+          "text_ar": "14 طفلًا"
         },
         {
           "letter": "D",
           "text": "12 çocuk",
-          "images": []
+          "images": [],
+          "text_ar": "12 طفلًا"
         },
         {
           "letter": "E",
           "text": "8 çocuk",
-          "images": []
+          "images": [],
+          "text_ar": "8 أطفال"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "وفقًا للائحة، عند الرغبة في فتح صف إضافي في مؤسسة تعليم ما قبل المدرسة مرخّصة، ما الحد الأدنى لعدد الأطفال في الصف الجديد؟"
     }
   ],
   "_debug": {

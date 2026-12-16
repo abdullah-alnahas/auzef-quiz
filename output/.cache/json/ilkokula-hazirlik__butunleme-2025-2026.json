@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Gelişimsel model",
-          "images": []
+          "images": [],
+          "text_ar": "النموذج النمائي"
         },
         {
           "letter": "B",
           "text": "Yetenek modeli",
-          "images": []
+          "images": [],
+          "text_ar": "نموذج القدرات"
         },
         {
           "letter": "C",
           "text": "Gelişimsel- girdi modeli",
-          "images": []
+          "images": [],
+          "text_ar": "النموذج النمائي-المدخلي"
         },
         {
           "letter": "D",
           "text": "Çevresel-girdi modeli",
-          "images": []
+          "images": [],
+          "text_ar": "النموذج البيئي-المدخلي"
         },
         {
           "letter": "E",
           "text": "Çevresel model",
-          "images": []
+          "images": [],
+          "text_ar": "النموذج البيئي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي من نماذج الجاهزية للمدرسة الابتدائية هو الأوسع، ويحاول تفسير قصور النماذج الأخرى؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "2005- 1968",
-          "images": []
+          "images": [],
+          "text_ar": "2005-1968 م"
         },
         {
           "letter": "B",
           "text": "1962- 1998",
-          "images": []
+          "images": [],
+          "text_ar": "1962-1998 م"
         },
         {
           "letter": "C",
           "text": "1998- 2018",
-          "images": []
+          "images": [],
+          "text_ar": "1998-2018 م"
         },
         {
           "letter": "D",
           "text": "1948- 2005",
-          "images": []
+          "images": [],
+          "text_ar": "1948-2005 م"
         },
         {
           "letter": "E",
           "text": "2005-1998",
-          "images": []
+          "images": [],
+          "text_ar": "2005-1998 م"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي يعرض بالترتيب سنوات البرامج التي ظهرت فيها المقاربتان «البنائية» و«السلوكية» أول مرة في تركيا؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Düşünce ve değerler",
-          "images": []
+          "images": [],
+          "text_ar": "الفكر والقيم"
         },
         {
           "letter": "B",
           "text": "Estetik",
-          "images": []
+          "images": [],
+          "text_ar": "الجماليات"
         },
         {
           "letter": "C",
           "text": "Toplumsal bilimler",
-          "images": []
+          "images": [],
+          "text_ar": "العلوم الاجتماعية"
         },
         {
           "letter": "D",
           "text": "Doğa bilimleri",
-          "images": []
+          "images": [],
+          "text_ar": "العلوم الطبيعية"
         },
         {
           "letter": "E",
           "text": "Sanat",
-          "images": []
+          "images": [],
+          "text_ar": "الفن"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من المحاور الرئيسية ضمن نطاق مادة «الحياة الاجتماعية» في المدرسة الابتدائية؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Mezosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الوسيط"
         },
         {
           "letter": "B",
           "text": "Ekzosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الخارجي"
         },
         {
           "letter": "C",
           "text": "Makrosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الكلي"
         },
         {
           "letter": "D",
           "text": "Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الزمني"
         },
         {
           "letter": "E",
           "text": "Biyosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الحيوي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق نظرية النظم الإيكولوجية لأوري برونفنبرنر، ما النظام الذي يعبّر عن الروابط بين الأنظمة الدقيقة، مثل التواصل بين الأسرة والمدرسة وتعاون الوالدين مع المعلم؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Kazanma ve başarı duygusu desteklenir.",
-          "images": []
+          "images": [],
+          "text_ar": "تُعزَّز مشاعر الفوز والإنجاز."
         },
         {
           "letter": "B",
           "text": "Doğa gözlemlenir.",
-          "images": []
+          "images": [],
+          "text_ar": "تُلاحَظ الطبيعة."
         },
         {
           "letter": "C",
           "text": "Çocukların bağımsızlıkları desteklenir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُدعَم استقلال الأطفال."
         },
         {
           "letter": "D",
           "text": "Merak ve yaratıcılık artar.",
-          "images": []
+          "images": [],
+          "text_ar": "يزداد الفضول والإبداع."
         },
         {
           "letter": "E",
           "text": "Güvenliği sağlamada kolaylık sağlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يوفّر سهولة في ضمان السلامة."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من فوائد اللعب في الهواء الطلق؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Makrosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الكلي"
         },
         {
           "letter": "B",
           "text": "Mikrosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الدقيق"
         },
         {
           "letter": "C",
           "text": "Mezosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الوسيط"
         },
         {
           "letter": "D",
           "text": "Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الزمني"
         },
         {
           "letter": "E",
           "text": "Ekzosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الخارجي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "هو النظام الأقرب إلى الطفل والأكثر تفاعلًا معه من بين الأنظمة.\nما هذا النظام وفق النظرية الإيكولوجية؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Okul ve evde materyaller arası bağlantı kurmak",
-          "images": []
+          "images": [],
+          "text_ar": "الربط بين المواد في المدرسة والمنزل"
         },
         {
           "letter": "B",
           "text": "Paylaşımlı okuma yaptırmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء قراءة تشاركية"
         },
         {
           "letter": "C",
           "text": "Yetişkinlerin konuşmalarını sürekli kesmelerini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "جعل الأطفال يقاطعون حديث الكبار باستمرار"
         },
         {
           "letter": "D",
           "text": "Yetişkinlerle konuşmalarını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "جعل الأطفال يتحدثون مع الكبار"
         },
         {
           "letter": "E",
           "text": "Çocuklara zengin bir okuryazarlık çevresi sunmak",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم بيئة غنية بالقراءة والكتابة للأطفال"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من الأمور التي ينبغي فعلها لدعم القراءة والكتابة المبكرة؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Velilerin uyum sürecinde aktif rol almasını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان قيام أولياء الأمور بدور فعال في عملية التكيف"
         },
         {
           "letter": "B",
           "text": "Etkinliklerin yalnızca okul yönetimi tarafından belirlenmesini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان أن تُحدَّد الأنشطة من إدارة المدرسة فقط"
         },
         {
           "letter": "C",
           "text": "Öğretmenlerin sadece aile ile iş birliği yapmalarını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان أن يتعاون المعلمون مع الأسرة فقط"
         },
         {
           "letter": "D",
           "text": "Çocuğun gelişimsel özelliklerini dikkate alarak etkinlikler düzenlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم الأنشطة مع مراعاة الخصائص النمائية للطفل"
         },
         {
           "letter": "E",
           "text": "Çocuğun okula hazır oluşunu hızlandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "تسريع جاهزية الطفل للمدرسة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما هدف مبدأ «وضع الطفل في المركز» في برنامج التكيف المدرسي؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Mahremiyete önem verilmemesi",
-          "images": []
+          "images": [],
+          "text_ar": "عدم الاهتمام بالخصوصية"
         },
         {
           "letter": "B",
           "text": "Uygulamaların uzun bir zaman sonra değerlendirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم التطبيقات بعد فترة طويلة"
         },
         {
           "letter": "C",
           "text": "Sürekliliğin önemli olmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم أهمية الاستمرارية"
         },
         {
           "letter": "D",
           "text": "Ölçme araçlarının öğrencilerin gelişimsel özelliklerine uyması",
-          "images": []
+          "images": [],
+          "text_ar": "ملاءمة أدوات القياس للخصائص النمائية للطلاب"
         },
         {
           "letter": "E",
           "text": "Bireyi tanıma tekniklerinin amaç olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تكون تقنيات معرفة الفرد هدفًا في حد ذاتها"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي من المبادئ التي يجب أن يلتزم بها المقيّمون في تقييم الجاهزية؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Sesbilgisel (Fonolojik) farkındalık",
-          "images": []
+          "images": [],
+          "text_ar": "الوعي الصوتي (الفونولوجي)"
         },
         {
           "letter": "B",
           "text": "Görsel kopyalama",
-          "images": []
+          "images": [],
+          "text_ar": "النسخ البصري"
         },
         {
           "letter": "C",
           "text": "Küçük kas becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "المهارة الحركية الدقيقة"
         },
         {
           "letter": "D",
           "text": "Standart ölçme",
-          "images": []
+          "images": [],
+          "text_ar": "القياس المعياري"
         },
         {
           "letter": "E",
           "text": "Sosyal uyum",
-          "images": []
+          "images": [],
+          "text_ar": "التوافق الاجتماعي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم المهارة التي تندرج ضمن مهارات القراءة والكتابة المبكرة، وتعني إدراك أن الكلمات في اللغة المنطوقة تتكون من وحدات صوتية أصغر (مقاطع وقوافٍ وفونيمات)، وتمييز الكلمات المتقافية، والتعرف على الصوت الأول والأخير للكلمات؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Kaba motor gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الحركي الكبير"
         },
         {
           "letter": "B",
           "text": "İnce motor gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الحركي الدقيق"
         },
         {
           "letter": "C",
           "text": "İşitsel algı",
-          "images": []
+          "images": [],
+          "text_ar": "الإدراك السمعي"
         },
         {
           "letter": "D",
           "text": "Sosyal gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الاجتماعي"
         },
         {
           "letter": "E",
           "text": "Ahlak gelişimi",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الأخلاقي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: المهارات القائمة على التنسيق بين اليد والعين في مرحلة ما قبل المدرسة، مثل الإمساك بالقلم، والقص بالمقص، وإكمال الخطوط، وتزرير الأزرار، ونظم الخرز، وهي التي تشكّل شرطًا مسبقًا لمهارة الكتابة في المدرسة الابتدائية، تندرج في أي مجال نمائي؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Duygusal becerileri oyunla ilişkilendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "يربط المهارات الانفعالية باللعب."
         },
         {
           "letter": "B",
           "text": "Bilişsel becerileri oyunla ilişkilendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "يربط المهارات المعرفية باللعب."
         },
         {
           "letter": "C",
           "text": "Gerçek yaşam becerilerini oyunla ilişkilendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "يربط مهارات الحياة الواقعية باللعب."
         },
         {
           "letter": "D",
           "text": "Motor becerilerini oyunla ilişkilendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "يربط المهارات الحركية باللعب."
         },
         {
           "letter": "E",
           "text": "Sosyo-ekonomik becerileri oyunla ilişkilendirir.",
-          "images": []
+          "images": [],
+          "text_ar": "يربط المهارات الاجتماعية والاقتصادية باللعب."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي لا يقدّم معلومة صحيحة عن أهمية اللعب في تحقيق الطفل لتعلّمه عند استعداده للمدرسة الابتدائية؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Arkadaşlık ilişkisi kurma",
-          "images": []
+          "images": [],
+          "text_ar": "إقامة علاقات صداقة"
         },
         {
           "letter": "B",
           "text": "Sosyal beceriler",
-          "images": []
+          "images": [],
+          "text_ar": "المهارات الاجتماعية"
         },
         {
           "letter": "C",
           "text": "Grup oyunları oynama",
-          "images": []
+          "images": [],
+          "text_ar": "ممارسة ألعاب الجماعة"
         },
         {
           "letter": "D",
           "text": "Sıralama",
-          "images": []
+          "images": [],
+          "text_ar": "التسلسل"
         },
         {
           "letter": "E",
           "text": "Empati",
-          "images": []
+          "images": [],
+          "text_ar": "التعاطف"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الخصائص النمائية للطفل ضمن «مجال النمو الاجتماعي»؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Çocukla oyunlar oynamak",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب مع الطفل"
         },
         {
           "letter": "B",
           "text": "Çocuğa toplamayı-çıkarmayı öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم الطفل الجمع والطرح"
         },
         {
           "letter": "C",
           "text": "Çocuğa çarpma-bölmeyi öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم الطفل الضرب والقسمة"
         },
         {
           "letter": "D",
           "text": "Çocukla yazma çalışmaları yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء تمارين كتابة مع الطفل"
         },
         {
           "letter": "E",
           "text": "Çocukla okuma çalışmaları yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء تمارين قراءة مع الطفل"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي من السلوكيات التي ينبغي على الأسر القيام بها في عملية الجاهزية للمدرسة الابتدائية؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "4-5 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "4-5 سنوات"
         },
         {
           "letter": "B",
           "text": "5-6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "5-6 سنوات"
         },
         {
           "letter": "C",
           "text": "3-4 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3-4 سنوات"
         },
         {
           "letter": "D",
           "text": "2-3 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "2-3 سنوات"
         },
         {
           "letter": "E",
           "text": "1-2 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "1-2 سنة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "في أي نطاق عمري تتطور مهارات التعرف على الحروف القائمة على المعرفة الأبجدية؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "İlgisiz",
-          "images": []
+          "images": [],
+          "text_ar": "غير المبالية"
         },
         {
           "letter": "B",
           "text": "Aşırı ilgili",
-          "images": []
+          "images": [],
+          "text_ar": "مفرطة الاهتمام"
         },
         {
           "letter": "C",
           "text": "Otoriter",
-          "images": []
+          "images": [],
+          "text_ar": "السلطوية"
         },
         {
           "letter": "D",
           "text": "Hoşgörülü",
-          "images": []
+          "images": [],
+          "text_ar": "المتسامحة"
         },
         {
           "letter": "E",
           "text": "Demokratik",
-          "images": []
+          "images": [],
+          "text_ar": "الديمقراطية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي من أنماط الأسرة التالية يشير إلى الأسر ذات الأسلوب «المقيّد والمعاقب»؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Hacim kavramının gelişimi için çalışmalar yaptırılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء أعمال لتطوير مفهوم الحجم."
         },
         {
           "letter": "B",
           "text": "Nesne sayısı 10’dan fazla olmamalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ألا يزيد عدد الأشياء عن 10."
         },
         {
           "letter": "C",
           "text": "Bölme ve çarpma işlemleri yapılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء عمليتي القسمة والضرب."
         },
         {
           "letter": "D",
           "text": "Gerçek nesneler kullanılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي استخدام أشياء حقيقية."
         },
         {
           "letter": "E",
           "text": "Doğal ölçme çalışmaları yaptırılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء أعمال القياس الطبيعية."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من خصائص الأنشطة التي يمكن تنفيذها لتنمية المهارات الرياضية في مرحلة ما قبل المدرسة؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Çocukların değerli olduğunu hissettirmelidirler.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يُشعروا الأطفال بأنهم ذوو قيمة."
         },
         {
           "letter": "B",
           "text": "Çocukların problemli bir durumu kendi kendilerine çözmeleri gerektiğini söylemelidirler.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يقولوا للأطفال إن عليهم حلّ موقف مشكِل بأنفسهم."
         },
         {
           "letter": "C",
           "text": "Okulun güvenli bir yer olduğunu anlatmalıdırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يشرحوا أن المدرسة مكان آمن."
         },
         {
           "letter": "D",
           "text": "İlkokula başlayışın doğal bir durum olduğunu anlatmalıdırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يشرحوا أن بدء المدرسة الابتدائية أمر طبيعي."
         },
         {
           "letter": "E",
           "text": "Çocuklarıyla duygusal paylaşımlarını arttırmalıdırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "أن يزيدوا من تبادلهم العاطفي مع أطفالهم."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من السلوكيات التي ينبغي على أسر الأطفال الذين تعرّضوا لاتجاه أسري غير مبالٍ القيام بها؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Çevresel görüştekiler, toplum ve kültürden etkilenildiğini savunur.",
-          "images": []
+          "images": [],
+          "text_ar": "أصحاب الرؤية البيئية يرون أن الإنسان يتأثر بالمجتمع والثقافة."
         },
         {
           "letter": "B",
           "text": "Çevresel görüşte kesin sınırlar bulunmaz.",
-          "images": []
+          "images": [],
+          "text_ar": "لا توجد حدود قاطعة في الرؤية البيئية."
         },
         {
           "letter": "C",
           "text": "Çevresel görüşte, dışarıdan müdahale programı ile okula hazırbulunuşluk sürecinin aktive edilebileceği savunulur.",
-          "images": []
+          "images": [],
+          "text_ar": "في الرؤية البيئية يُدَّعى أنه يمكن تفعيل عملية الجاهزية للمدرسة ببرنامج تدخل خارجي."
         },
         {
           "letter": "D",
           "text": "Çevresel görüşte evrensel bir hazırbulunuşluk tanımı yapılamaz.",
-          "images": []
+          "images": [],
+          "text_ar": "في الرؤية البيئية لا يمكن تقديم تعريف عالمي للجاهزية."
         },
         {
           "letter": "E",
           "text": "Çevresel görüşte, çocuk problem çözdüğünde duygusal tatmin yaşar.",
-          "images": []
+          "images": [],
+          "text_ar": "في الرؤية البيئية يعيش الطفل رضا انفعاليًا عندما يحلّ مشكلة."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي يُظهر الفرق بين الرؤية البيئية والرؤية النضجية في نظريات تقييم الجاهزية؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "1924 yılı taslak- 1926 yılı program",
-          "images": []
+          "images": [],
+          "text_ar": "مسودة 1924 - برنامج 1926"
         },
         {
           "letter": "B",
           "text": "1962 yılı taslak- 1968 yılı program",
-          "images": []
+          "images": [],
+          "text_ar": "مسودة 1962 - برنامج 1968"
         },
         {
           "letter": "C",
           "text": "1946 yılı taslak- 1948 yılı program",
-          "images": []
+          "images": [],
+          "text_ar": "مسودة 1946 - برنامج 1948"
         },
         {
           "letter": "D",
           "text": "1980 yılı taslak- 1982 yılı program",
-          "images": []
+          "images": [],
+          "text_ar": "مسودة 1980 - برنامج 1982"
         },
         {
           "letter": "E",
           "text": "1936 yılı taslak- 1938 yılı program",
-          "images": []
+          "images": [],
+          "text_ar": "مسودة 1936 - برنامج 1938"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في العهد الجمهوري، في أي سنة أُعدّ «البرنامج الذي استخدمت مسودته لأول مرة» و«مسودة هذا البرنامج» على الترتيب؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Kur’an-ı Kerim",
-          "images": []
+          "images": [],
+          "text_ar": "القرآن الكريم"
         },
         {
           "letter": "B",
           "text": "Musahabat-ı Ahlakiye",
-          "images": []
+          "images": [],
+          "text_ar": "المحادثات الأخلاقية"
         },
         {
           "letter": "C",
           "text": "Lisan-i Osmani",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة العثمانية"
         },
         {
           "letter": "D",
           "text": "Eşya dersleri",
-          "images": []
+          "images": [],
+          "text_ar": "دروس الأشياء"
         },
         {
           "letter": "E",
           "text": "Muhasabe-i Malumat",
-          "images": []
+          "images": [],
+          "text_ar": "المحاسبة والمعلومات"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من المواد التي تغيّرت في برنامج عام 1924؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Metropolitan Okul Olgunluğu Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار ميتشوبوليتان للنضج المدرسي"
         },
         {
           "letter": "B",
           "text": "M-CHAT Tarama Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس الفحص M-CHAT لاضطراب طيف التوحد"
         },
         {
           "letter": "C",
           "text": "Bender Gestalt Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار بندر-غشتالت"
         },
         {
           "letter": "D",
           "text": "Rorschach Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار رورشاخ"
         },
         {
           "letter": "E",
           "text": "Apgar Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس أبغار"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اختبار النضج المدرسي المعياري الأكثر شيوعًا، المطبَّق على الأطفال في الفئة العمرية 5-6 سنوات لتقييم مستوى الجاهزية للمدرسة الابتدائية، والمكوّن من ستة اختبارات فرعية: فهم الكلمات، والجمل، والمعلومات العامة، والمطابقة، والأعداد، والنسخ؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Okuma becerileri",
-          "images": []
+          "images": [],
+          "text_ar": "مهارات القراءة"
         },
         {
           "letter": "B",
           "text": "Sayı bilgileri",
-          "images": []
+          "images": [],
+          "text_ar": "المعلومات العددية"
         },
         {
           "letter": "C",
           "text": "Görsel algı",
-          "images": []
+          "images": [],
+          "text_ar": "الإدراك البصري"
         },
         {
           "letter": "D",
           "text": "Dilsel-motor becerileri",
-          "images": []
+          "images": [],
+          "text_ar": "المهارات اللغوية-الحركية"
         },
         {
           "letter": "E",
           "text": "İşitsel algı",
-          "images": []
+          "images": [],
+          "text_ar": "الإدراك السمعي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من المهارات التي ينبغي أن يمتلكها الطفل قبل بدء المدرسة الابتدائية؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Otoriter tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه السلطوي"
         },
         {
           "letter": "B",
           "text": "İlgisiz tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه غير المبالٍ"
         },
         {
           "letter": "C",
           "text": "Demokratik tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه الديمقراطي"
         },
         {
           "letter": "D",
           "text": "Aşırı koruyucu tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه المفرط في الحماية"
         },
         {
           "letter": "E",
           "text": "Tutarsız tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه غير المتسق"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: في تصنيف اتجاهات الوالدين، ما نمط التربية الذي يقدّم للطفل حبًا ودفئًا ودعمًا انفعاليًا عاليًا، ويضع في الوقت نفسه قواعد واضحة ومعقولة ومتسقة، ويحترم آراء الطفل، ويدعم تكيّفه مع المدرسة الابتدائية على أفضل وجه؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Gözlem ve ölçümün kim tarafından yapılacağının belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد من سيقوم بالملاحظة والقياس"
         },
         {
           "letter": "B",
           "text": "Değerlendirme kriterlerinin belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد معايير التقييم"
         },
         {
           "letter": "C",
           "text": "Değerlendirme sonucunun raporlanması",
-          "images": []
+          "images": [],
+          "text_ar": "إعداد تقرير بنتيجة التقييم"
         },
         {
           "letter": "D",
           "text": "Çocukta nelerin ölçüleceğinin belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد ما سيُقاس عند الطفل"
         },
         {
           "letter": "E",
           "text": "Gözlem ve ölçümün hangi araçlarla yapılacağının belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الأدوات التي ستُستخدم في الملاحظة والقياس"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي أول ما ينبغي فعله في الملاحظة والقياس عند تقييم الجاهزية للمدرسة الابتدائية؟"
     }
   ],
   "_debug": {

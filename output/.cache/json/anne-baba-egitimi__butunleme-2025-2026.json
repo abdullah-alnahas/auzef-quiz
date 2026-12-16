@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Güvenli bağlanma",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق الآمن"
         },
         {
           "letter": "B",
           "text": "Kaygılı-kararsız bağlanma",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق القلق-المتردد"
         },
         {
           "letter": "C",
           "text": "Kaçıngan bağlanma",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق التجنّبي"
         },
         {
           "letter": "D",
           "text": "Dağınık (Dezorganize) bağlanma",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق المشوّش (غير المنظّم)"
         },
         {
           "letter": "E",
           "text": "Reddedici bağlanma",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق الرافض"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما نوع التعلّق الذي يطوّره الرضّع الذين يقلقون ويحزنون عندما تخرج أمهم من الغرفة في «تجربة الموقف الغريب» لماري أينسوورث، لكنهم عند عودتها يتواصلون معها بسهولة ويهدأون ويعودون إلى استكشاف المحيط؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "İletişim engelleri",
-          "images": []
+          "images": [],
+          "text_ar": "عوائق التواصل"
         },
         {
           "letter": "B",
           "text": "Etkin dinleme",
-          "images": []
+          "images": [],
+          "text_ar": "الاستماع الفعّال"
         },
         {
           "letter": "C",
           "text": "Ben dili mesajları",
-          "images": []
+          "images": [],
+          "text_ar": "رسائل «أنا»"
         },
         {
           "letter": "D",
           "text": "Olumlu pekiştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التعزيز الإيجابي"
         },
         {
           "letter": "E",
           "text": "Özdenetim teknikleri",
-          "images": []
+          "images": [],
+          "text_ar": "تقنيات الضبط الذاتي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: في نهج «تدريب الآباء الفعّال» لتوماس غوردون، ما اسم الاستجابات مثل «الأمر، والتهديد، وإلقاء المواعظ الأخلاقية، والحكم والتوبيخ، والسخرية» التي تمنع الطفل من مشاركة مشاعره وأفكاره وتولّد لديه شعورًا بالدفاع عن نفسه أو بالنقص؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Kaybeden Yok Yöntemi (Yöntem III)",
-          "images": []
+          "images": [],
+          "text_ar": "أسلوب «لا خاسر» (الطريقة الثالثة)"
         },
         {
           "letter": "B",
           "text": "Otoriter Yöntem (Yöntem I)",
-          "images": []
+          "images": [],
+          "text_ar": "الطريقة السلطوية (الطريقة الأولى)"
         },
         {
           "letter": "C",
           "text": "İzin Verici Yöntem (Yöntem II)",
-          "images": []
+          "images": [],
+          "text_ar": "الطريقة المتسامحة (الطريقة الثانية)"
         },
         {
           "letter": "D",
           "text": "Cezalandırıcı Disiplin",
-          "images": []
+          "images": [],
+          "text_ar": "التأديب العقابي"
         },
         {
           "letter": "E",
           "text": "Sevgiyi Esirgeme Yöntemi",
-          "images": []
+          "images": [],
+          "text_ar": "أسلوب حرمان الطفل من الحب"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: في نهج توماس غوردون، ما اسم الأسلوب الذي لا يستسلم فيه الوالد للطفل ولا ينهزم الطفل للوالد عند نشوء صراع بينهما، بل يُبحث معًا عن حل مقبول من الطرفين يراعي احتياجات كل منهما؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Okuduğumu anlamıyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "لا أفهم ما أقرأه."
         },
         {
           "letter": "B",
           "text": "Ben toplamak zorunda kalıyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "أضطر إلى الترتيب بنفسي."
         },
         {
           "letter": "C",
           "text": "Başım ağrıyor.",
-          "images": []
+          "images": [],
+          "text_ar": "أشعر بصداع."
         },
         {
           "letter": "D",
           "text": "Kapının çalındığını duyamıyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "لا أسمع جرس الباب."
         },
         {
           "letter": "E",
           "text": "Kaygılanıyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "أشعر بالقلق."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي لا يمكن أن يكون مثالًا على الأثر الحقيقي والملموس للسلوك غير المقبول، وهو أحد عناصر رسالة «أنا»؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Sosyal Beceriler Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس المهارات الاجتماعية"
         },
         {
           "letter": "B",
           "text": "Matematik Tutum Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس الاتجاه نحو الرياضيات"
         },
         {
           "letter": "C",
           "text": "Duygu Düzenleme Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس تنظيم الانفعالات"
         },
         {
           "letter": "D",
           "text": "Akran İlişkileri Ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس علاقات الأقران"
         },
         {
           "letter": "E",
           "text": "PARI (Aile Hayatı ve Çocuk Yetiştirme Tutum Ölçeği)",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس بارتي (PARI) لاتجاهات الحياة الأسرية وتنشئة الأطفال"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما أداة التقييم المستخدمة لتقييم فعالية برنامج «مدرسة الآباء»؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Ben dili",
-          "images": []
+          "images": [],
+          "text_ar": "لغة «أنا»"
         },
         {
           "letter": "B",
           "text": "Sen dili",
-          "images": []
+          "images": [],
+          "text_ar": "لغة «أنت»"
         },
         {
           "letter": "C",
           "text": "Etkin dinleme",
-          "images": []
+          "images": [],
+          "text_ar": "الاستماع الفعّال"
         },
         {
           "letter": "D",
           "text": "Kapı aralayıcı mesaj",
-          "images": []
+          "images": [],
+          "text_ar": "رسالة فتح الباب (دعوة للحديث)"
         },
         {
           "letter": "E",
           "text": "Yansıtıcı dinleme",
-          "images": []
+          "images": [],
+          "text_ar": "الاستماع العاكس"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم أسلوب التواصل الذي يتوجه فيه الوالد إلى شخصية الطفل ذاتها لا إلى السلوك الخاطئ، فيحكم عليه ويتهمه ويدفعه إلى الدفاع عن نفسه، كما في قوله: «أنت دائمًا فوضوي، ولا تسمع الكلام أبدًا!»؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Müziğin sesini çok açtığında misafirlerin kapıyı çalışını duyamayacağım diye kaygılanıyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "عندما ترفع صوت الموسيقى كثيرًا، أشعر بالقلق لأنني لن أسمع طرقات الضيوف على الباب."
         },
         {
           "letter": "B",
           "text": "Resim yaparken boyaları yere damlattığında yerleri silmek beni yoruyor.",
-          "images": []
+          "images": [],
+          "text_ar": "عندما تقطّر الألوان على الأرض أثناء الرسم، أتعب من مسح الأرضية."
         },
         {
           "letter": "C",
           "text": "Arkadaşımla konuşurken sözümü kestiğin zaman ne söyleyeceğimi unutuyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "عندما تقاطعني أثناء حديثي مع صديقي، أنسى ما كنت سأقوله."
         },
         {
           "letter": "D",
           "text": "Bu elbiseyi denemediğin için değiştirmek için tekrar buraya gelmek zorunda kalacağım.",
-          "images": []
+          "images": [],
+          "text_ar": "لأنك لم تقيس هذا الثوب، سأضطر إلى المجيء هنا مرة أخرى لتبديله."
         },
         {
           "letter": "E",
           "text": "Mutfağı dağınık bıraktığında toplamaktan akşama yemek yetiştiremiyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "عندما تترك المطبخ فوضويًا، لا أتمكن من إعداد العشاء في الوقت المناسب بسبب الترتيب."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي يتضمن العناصر الثلاثة لرسالة «أنا»؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Evde aile eğitimi yaklaşımı",
-          "images": []
+          "images": [],
+          "text_ar": "نهج التربية الأسرية في المنزل"
         },
         {
           "letter": "B",
           "text": "Online aile eğitimi yaklaşımı",
-          "images": []
+          "images": [],
+          "text_ar": "نهج التربية الأسرية عبر الإنترنت"
         },
         {
           "letter": "C",
           "text": "Okul öncesi eğitimle bütünleştirilmiş aile eğitimi yaklaşımı",
-          "images": []
+          "images": [],
+          "text_ar": "نهج التربية الأسرية المدمج مع تعليم ما قبل المدرسة"
         },
         {
           "letter": "D",
           "text": "Eğitim merkezlerinde aile eğitimi yaklaşımı",
-          "images": []
+          "images": [],
+          "text_ar": "نهج التربية الأسرية في مراكز التعليم"
         },
         {
           "letter": "E",
           "text": "Uzaktan öğretim yolu ile aile eğitimi yaklaşımı",
-          "images": []
+          "images": [],
+          "text_ar": "نهج التربية الأسرية عن طريق التعليم عن بُعد"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "….. هو تقديم التربية إلى آباء الأطفال الملتحقين بمؤسسة تعليم ما قبل المدرسة، في المؤسسة نفسها وفي منازلهم.\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Üst sosyoekonomik düzeydeki anne-babalar alt düzeydekilere göre çocuklarının doğuştan iyi olduklarına ve çocukları arasında bireysel farklılıkların olabileceğine inanırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يعتقد الآباء من المستوى الاجتماعي والاقتصادي الأعلى، مقارنة بالأدنى، أن أطفالهم صالحون بالفطرة وأنه يمكن أن توجد فروق فردية بينهم."
         },
         {
           "letter": "B",
           "text": "Üst sosyoekonomik düzeydeki anne-babalar alt düzeydekilere göre, otoriteye daha fazla değer verir.",
-          "images": []
+          "images": [],
+          "text_ar": "يولي الآباء من المستوى الاجتماعي والاقتصادي الأعلى، مقارنة بالأدنى، قيمة أكبر للسلطة."
         },
         {
           "letter": "C",
           "text": "Orta sosyoekonomik düzeydeki anne-babalar, çocuklarının itaat etmelerini sağlamak için ödül ve övgüye ya da sevginin sınırlandırılmasına başvururlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يلجأ الآباء من المستوى الاجتماعي والاقتصادي المتوسط إلى المكافأة والثناء أو إلى تقييد الحب لضمان طاعة أطفالهم."
         },
         {
           "letter": "D",
           "text": "Üst sosyoekonomik düzeydeki anne-babalar alt düzeydekilere göre çocukları ile daha iyi iletişim kurmakta, çocuğu daha az yatırım aracı olarak görmektedir.",
-          "images": []
+          "images": [],
+          "text_ar": "يتواصل الآباء من المستوى الاجتماعي والاقتصادي الأعلى مع أطفالهم بشكل أفضل، ويرون في الطفل وسيلة استثمار أقل، مقارنة بالأدنى."
         },
         {
           "letter": "E",
           "text": "Üst sosyoekonomik düzeydeki anne-babalar alt düzeydekilere göre eşitliği, bağımsızlığı, merakı, başarıyı sorun çözücü olmayı ve yaratıcılığı daha önemli görür.",
-          "images": []
+          "images": [],
+          "text_ar": "يرى الآباء من المستوى الاجتماعي والاقتصادي الأعلى أن المساواة والاستقلال والفضول والنجاح والقدرة على حل المشكلات والإبداع أمور أكثر أهمية، مقارنة بالأدنى."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي يُعدّ خطأً فيما يتعلق بالمستوى الاجتماعي والاقتصادي للأسرة وتأثيره في اتجاهات الوالدين؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Ira Gordon",
-          "images": []
+          "images": [],
+          "text_ar": "إيرا غوردون"
         },
         {
           "letter": "B",
           "text": "Merle Karnes",
-          "images": []
+          "images": [],
+          "text_ar": "ميرل كارنز"
         },
         {
           "letter": "C",
           "text": "Phyllis Levenstein",
-          "images": []
+          "images": [],
+          "text_ar": "فيليس ليفنشتاين"
         },
         {
           "letter": "D",
           "text": "Haluk Yavuzer",
-          "images": []
+          "images": [],
+          "text_ar": "هالوك يافوزر"
         },
         {
           "letter": "E",
           "text": "David Weikart",
-          "images": []
+          "images": [],
+          "text_ar": "ديفيد وايكارت"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "من مدير مشروع يبسيلانتي-بيري لتعليم ما قبل المدرسة؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Ceza",
-          "images": []
+          "images": [],
+          "text_ar": "العقاب"
         },
         {
           "letter": "B",
           "text": "Olumlu pekiştirme",
-          "images": []
+          "images": [],
+          "text_ar": "التعزيز الإيجابي"
         },
         {
           "letter": "C",
           "text": "Ödül",
-          "images": []
+          "images": [],
+          "text_ar": "المكافأة"
         },
         {
           "letter": "D",
           "text": "Öz denetim",
-          "images": []
+          "images": [],
+          "text_ar": "الضبط الذاتي"
         },
         {
           "letter": "E",
           "text": "Övgü",
-          "images": []
+          "images": [],
+          "text_ar": "الثناء"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما اسم المثير غير المرغوب فيه الذي يُقدَّم لإزالة سلوك غير مرغوب فيه؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Bitmek bilmeyen istekleri ile çevrelerindeki kişileri bıktırırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يُتعبون المحيطين بهم بطلباتهم التي لا تنتهي."
         },
         {
           "letter": "B",
           "text": "Anne babalarına hükmetmek isterler ve onlara çok az saygı gösterirler.",
-          "images": []
+          "images": [],
+          "text_ar": "يريدون التحكم في والديهم ويُظهرون لهم القليل من الاحترام."
         },
         {
           "letter": "C",
           "text": "İlgi çekmeye çalışırlar, çevrelerine karşı saldırgan davranışlar gösterirler, düşmanca tutumlar geliştirirler ve yalnızdırlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يسعون إلى جذب الانتباه، ويُظهرون سلوكيات عدوانية تجاه المحيطين، ويطوّرون اتجاهات عدائية، ويعيشون وحدة."
         },
         {
           "letter": "D",
           "text": "Bu çocuklar genellikle bağımsız, itaatsiz kişiler olurlar.",
-          "images": []
+          "images": [],
+          "text_ar": "غالبًا ما يكون هؤلاء الأطفال مستقلين وغير مطيعين."
         },
         {
           "letter": "E",
           "text": "Başkalarının dikkatini çekmek isterler ve onların kendilerine hizmet etmesini beklerler.",
-          "images": []
+          "images": [],
+          "text_ar": "يريدون جذب انتباه الآخرين ويتوقعون منهم أن يخدموهم."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من خصائص الأطفال الذين يُنشَّؤون باتجاه متسامح ومفرط في التدليل؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Oyun terapisi",
-          "images": []
+          "images": [],
+          "text_ar": "العلاج باللعب"
         },
         {
           "letter": "B",
           "text": "Kendine güvenli davranış eğitimi (sosyal beceriler geliştirme eğitimi)",
-          "images": []
+          "images": [],
+          "text_ar": "التدريب على السلوك الواثق (تدريب تنمية المهارات الاجتماعية)"
         },
         {
           "letter": "C",
           "text": "Edimsel koşullanma yöntemleri",
-          "images": []
+          "images": [],
+          "text_ar": "أساليب الشرطية الإجرائية"
         },
         {
           "letter": "D",
           "text": "Model oluşturma",
-          "images": []
+          "images": [],
+          "text_ar": "النمذجة"
         },
         {
           "letter": "E",
           "text": "Sistematik duyarsızlaştırma",
-          "images": []
+          "images": [],
+          "text_ar": "التحصين المنهجي التدريجي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من الأنواع الرئيسية للعلاج النفسي السلوكي القائم على مبادئ التعلّم، المطبّق على الأطفال والمراهقين؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Çocuğun sorunu olduğu zaman ve sorununu anne-babasına anlatmaya karar verdiği zaman kullanılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي استخدامه عندما يكون للطفل مشكلة وعندما يقرر إخبار والديه بها."
         },
         {
           "letter": "B",
           "text": "Anne-baba, çocuğa zaman ayırabildiği durumlarda kullanmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن يستخدمه الوالد عندما يستطيع تخصيص وقت للطفل."
         },
         {
           "letter": "C",
           "text": "Anne-baba istediği bir çözümü çocuğa zorla kabul ettirmek amacı ile kullanmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن يستخدمه الوالد بهدف فرض حل يريده على الطفل بالقوة."
         },
         {
           "letter": "D",
           "text": "Etkin dinleme yeterince deneyim kazanılmadan kullanılmamalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "لا ينبغي استخدام الاستماع الفعّال قبل اكتساب خبرة كافية."
         },
         {
           "letter": "E",
           "text": "Anne-baba, çocuğu anlamak istediği zaman kullanmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن يستخدمه الوالد عندما يريد فهم الطفل."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من شروط الاستماع الفعّال؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Çocuk, beklenilen davranışı gösterdiği zaman takdir edilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي تقدير الطفل عندما يُظهر السلوك المتوقع."
         },
         {
           "letter": "B",
           "text": "Çocuktan beklenilen davranışlar açık bir dille ifade edilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي التعبير عن السلوكيات المتوقعة من الطفل بلغة واضحة."
         },
         {
           "letter": "C",
           "text": "Çocuklara kuralların nedenleri izah edilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي شرح أسباب القواعد للأطفال."
         },
         {
           "letter": "D",
           "text": "Çocuk, kuralların uygulanması aşamasında pasif rol almalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن يأخذ الطفل دورًا سلبيًا في مرحلة تطبيق القواعد."
         },
         {
           "letter": "E",
           "text": "Çocuk, kuralların değişmez olduğunu bilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن يعرف الطفل أن القواعد ثابتة لا تتغير."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "وفقًا لنافارو، أي مما يلي ليس مما ينبغي فعله لتنمية الضبط الذاتي عند الأطفال؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "6-7 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "6-7 سنوات"
         },
         {
           "letter": "B",
           "text": "3-6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3-6 سنوات"
         },
         {
           "letter": "C",
           "text": "8-9 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "8-9 سنوات"
         },
         {
           "letter": "D",
           "text": "10-12 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "10-12 سنة"
         },
         {
           "letter": "E",
           "text": "1-2 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "1-2 سنة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في أي نطاق عمري يظهر شعور الذنب؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Kaybedilenleri geri almak için pazarlık yapma",
-          "images": []
+          "images": [],
+          "text_ar": "المساومة لاستعادة ما فُقد"
         },
         {
           "letter": "B",
           "text": "Farklı bir yaşam hayali kurma",
-          "images": []
+          "images": [],
+          "text_ar": "تخيّل حياة مختلفة"
         },
         {
           "letter": "C",
           "text": "Kendini insanlardan soyutlama",
-          "images": []
+          "images": [],
+          "text_ar": "الانعزال عن الناس"
         },
         {
           "letter": "D",
           "text": "Gerçeği reddetme",
-          "images": []
+          "images": [],
+          "text_ar": "إنكار الواقع"
         },
         {
           "letter": "E",
           "text": "Öfke",
-          "images": []
+          "images": [],
+          "text_ar": "الغضب"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس مما يُعاش في مرحلة الحداد، وهي إحدى مراحل ما بعد الانفصال في عملية الطلاق؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Anne-babanın yetişme biçimi",
-          "images": []
+          "images": [],
+          "text_ar": "طريقة تنشئة الوالدين"
         },
         {
           "letter": "B",
           "text": "Anne-baba arasındaki ilişkiler",
-          "images": []
+          "images": [],
+          "text_ar": "العلاقات بين الوالدين"
         },
         {
           "letter": "C",
           "text": "Ailenin sosyoekonomik durumu",
-          "images": []
+          "images": [],
+          "text_ar": "الحالة الاجتماعية والاقتصادية للأسرة"
         },
         {
           "letter": "D",
           "text": "Kültürel değerler",
-          "images": []
+          "images": [],
+          "text_ar": "القيم الثقافية"
         },
         {
           "letter": "E",
           "text": "Çocuğun yaşı",
-          "images": []
+          "images": [],
+          "text_ar": "عمر الطفل"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "تختلف اتجاهات الأمهات تجاه أطفالهن بين أمريكا واليابان والمجتمعات الغربية.\nوفقًا لهذا التفسير، ما المتغير الذي تتأثر به اتجاهات الوالدين؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "oyun sınıfı",
-          "images": []
+          "images": [],
+          "text_ar": "صف اللعب"
         },
         {
           "letter": "B",
           "text": "yuva",
-          "images": []
+          "images": [],
+          "text_ar": "الحضانة"
         },
         {
           "letter": "C",
           "text": "kreş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة"
         },
         {
           "letter": "D",
           "text": "anaokulu",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال"
         },
         {
           "letter": "E",
           "text": "anasınıfı",
-          "images": []
+          "images": [],
+          "text_ar": "الصف التمهيدي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "تسمى مؤسسات تعليم ما قبل المدرسة التي تخدم الأطفال من عمر 0-2 …..\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "B",
           "text": "II, III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "II و III و IV"
         },
         {
           "letter": "C",
           "text": "Yalnız IV",
-          "images": []
+          "images": [],
+          "text_ar": "IV فقط"
         },
         {
           "letter": "D",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         },
         {
           "letter": "E",
           "text": "II ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "II و IV"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "I. الرضاعة\nII. الطفولة المبكرة\nIII. الطفولة المتأخرة\nIV. الرشد\nوفقًا لنموذج انتقال التعلّق، في أي من المراحل النمائية المذكورة أعلاه تنتقل وظيفة الحفاظ على القرب في التعلّق (ووظائفها) إلى الأقران؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Tuvalete oturmaya zorlanmak",
-          "images": []
+          "images": [],
+          "text_ar": "الإجبار على الجلوس على المرحاض"
         },
         {
           "letter": "B",
           "text": "Bir arkadaş ile tartışmak",
-          "images": []
+          "images": [],
+          "text_ar": "الجدال مع صديق"
         },
         {
           "letter": "C",
           "text": "Oynadığı oyuncağın elinden alınması",
-          "images": []
+          "images": [],
+          "text_ar": "أخذ اللعبة التي يلعب بها من يده"
         },
         {
           "letter": "D",
           "text": "Giysilerini çıkarmak, giydirmek",
-          "images": []
+          "images": [],
+          "text_ar": "خلع الملابس أو إلباسها"
         },
         {
           "letter": "E",
           "text": "Odada yalnız kalmak",
-          "images": []
+          "images": [],
+          "text_ar": "البقاء وحيدًا في الغرفة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من الأمور المثيرة للغضب عند الأطفال بين 1.5 و3 سنوات؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Ölüm kalıcıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "الموت دائم."
         },
         {
           "letter": "B",
           "text": "Ölen kişi üşür.",
-          "images": []
+          "images": [],
+          "text_ar": "المتوفى يشعر بالبرد."
         },
         {
           "letter": "C",
           "text": "Ölen kişi nefes alır.",
-          "images": []
+          "images": [],
+          "text_ar": "المتوفى يتنفس."
         },
         {
           "letter": "D",
           "text": "Ölüm geri dönülebilirdir.",
-          "images": []
+          "images": [],
+          "text_ar": "الموت قابل للعودة."
         },
         {
           "letter": "E",
           "text": "Ölüm geçicidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الموت مؤقت."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس تفسيرًا يعكس الفهم المعرفي لفقدان أحد الوالدين عند أطفال مرحلة ما قبل المدرسة (3-6 سنوات)؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "\"Ben senin annen değilim.\"",
-          "images": []
+          "images": [],
+          "text_ar": "«أنا لست أمك.»"
         },
         {
           "letter": "B",
           "text": "\"Sen git komşunun çocuğu ol.\"",
-          "images": []
+          "images": [],
+          "text_ar": "«اذهب وكن ابن جارك.»"
         },
         {
           "letter": "C",
           "text": "\"Ben hasta olayım da annesiz kal.\"",
-          "images": []
+          "images": [],
+          "text_ar": "«أتمنى أن أمرض حتى تبقى بلا أم.»"
         },
         {
           "letter": "D",
           "text": "\"Akşam baban gelince görürsün sen, babana söyleyeyim de seni dövsün.\"",
-          "images": []
+          "images": [],
+          "text_ar": "«سترى عندما يعود أبوك مساءً؛ سأخبره ليضربك.»"
         },
         {
           "letter": "E",
           "text": "\"Ben öleyim de kurtul\"",
-          "images": []
+          "images": [],
+          "text_ar": "«أتمنى أن أموت كي أتخلص»"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من العبارات التي يقولها الآباء الذين يستخدمون أسلوب حرمان الطفل من الحب، وهو أحد أساليب التأديب اللفظية السلبية عندما لا يُظهر الطفل السلوك المتوقع منه؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Anne Çocuk Eğitim Programı (AÇEP)",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج تعليم الأم والطفل (AÇEP)"
         },
         {
           "letter": "B",
           "text": "Head Start Programı",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج هيد ستارت"
         },
         {
           "letter": "C",
           "text": "Perry Okul Öncesi Projesi",
-          "images": []
+          "images": [],
+          "text_ar": "مشروع بيري لما قبل المدرسة"
         },
         {
           "letter": "D",
           "text": "Portage Erken Eğitim Programı",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج بورتاج للتعليم المبكر"
         },
         {
           "letter": "E",
           "text": "Montessori Programı",
-          "images": []
+          "images": [],
+          "text_ar": "برنامج مونتيسوري"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما البرنامج الرائد الذي طوّرته في تركيا الأستاذة الدكتورة تشيدم كاغيتجي باشي والأستاذة الدكتورة سيفدا بيكمان والأستاذة الدكتورة ديان سونار، والذي يهدف إلى دعم النمو المعرفي والاجتماعي للأطفال عبر تمكين الأمهات المحرومات اجتماعيًا واقتصاديًا؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Aşınma/düş kırıklığı/kopukluk",
-          "images": []
+          "images": [],
+          "text_ar": "التآكل/خيبة الأمل/الانفصال"
         },
         {
           "letter": "B",
           "text": "Kopukluk/düş kırıklığı/aşınma",
-          "images": []
+          "images": [],
+          "text_ar": "الانفصال/خيبة الأمل/التآكل"
         },
         {
           "letter": "C",
           "text": "Düş kırıklığı/kopukluk/aşınma",
-          "images": []
+          "images": [],
+          "text_ar": "خيبة الأمل/الانفصال/التآكل"
         },
         {
           "letter": "D",
           "text": "Düş kırıklığı/aşınma/kopukluk",
-          "images": []
+          "images": [],
+          "text_ar": "خيبة الأمل/التآكل/الانفصال"
         },
         {
           "letter": "E",
           "text": "Aşınma/kopukluk/düş kırıklığı",
-          "images": []
+          "images": [],
+          "text_ar": "التآكل/الانفصال/خيبة الأمل"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي يعرض بالترتيب مراحل ما قبل الانفصال في عملية الطلاق؟"
     }
   ],
   "_debug": {

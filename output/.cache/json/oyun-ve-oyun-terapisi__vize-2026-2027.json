@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Ebeveynin var olan soru işaretlerine terapistin rehberlik etmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يوجّه المعالج تساؤلات الوالد القائمة"
         },
         {
           "letter": "B",
           "text": "Terapistin ebeveyne gerekli olan durumlarda bilgi ve beceri öğretmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يُعلّم المعالج الوالد المعلومات والمهارات اللازمة عند الحاجة"
         },
         {
           "letter": "C",
           "text": "Ebeveynin sürece dair endişelerinin terapist tarafından anlaşılması ve giderilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يفهم المعالج مخاوف الوالد بشأن العملية ويزيلها"
         },
         {
           "letter": "D",
           "text": "Terapistin ebeveyne de terapi hizmeti vermesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يقدّم المعالج خدمات علاجية للوالد أيضًا"
         },
         {
           "letter": "E",
           "text": "Ebeveynlerin daha iyi bir anne/baba olma istekleri ve motivasyonlarının terapist tarafından desteklenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يدعم المعالج رغبة الوالدين ودافعيتهما لأن يكونا أبوين أفضل"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "تُعدّ الأسرة في العلاج باللعب المصدر الأهم للمعلومات عن الطفل، ويُولى إشراكها في العملية أهمية كبيرة.\nبناءً على ذلك، أي مما يلي ليس من أهداف إشراك الأسرة في العملية في العلاج باللعب؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Oyun, çocuğun bilinçdışı süreçlerini doğal biçimde dışa vurmasını sağlar.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب يتيح للطفل التعبير عن عملياته اللاواعية بشكل طبيعي."
         },
         {
           "letter": "B",
           "text": "Oyun yalnızca gelişimsel bir etkinliktir, terapötik işlevi yoktur.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب نشاط نمائي فقط، وليس له وظيفة علاجية."
         },
         {
           "letter": "C",
           "text": "Çocuklar duygularını yalnızca sözel iletişimle ifade edebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن للأطفال التعبير عن مشاعرهم بالتواصل اللفظي فقط."
         },
         {
           "letter": "D",
           "text": "Çocuğun duygusal gelişimi oyunla ilişkisizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الانفعالي للطفل غير مرتبط باللعب."
         },
         {
           "letter": "E",
           "text": "Terapist, oyun sürecini bilişsel yönden analiz etmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي للمعالج تحليل عملية اللعب من الناحية المعرفية."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما الافتراض الأساسي للعلاج باللعب؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Çocuğun tanı sürecini tamamlamak",
-          "images": []
+          "images": [],
+          "text_ar": "إكمال عملية تشخيص الطفل"
         },
         {
           "letter": "B",
           "text": "Yeni oyun teknikleri geliştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تطوير تقنيات لعب جديدة"
         },
         {
           "letter": "C",
           "text": "Terapötik sınır ihlallerini önlemek ve profesyonel gelişimi desteklemek",
-          "images": []
+          "images": [],
+          "text_ar": "منع تجاوزات الحدود العلاجية ودعم التطور المهني"
         },
         {
           "letter": "D",
           "text": "Ebeveyn-çocuk çatışmalarını çözmek",
-          "images": []
+          "images": [],
+          "text_ar": "حل الصراعات بين الوالد والطفل"
         },
         {
           "letter": "E",
           "text": "Terapistin kişisel süreçlerini paylaşması",
-          "images": []
+          "images": [],
+          "text_ar": "مشاركة المعالج لعملياته الشخصية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي من الأهداف الأساسية للإشراف في العلاج باللعب؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Alıştırma oyunu",
-          "images": []
+          "images": [],
+          "text_ar": "لعب التمرين"
         },
         {
           "letter": "B",
           "text": "Sembolik oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الرمزي"
         },
         {
           "letter": "C",
           "text": "Kurallı oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب ذو القواعد"
         },
         {
           "letter": "D",
           "text": "Paralel oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الموازي"
         },
         {
           "letter": "E",
           "text": "Seyirci oyunu",
-          "images": []
+          "images": [],
+          "text_ar": "لعب المشاهدة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: بحسب بياجيه، ما نوع اللعب الذي يستخدم فيه الطفل الأشياء لتمثيل شيء آخر، كأن يستخدم الموزة هاتفًا والعصا حصانًا؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Oyun kurallarına uyduğun sürece kabul edilirsin.",
-          "images": []
+          "images": [],
+          "text_ar": "ستُقبل ما دمت تلتزم بقواعد اللعب."
         },
         {
           "letter": "B",
           "text": "Yalnızca iyi davrandığında seni kabul ederim.",
-          "images": []
+          "images": [],
+          "text_ar": "أقبلك فقط عندما تحسن التصرف."
         },
         {
           "letter": "C",
           "text": "Davranışlarını değil, seni olduğun gibi kabul ediyorum.",
-          "images": []
+          "images": [],
+          "text_ar": "أقبلك كما أنت، لا سلوكياتك فقط."
         },
         {
           "letter": "D",
           "text": "Kural ihlali yaptığında seni düzeltirim.",
-          "images": []
+          "images": [],
+          "text_ar": "سأصححك عندما تخالف القواعد."
         },
         {
           "letter": "E",
           "text": "Duygularını anlamam ama seni gözlemlerim.",
-          "images": []
+          "images": [],
+          "text_ar": "لا أفهم مشاعرك لكن أراقبك."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما الرسالة التي يمنحها اتجاه «القبول غير المشروط» عند المعالج باللعب للطفل؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Sosyal etkileşimi artırmak",
-          "images": []
+          "images": [],
+          "text_ar": "زيادة التفاعل الاجتماعي"
         },
         {
           "letter": "B",
           "text": "Artan enerjinin dengelenmesi ve boşaltılması",
-          "images": []
+          "images": [],
+          "text_ar": "موازنة الطاقة المتراكمة وتفريغها"
         },
         {
           "letter": "C",
           "text": "Zihinsel gelişimi hızlandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "تسريع النمو الذهني"
         },
         {
           "letter": "D",
           "text": "Bireyin toplumsal kuralları öğrenmesini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تمكين الفرد من تعلّم القواعد الاجتماعية"
         },
         {
           "letter": "E",
           "text": "Duygusal regülasyon becerilerini geliştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تطوير مهارات التنظيم الانفعالي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "وفق «نظرية الطاقة الفائضة» لشيلر وسبنسر، ما الوظيفة الأساسية للعب؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Çocuğun terapisti oyuna dahil etmek istememesi",
-          "images": []
+          "images": [],
+          "text_ar": "ألا يريد الطفل إشراك المعالج في اللعب"
         },
         {
           "letter": "B",
           "text": "Çocuğun önceki travmatik oyun temalarını sürdürmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يواصل الطفل موضوعات اللعب الصادمة السابقة"
         },
         {
           "letter": "C",
           "text": "Çocuğun oyun sırasında terapisti rolüne dahil etmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يُشرك الطفل المعالج في دوره أثناء اللعب"
         },
         {
           "letter": "D",
           "text": "Terapistin çocuğun duygularını yargılayıcı biçimde açıklaması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يفسّر المعالج مشاعر الطفل تفسيرًا حكميًا"
         },
         {
           "letter": "E",
           "text": "Çocuğun terapi ortamında sınırları test etmeye başlaması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يبدأ الطفل باختبار الحدود في بيئة العلاج"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من الحالات التالية يُظهر ضعف التحالف العلاجي (التعاون)؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Tek başına oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الفردي"
         },
         {
           "letter": "B",
           "text": "Paralel oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الموازي"
         },
         {
           "letter": "C",
           "text": "İşbirlikçi oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب التعاوني"
         },
         {
           "letter": "D",
           "text": "Seyirci oyunu",
-          "images": []
+          "images": [],
+          "text_ar": "لعب المشاهدة"
         },
         {
           "letter": "E",
           "text": "Sembolik oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الرمزي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: في تصنيف بارتن للعب الاجتماعي، ما نوع اللعب الذي يلعب فيه الأطفال جنبًا إلى جنب بألعاب متشابهة دون أن يتفاعلوا مع بعضهم؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Çocuğun duygusunu veya isteğini kabul edip yansıtma",
-          "images": []
+          "images": [],
+          "text_ar": "قبول مشاعر الطفل أو رغبته وعكسها"
         },
         {
           "letter": "B",
           "text": "Sınırı net biçimde söyleme",
-          "images": []
+          "images": [],
+          "text_ar": "ذكر الحد بوضوح"
         },
         {
           "letter": "C",
           "text": "Uygun alternatifler sunma",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم بدائل مناسبة"
         },
         {
           "letter": "D",
           "text": "Çocuğu cezalandırma",
-          "images": []
+          "images": [],
+          "text_ar": "معاقبة الطفل"
         },
         {
           "letter": "E",
           "text": "Seansı sonlandırma",
-          "images": []
+          "images": [],
+          "text_ar": "إنهاء الجلسة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: في نموذج ACT الذي اقترحه لاندريث لوضع الحدود، ما الذي تعنيه خطوة «A» الأولى (Acknowledge)؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Sosyal öğrenme ve davranışsal gözlem",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّم الاجتماعي والملاحظة السلوكية"
         },
         {
           "letter": "B",
           "text": "İçe dönüklük ve soyutlama",
-          "images": []
+          "images": [],
+          "text_ar": "الانطواء والتجريد"
         },
         {
           "letter": "C",
           "text": "Katarsis ve bilişsel yapılandırma",
-          "images": []
+          "images": [],
+          "text_ar": "التنفيس والبناء المعرفي"
         },
         {
           "letter": "D",
           "text": "Modelleme ve yönlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "النمذجة والتوجيه"
         },
         {
           "letter": "E",
           "text": "Kişisel güçlenme ve duygusal regülasyon",
-          "images": []
+          "images": [],
+          "text_ar": "التمكين الشخصي والتنظيم الانفعالي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "«اللعب هو المجال الأول الذي يختبر فيه الطفل قدرته على تحويل العالم؛ وفيه تجتمع القوة والتحكم والإبداع.»\nما وظيفتا اللعب التي تُظهرهما هذه العبارة متكاملتين من الناحية العلاجية؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Terapötik ilişkinin güçlenmesini desteklemesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يدعم تقوية العلاقة العلاجية"
         },
         {
           "letter": "B",
           "text": "Terapistin içgörüsünü geliştirmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن يطوّر بصيرة المعالج"
         },
         {
           "letter": "C",
           "text": "Terapistin kendi çözülmemiş duygularını çocuğa yansıtması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يعكس المعالج مشاعره غير المحلولة على الطفل"
         },
         {
           "letter": "D",
           "text": "Çocuğun bilinçdışı materyaline ulaşmayı kolaylaştırması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يسهّل الوصول إلى مادة الطفل اللاواعية"
         },
         {
           "letter": "E",
           "text": "Çocuğun oyun içindeki direncini azaltması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يقلل مقاومة الطفل داخل اللعب"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في العلاج باللعب التحليلي، ما الخطر الذي ينطوي عليه «التحويل المضاد» (countertransference) من جهة المعالج؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Kullanılan oyuncak çeşitliliği",
-          "images": []
+          "images": [],
+          "text_ar": "تنوع الدمى المستخدمة"
         },
         {
           "letter": "B",
           "text": "Terapötik ortamın fiziksel düzeni",
-          "images": []
+          "images": [],
+          "text_ar": "الترتيب المادي لبيئة العلاج"
         },
         {
           "letter": "C",
           "text": "Ebeveyn katılım düzeyi",
-          "images": []
+          "images": [],
+          "text_ar": "مستوى مشاركة الوالدين"
         },
         {
           "letter": "D",
           "text": "Seans süresinin uzunluğu",
-          "images": []
+          "images": [],
+          "text_ar": "طول مدة الجلسة"
         },
         {
           "letter": "E",
           "text": "Terapist ile çocuk arasındaki ilişki",
-          "images": []
+          "images": [],
+          "text_ar": "العلاقة بين المعالج والطفل"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما العنصر الأساسي الذي يقع في مركز العملية العلاجية في العلاج باللعب؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Yapı",
-          "images": []
+          "images": [],
+          "text_ar": "البنية"
         },
         {
           "letter": "B",
           "text": "Mücadele",
-          "images": []
+          "images": [],
+          "text_ar": "التحدي"
         },
         {
           "letter": "C",
           "text": "İlgi",
-          "images": []
+          "images": [],
+          "text_ar": "الاهتمام"
         },
         {
           "letter": "D",
           "text": "Besleme",
-          "images": []
+          "images": [],
+          "text_ar": "التغذية"
         },
         {
           "letter": "E",
           "text": "Bağlılık",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّق"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "يبدأ الوالد بمساعدة الطفل على الوقوف على وسادة، ثم يضيف وسائد عندما يتحقق التوازن. وعندما يتحقق التوازن يسحب الوالد يديه، فيختبر الطفل الوقوف متوازنًا وحده. ثم يقفز في نهاية الأمر في ذراعي الوالد أو إلى الأسفل.\nورد أعلاه مثال على لعبة في نهج ثيرابلاي (Theraplay). إلى أي بُعد من أبعاد ثيرابلاي تنتمي هذه اللعبة؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Oda çok büyük olmamalı, ancak çocuğun rahat hareket edebileceği genişlikte olmalı; mobilyalar ve raflar çocuğun boyuna ve erişimine uygun seçilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ألا تكون الغرفة كبيرة جدًا، لكن واسعة بما يكفي ليتحرك الطفل بارتياح؛ وأن تُختار الأثاث والرفوف وفق طول الطفل وإمكانية وصوله إليها."
         },
         {
           "letter": "B",
           "text": "Oda çocukların geniş hareket alanına sahip olması için mümkün olduğunca büyük seçilmeli, yetişkin boyutunda mobilyalar kullanılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُختار الغرفة كبيرة قدر الإمكان ليتيح للأطفال مساحة حركة واسعة، وأن يُستخدم أثاث بمقاس البالغين."
         },
         {
           "letter": "C",
           "text": "Dış seslerin odaya girmesi çocuğun gerçek dünya ile bağ kurmasını kolaylaştıracağı için odada ses yalıtımı yapılmamalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ألا يُعزل الصوت في الغرفة، لأن دخول الأصوات الخارجية يسهّل على الطفل التواصل مع العالم الحقيقي."
         },
         {
           "letter": "D",
           "text": "Odadaki öngörülebilirliği azaltarak yaratıcılığı artırmak amacıyla malzemelerin yerleri her seanstan sonra düzenli olarak değiştirilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُغيَّر أماكن المواد بانتظام بعد كل جلسة لتقليل القدرة على التوقع في الغرفة وزيادة الإبداع."
         },
         {
           "letter": "E",
           "text": "Çocuğun dikkatini çekmek amacıyla odanın duvarlarında koyu renkler tercih edilmeli ve yoğun, parlak ışıklar kullanılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُختار ألوان داكنة على جدران الغرفة وأن تُستخدم إضاءة قوية لامعة لجذب انتباه الطفل."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما الأنسب لاختصاصي نمو الطفل الذي يخطط للمعايير المادية لغرفة العلاج باللعب أن يراعيه بشأن أبعاد الغرفة وتنظيمها الداخلي؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Oyuncakların sembolik anlamları çocuğa açıklanmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي شرح المعاني الرمزية للدمى للطفل."
         },
         {
           "letter": "B",
           "text": "Materyaller çocuğun yaşına ve gelişim düzeyine göre yönlendirici biçimde sınırlandırılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي تقييد المواد بشكل توجيهي بحسب عمر الطفل ومستواه النمائي."
         },
         {
           "letter": "C",
           "text": "Materyaller, çocuğun iç dünyasını sembolik olarak dışa vurmasına olanak sağlayacak çeşitlilikte ve tarafsızlıkta olmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن تكون المواد متنوعة ومحايدة بما يتيح للطفل التعبير الرمزي عن عالمه الداخلي."
         },
         {
           "letter": "D",
           "text": "Oyun materyali seçimi terapistin kişisel tercihine bağlıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "اختيار مواد اللعب يعتمد على تفضيل المعالج الشخصي."
         },
         {
           "letter": "E",
           "text": "Her oyuncak belirli bir davranışı öğretmek amacıyla seçilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي اختيار كل دمية بهدف تعليم سلوك معين."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "بالنظر إلى الوظيفة العلاجية لاختيار المواد في العلاج باللعب، أي من العبارات التالية هو أوضح تفسير؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Tek cinsiyeti temsil eden oyuncakları tercih etmek",
-          "images": []
+          "images": [],
+          "text_ar": "تفضيل الدمى التي تمثل جنسًا واحدًا"
         },
         {
           "letter": "B",
           "text": "Oyuncakların terapistin tercihine göre seçilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اختيار الدمى وفق تفضيل المعالج"
         },
         {
           "letter": "C",
           "text": "Karmaşık teknolojik oyuncaklara ağırlık vermek",
-          "images": []
+          "images": [],
+          "text_ar": "التركيز على الدمى التكنولوجية المعقدة"
         },
         {
           "letter": "D",
           "text": "Kültürel çeşitliliği yansıtan materyaller bulundurmak",
-          "images": []
+          "images": [],
+          "text_ar": "توفير مواد تعكس التنوع الثقافي"
         },
         {
           "letter": "E",
           "text": "Duygusal ifadeyi sınırlayan materyalleri seçmek",
-          "images": []
+          "images": [],
+          "text_ar": "اختيار مواد تحدّ من التعبير الانفعالي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "العلاج باللعب طريقة علاجية منظّمة تتيح للأطفال التعبير عن أنفسهم ومعالجة مشكلاتهم الانفعالية ودعم مهاراتهم النمائية. وفي مركز هذه العملية توجد مواد العلاج التي تساعد الطفل على إظهار مشاعره وأفكاره بوسائل رمزية. وفي هذا السياق توجد مبادئ ينبغي مراعاتها عند اختيار مواد العلاج.\nأي مما يلي مبدأ أخلاقي ينبغي مراعاته عند اختيار مواد اللعب العلاجية؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Bilişsel ve inşa etmeye yönelik materyaller",
-          "images": []
+          "images": [],
+          "text_ar": "المواد المعرفية والمواد المخصصة للبناء"
         },
         {
           "letter": "B",
           "text": "İfade edici oyuncaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الدمى التعبيرية"
         },
         {
           "letter": "C",
           "text": "Yapılandırılmamış duyusal malzemeler",
-          "images": []
+          "images": [],
+          "text_ar": "المواد الحسية غير المنظمة"
         },
         {
           "letter": "D",
           "text": "Gerçek yaşamla ilgili oyuncaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الدمى المتعلقة بالحياة الواقعية"
         },
         {
           "letter": "E",
           "text": "Kontrol edici oyuncaklar",
-          "images": []
+          "images": [],
+          "text_ar": "الدمى التحكمية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "في جلسة علاج باللعب، يختار الطفل جان، البالغ 6 سنوات، باستمرار السيوف البلاستيكية ومجسمات التنين والبطل الخارق من رف الدمى، ويمثل مشاهد قتال بها. وفق تصنيف لاندريث، في أي فئة تندرج هذه الدمى التي اختارها جان؟ (ملاحظة: في تصنيف لاندريث تُعدّ السيوف والمجسمات العدوانية عادةً من دمى التعبير عن العدوان (التنفيس)، لذا قد يكون السؤال محل اعتراض؛ وقد وُضعت الإجابة الرسمية على أنها E.)"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Empatik yansıtma",
-          "images": []
+          "images": [],
+          "text_ar": "العكس التعاطفي"
         },
         {
           "letter": "B",
           "text": "Sınır koyma",
-          "images": []
+          "images": [],
+          "text_ar": "وضع الحدود"
         },
         {
           "letter": "C",
           "text": "Modelleme",
-          "images": []
+          "images": [],
+          "text_ar": "النمذجة"
         },
         {
           "letter": "D",
           "text": "Gözlemsel analiz",
-          "images": []
+          "images": [],
+          "text_ar": "التحليل الملاحظي"
         },
         {
           "letter": "E",
           "text": "Davranışsal yönlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "التوجيه السلوكي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "عبارة «هذه الدمية تضرب الأخرى، يبدو أنها غاضبة جدًا» تُظهر أي مهارة عند المعالج؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Virginia Axline",
-          "images": []
+          "images": [],
+          "text_ar": "فرجينيا أكسلين"
         },
         {
           "letter": "B",
           "text": "Dora Kalff",
-          "images": []
+          "images": [],
+          "text_ar": "دورا كالف"
         },
         {
           "letter": "C",
           "text": "Garry Landreth",
-          "images": []
+          "images": [],
+          "text_ar": "غاري لاندريث"
         },
         {
           "letter": "D",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         },
         {
           "letter": "E",
           "text": "Erik Erikson",
-          "images": []
+          "images": [],
+          "text_ar": "إريك إريكسون"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: من المعالج الذي تأثر بعلم النفس التحليلي عند يونغ وطوّر «العلاج باللعب بالرمل» في خمسينيات القرن العشرين؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Virginia Axline",
-          "images": []
+          "images": [],
+          "text_ar": "فرجينيا أكسلين"
         },
         {
           "letter": "B",
           "text": "Melanie Klein",
-          "images": []
+          "images": [],
+          "text_ar": "ميلاني كلاين"
         },
         {
           "letter": "C",
           "text": "Anna Freud",
-          "images": []
+          "images": [],
+          "text_ar": "آنا فرويد"
         },
         {
           "letter": "D",
           "text": "Dora Kalff",
-          "images": []
+          "images": [],
+          "text_ar": "دورا كالف"
         },
         {
           "letter": "E",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: من المعالج الذي تأثر بنهج كارل روجرز وطوّر العلاج باللعب المتمركز حول الطفل (غير التوجيهي)، ويُعرف بمبادئه الثمانية الأساسية؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Duygusal gelişim, oyun deneyimleriyle paralel ilerler.",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الانفعالي يسير بالتوازي مع خبرات اللعب."
         },
         {
           "letter": "B",
           "text": "Gelişim sürecinde oyun terapisi gereksizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "العلاج باللعب غير ضروري في عملية النمو."
         },
         {
           "letter": "C",
           "text": "Oyun yalnızca eğlence işlevi görür.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب له وظيفة ترفيهية فقط."
         },
         {
           "letter": "D",
           "text": "Oyun çocukta bilişsel gerilemeye neden olur.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب يسبب تراجعًا معرفيًا عند الطفل."
         },
         {
           "letter": "E",
           "text": "Oyun terapisi yalnızca travma sonrası kullanılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "لا يمكن استخدام العلاج باللعب إلا بعد الصدمة."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "على أي مبدأ أساسي من مبادئ نمو الطفل يقوم العلاج باللعب؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Oyun, davranışsal pekiştirmeyle öğrenilen bir süreçtir.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب عملية تُتعلَّم بالتعزيز السلوكي."
         },
         {
           "letter": "B",
           "text": "Her ikisi de oyunu bilişsel gelişimin bir sonucu olarak görür.",
-          "images": []
+          "images": [],
+          "text_ar": "كلاهما يرى اللعب نتيجة للنمو المعرفي."
         },
         {
           "letter": "C",
           "text": "Oyun, dışsal kontrolü artıran bir etkinliktir.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب نشاط يزيد التحكم الخارجي."
         },
         {
           "letter": "D",
           "text": "Oyun, yalnızca sosyal öğrenmenin gerçekleştiği bir ortamdır.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب بيئة يحدث فيها التعلّم الاجتماعي فقط."
         },
         {
           "letter": "E",
           "text": "Oyun, geçmiş deneyimlerin yeniden işlenmesi ve içsel dengenin kurulması için bir araçtır.",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب أداة لإعادة معالجة الخبرات السابقة وإقامة التوازن الداخلي."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "عند التفكير معًا في مفهوم فرويد «إلزام التكرار» (repetition compulsion) ومفهوم بياجيه «التمثل» (assimilation) في العلاج باللعب، أي مما يلي يشرح على أدق وجه الجانب المشترك بين المفهومين؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "II-I-III-IV",
-          "images": []
+          "images": [],
+          "text_ar": "الثاني-الأول-الثالث-الرابع"
         },
         {
           "letter": "B",
           "text": "II-IV-III-I",
-          "images": []
+          "images": [],
+          "text_ar": "الثاني-الرابع-الثالث-الأول"
         },
         {
           "letter": "C",
           "text": "I-II-IV-III",
-          "images": []
+          "images": [],
+          "text_ar": "الأول-الثاني-الرابع-الثالث"
         },
         {
           "letter": "D",
           "text": "I-IV-III-II",
-          "images": []
+          "images": [],
+          "text_ar": "الأول-الرابع-الثالث-الثاني"
         },
         {
           "letter": "E",
           "text": "III-I-II-IV",
-          "images": []
+          "images": [],
+          "text_ar": "الثالث-الأول-الثاني-الرابع"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "I. إذا اخترت طلاء الجدار، فستختار اليوم ألا تلعب بألوانك.\nII. أعرف أنك تريد طلاء الجدار.\nIII. يمكنك إن شئت أن تلوّن الأوراق.\nIV. ليس لطلاء الجدار.\nبأي ترتيب ينبغي لوالد يريد وضع حدود لطفل يرغب في طلاء الجدار أن يقول الجمل أعلاه؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Sosyal statü farkındalığı",
-          "images": []
+          "images": [],
+          "text_ar": "الوعي بالمكانة الاجتماعية"
         },
         {
           "letter": "B",
           "text": "Dışsal motivasyon",
-          "images": []
+          "images": [],
+          "text_ar": "الدافعية الخارجية"
         },
         {
           "letter": "C",
           "text": "Motor beceri yeterliliği",
-          "images": []
+          "images": [],
+          "text_ar": "كفاية المهارة الحركية"
         },
         {
           "letter": "D",
           "text": "Bilinçdışı çatışmalar ve içsel temsiller",
-          "images": []
+          "images": [],
+          "text_ar": "الصراعات اللاواعية والتمثلات الداخلية"
         },
         {
           "letter": "E",
           "text": "Bilişsel gelişim düzeyi",
-          "images": []
+          "images": [],
+          "text_ar": "مستوى النمو المعرفي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في العلاج باللعب بصينية الرمل، عن أي عملية نفسية تُعطي المشاهد التي يشكّلها الطفل عادةً معلومات؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Boşanma yaşamış bir çocuk için ev içi eşyalardan oluşan figürlerin oyunda kullanılmasını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "إتاحة استخدام مجسمات لأدوات منزلية في اللعب لطفل مرّ بتجربة طلاق"
         },
         {
           "letter": "B",
           "text": "Çocuğun dikkatini sürekli canlı tutmak amacıyla terapi odasına 150’den fazla farklı oyuncak ve materyalin yerleştirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "وضع أكثر من 150 دمية ومادة مختلفة في غرفة العلاج لإبقاء انتباه الطفل مستمرًا"
         },
         {
           "letter": "C",
           "text": "Malzeme seçiminde, çocuğun gelişim düzeyine uygunluk kadar kültürel arka planının da göz önünde bulundurulması",
-          "images": []
+          "images": [],
+          "text_ar": "مراعاة الخلفية الثقافية للطفل عند اختيار المواد إلى جانب ملاءمتها لمستواه النمائي"
         },
         {
           "letter": "D",
           "text": "Malzemelerin sade, tehditkâr olmayan ve yaratıcı kullanıma açık olacak şekilde tasarlanmış olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تكون المواد بسيطة غير مهدِّدة ومفتوحة للاستخدام الإبداعي"
         },
         {
           "letter": "E",
           "text": "Terapi odasında, hem sembolik hem de yapılandırılmamış oyuncaklara yer vererek çocuğun serbest ifadesini teşvik etmek",
-          "images": []
+          "images": [],
+          "text_ar": "إتاحة دمى رمزية وغير منظمة في غرفة العلاج لتشجيع التعبير الحر للطفل"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في العلاج باللعب، يؤثر اختيار المواد المناسبة مباشرة في جودة العملية العلاجية، ويسهّل شعور الطفل بالأمان ومشاركته الفعالة في العلاج.\nأي مما يلي يُعدّ تطبيقًا يتعارض مع المبادئ الأساسية لاختيار مواد العلاج باللعب؟"
     }
   ],
   "_debug": {

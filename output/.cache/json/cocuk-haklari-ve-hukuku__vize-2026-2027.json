@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Taraflardan birinin gaipliğine karar verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "الحكم بغياب أحد الطرفين"
         },
         {
           "letter": "B",
           "text": "Taraflardan birinin cinsiyet değiştirmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير أحد الطرفين لجنسه"
         },
         {
           "letter": "C",
           "text": "Tarafların anlaşması",
-          "images": []
+          "images": [],
+          "text_ar": "اتفاق الطرفين"
         },
         {
           "letter": "D",
           "text": "Taraflardan birinin geçici olarak ayırt etme gücünü kaybetmesi",
-          "images": []
+          "images": [],
+          "text_ar": "فقدان أحد الطرفين مؤقتًا لقوة التمييز"
         },
         {
           "letter": "E",
           "text": "Tarafların evlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "زواج الطرفين"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من أسباب انتهاء الخطوبة؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Evlilikten itibaren 120 gün sonra doğmuşsa",
-          "images": []
+          "images": [],
+          "text_ar": "إذا وُلد بعد 120 يومًا من الزواج"
         },
         {
           "letter": "B",
           "text": "Evlilikten itibaren 150 gün sonra doğmuşsa",
-          "images": []
+          "images": [],
+          "text_ar": "إذا وُلد بعد 150 يومًا من الزواج"
         },
         {
           "letter": "C",
           "text": "Evlilikten itibaren 100 gün sonra doğmuşsa",
-          "images": []
+          "images": [],
+          "text_ar": "إذا وُلد بعد 100 يوم من الزواج"
         },
         {
           "letter": "D",
           "text": "Evliliğin sona ermesinden itibaren 310 gün sonra doğmuşsa",
-          "images": []
+          "images": [],
+          "text_ar": "إذا وُلد بعد 310 أيام من انتهاء الزواج"
         },
         {
           "letter": "E",
           "text": "Evlilikten itibaren 180 gün sonra doğmuşsa",
-          "images": []
+          "images": [],
+          "text_ar": "إذا وُلد بعد 180 يومًا من الزواج"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "في أي مما يلي يُعدّ الطفل قد وُلد من حمل داخل الزواج؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Nişanlanma yazılı olmasa da bir aile hukuku sözleşmesidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الخطوبة عقد من عقود قانون الأسرة وإن لم تكن مكتوبة."
         },
         {
           "letter": "B",
           "text": "Temsilci aracılığı ile yapılamayacak işlemler arasında nişanlanma işlemi de yer alır.",
-          "images": []
+          "images": [],
+          "text_ar": "من التصرفات التي لا يمكن القيام بها بالنيابة عن الغير تصرف الخطوبة."
         },
         {
           "letter": "C",
           "text": "Evlenilmek istenen kişi belirlendikten sonra ona temsilci ile yollanan evlenme teklifi hukuken geçersizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "طلب الزواج الذي يُرسل بالنيابة إلى الشخص الذي اختير للزواج به يكون باطلًا قانونًا."
         },
         {
           "letter": "D",
           "text": "Farklı cinsiyetten kişiler arasında yapılan evlenme teklifinin muhatap tarafından kabulü nişanlanma sayılır.",
-          "images": []
+          "images": [],
+          "text_ar": "قبول الشخص المطلوب منه طلب الزواج بين شخصين مختلفي الجنس يُعدّ خطوبة."
         },
         {
           "letter": "E",
           "text": "Nişanlanma, yüzük takma gibi herhangi bir şekil şartına bağlı olmadan da gerçekleştirilebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إتمام الخطوبة دون أي شرط شكلي مثل لبس الخاتم."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي خطأ بشأن الخطوبة؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "İki tanık nişanı doğrularsa talep kabul edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُقبل الطلب إذا أكّد شاهدان الخطوبة."
         },
         {
           "letter": "B",
           "text": "Nişan töreni yapılmışsa talep kabul edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُقبل الطلب إذا أقيم حفل الخطوبة."
         },
         {
           "letter": "C",
           "text": "Yazılı vaat, nişanlıyı evlenmeye zorlama hakkı vermez.",
-          "images": []
+          "images": [],
+          "text_ar": "الوعد المكتوب لا يمنح حق إلزام الخطيب بالزواج."
         },
         {
           "letter": "D",
           "text": "Düğün tarihi belirlenmişse hâkim evlenmeye karar verir.",
-          "images": []
+          "images": [],
+          "text_ar": "إذا حُدد تاريخ الزفاف، يحكم القاضي بالزواج."
         },
         {
           "letter": "E",
           "text": "Nişanlıların aileleri onay verirse talep kabul edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُقبل الطلب إذا وافقت أسرتا الخطيبين."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: شخص رغب خطيبه عن الزواج، فيطلب من القاضي إلزامه بالزواج استنادًا إلى وعد الزواج المكتوب بينهما. أي مما يلي صحيح بشأن هذا الطلب؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Ahlak kuralları içerisinde yaşanılan toplumda iyi ve kötü şeklinde oluşan değer yargılarına göre yapılması gereken ya da yapılmaması gereken davranışlara yönelik kurallar bütünüdür.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الأخلاقية هي مجموعة قواعد تتعلق بالسلوكيات التي ينبغي أو لا ينبغي القيام بها وفق أحكام القيمة المتكونة في المجتمع بصيغة الخير والشر."
         },
         {
           "letter": "B",
           "text": "Örf adet kuralları, toplumda ortaya çıkış zamanı bilinmeyecek kadar eski olup tekrarlana gelen ve bu sebeple toplumun bu kurallara uymayı zorunluluk olarak kabul ettiği kurallar şeklinde tanımlanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تعريف قواعد العرف والعادة بأنها قواعد قديمة قدمًا بحيث لا يُعرف زمن ظهورها في المجتمع، وتتكرر، ولذلك يعتبر المجتمع الالتزام بها أمرًا واجبًا."
         },
         {
           "letter": "C",
           "text": "Hukuk kuralları diğer sosyal düzen kuralları gibi içerisinde yaşanılan toplumda düzeni sağlamaya yönelik olan kurallardır. Bu kuralların en önemli özelliği maddi müeyyideye bağlı olmasıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد القانونية، كغيرها من قواعد النظام الاجتماعي، تهدف إلى تحقيق النظام في المجتمع الذي تُعاش فيه. وأهم خصائصها ارتباطها بجزاء مادي."
         },
         {
           "letter": "D",
           "text": "Görgü kuralları yeme, içme, giyinme gibi insanın günlük yaşantısında uyması gereken kurallar ile bayram ve tören gibi topluluklarda uyması gereken kurallardan oluşur.",
-          "images": []
+          "images": [],
+          "text_ar": "تتكون قواعد الآداب من قواعد يجب على الإنسان اتباعها في حياته اليومية كالأكل والشرب واللباس، ومن قواعد يجب اتباعها في المناسبات كالأعياد والاحتفالات."
         },
         {
           "letter": "E",
           "text": "Din kuralları ilahi iradeye dayanan kurallardır. Bu kurallara uyulmamasının maddi bir müeyyidesi olmadığı için sosyal düzen kuralları içerisinde en kolay değişeni din kurallarıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الدينية قواعد تقوم على الإرادة الإلهية. ولأن مخالفتها لا يترتب عليها جزاء مادي، فإن القواعد الدينية هي الأسهل تغييرًا بين قواعد النظام الاجتماعي."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "فيما يتعلق بقواعد النظام الاجتماعي، أي مما يلي خطأ؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Mahkemece verilen butlan ve iptal kararı geçmişe etkili olduğundan evliliğin kurulduğu andan itibaren ortadan kalkmasını sağlar.",
-          "images": []
+          "images": [],
+          "text_ar": "قرار البطلان والإلغاء الصادر من المحكمة له أثر رجعي، فيزيل الزواج من لحظة انعقاده."
         },
         {
           "letter": "B",
           "text": "Evlenmenin butlanı ve iptali mutlaka bir dava açmak sureti ile gerçekleşir.",
-          "images": []
+          "images": [],
+          "text_ar": "بطلان الزواج وإلغاؤه لا يتحققان إلا برفع دعوى."
         },
         {
           "letter": "C",
           "text": "Mutlak butlan davası Cumhuriyet Savcısı tarafından da açılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "دعوى البطلان المطلق يمكن رفعها من النيابة العامة أيضًا."
         },
         {
           "letter": "D",
           "text": "Mutlak butlan kamu düzeni ile ilgili olduğundan herkes tarafından ileri sürülebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "البطلان المطلق يتصل بالنظام العام، لذا يجوز لأي شخص إثارته."
         },
         {
           "letter": "E",
           "text": "Nispi butlan davasını sadece ilgili olan eş açabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "دعوى البطلان النسبي لا يرفعها إلا الزوج المعني."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "فيما يتعلق ببطلان الزواج وإلغائه، أي مما يلي خطأ؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "B",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "C",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         },
         {
           "letter": "D",
           "text": "Yalnız III",
-          "images": []
+          "images": [],
+          "text_ar": "III فقط"
         },
         {
           "letter": "E",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "I. القانون التركي جزء من نظام القانون الأوروبي القاري.\nII. نظام القانون الأوروبي القاري امتداد للقانون الروماني.\nIII. لا يوجد في القانون الروماني أي تنظيم أو قاعدة تقابل قانون الدستور في أوروبا القارية اليوم.\nأي مما سبق من المعلومات عن علاقة القانون التركي بالقانون الروماني وقانون أوروبا القارية غير صحيح؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Boşanma davası açıldığı gün sona erer.",
-          "images": []
+          "images": [],
+          "text_ar": "تنتهي في يوم رفع دعوى الطلاق."
         },
         {
           "letter": "B",
           "text": "Boşanma kararı kesinleşince sona erer.",
-          "images": []
+          "images": [],
+          "text_ar": "تنتهي عندما يصبح قرار الطلاق نهائيًا."
         },
         {
           "letter": "C",
           "text": "İkinci derece kan hısımlığına dönüşür.",
-          "images": []
+          "images": [],
+          "text_ar": "تتحول إلى قرابة دم من الدرجة الثانية."
         },
         {
           "letter": "D",
           "text": "Yalnızca ortak çocuk varsa sürer.",
-          "images": []
+          "images": [],
+          "text_ar": "تستمر فقط إذا وُجد أطفال مشتركون."
         },
         {
           "letter": "E",
           "text": "Evlilik sona erse de devam eder.",
-          "images": []
+          "images": [],
+          "text_ar": "تستمر حتى بعد انتهاء الزواج."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "سؤال إضافي من Lolonolo: أصبح قرار طلاق ميرت من زوجته نهائيًا. كيف تتأثر صلة المصاهرة بين ميرت وأم زوجته السابقة بهذا الطلاق؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Fiil ehliyeti, fiilin hukuki sonuçlarının kişiye aidiyetini sağlar.",
-          "images": []
+          "images": [],
+          "text_ar": "أهلية التصرف تضمن إضافة الآثار القانونية للتصرف إلى الشخص."
         },
         {
           "letter": "B",
           "text": "Hak ehliyeti bulunan kişi kendiliğinden fiil ehliyetini de kazanmış olur.",
-          "images": []
+          "images": [],
+          "text_ar": "من يمتلك أهلية الحقوق يكتسب تلقائيًا أهلية التصرف."
         },
         {
           "letter": "C",
           "text": "Fiil ehliyetine sahip olabilmek için ergin olmak gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "لأمتلاك أهلية التصرف يجب أن يكون الشخص راشدًا."
         },
         {
           "letter": "D",
           "text": "Fiil ehliyetine sahip olmak için ayırt etme gücüne sahip olmak gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "لأمتلاك أهلية التصرف يجب أن يكون له قوة التمييز."
         },
         {
           "letter": "E",
           "text": "Fiil ehliyetine sahip olmak için kısıtlı olmamak gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "لأمتلاك أهلية التصرف يجب ألا يكون محجورًا عليه."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي من المعلومات التالية عن أهلية التصرف خطأ؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Din kuralları sosyal düzen kurallarının en eski olanıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الدينية هي أقدم قواعد النظام الاجتماعي."
         },
         {
           "letter": "B",
           "text": "Diğer sosyal düzen kurallarının da temelinde din kurallarının olduğu ifade edilmektedir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُذكر أن قواعد النظام الاجتماعي الأخرى تقوم أيضًا على القواعد الدينية."
         },
         {
           "letter": "C",
           "text": "Din kurallarının yaptırımı toplumdan dışlanmadır.",
-          "images": []
+          "images": [],
+          "text_ar": "جزاء مخالفة القواعد الدينية هو الإقصاء من المجتمع."
         },
         {
           "letter": "D",
           "text": "Din kurallarının yaptırımı manevi şekilde olur.",
-          "images": []
+          "images": [],
+          "text_ar": "جزاء القواعد الدينية معنوي."
         },
         {
           "letter": "E",
           "text": "Din kuralları çoğunlukla dogmatik kurallar olduğundan kolay değişmezler.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الدينية غالبًا عقائدية، لذا لا تتغير بسهولة."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي من المعلومات التالية عن القواعد الدينية، وهي إحدى قواعد النظام الاجتماعي، خطأ؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Çocuk ile biyolojik baba olan kişi arasında soy bağı kendiliğinden kurulur.",
-          "images": []
+          "images": [],
+          "text_ar": "تنشأ تلقائيًا رابطة نسب بين الطفل والشخص الذي هو الأب البيولوجي."
         },
         {
           "letter": "B",
           "text": "Nüfus kütüğünde çocuğun babası olarak annenin bildireceği bir isim yazılır.",
-          "images": []
+          "images": [],
+          "text_ar": "يُكتب في سجل الأحوال المدنية اسم تعلنه الأم بوصفه والد الطفل."
         },
         {
           "letter": "C",
           "text": "Çocuk baba açısından nesepsiz hale gelir.",
-          "images": []
+          "images": [],
+          "text_ar": "يصبح الطفل بلا نسب من جهة الأب."
         },
         {
           "letter": "D",
           "text": "Çocuk ile baba arasındaki soy bağı geçmişe etkili olarak ortadan kalkar.",
-          "images": []
+          "images": [],
+          "text_ar": "تزول رابطة النسب بين الطفل والأب بأثر رجعي."
         },
         {
           "letter": "E",
           "text": "Çocuk annesinin hanesine bekarlık soyadı ile kaydedilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يُسجَّل الطفل في بيت الأم بكنيتها كغير متزوجة."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من نتائج دعوى نفي النسب؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Birinci dereceden alt soy üstsoy kayın hısımlığı",
-          "images": []
+          "images": [],
+          "text_ar": "قرابة مصاهرة من الدرجة الأولى بين الفروع والأصول"
         },
         {
           "letter": "B",
           "text": "İkinci dereceden yan soy kan hısımlığı",
-          "images": []
+          "images": [],
+          "text_ar": "قرابة دم من الدرجة الثانية في الفروع الجانبية"
         },
         {
           "letter": "C",
           "text": "Birinci dereceden alt soy üst soy kan hısımlığı",
-          "images": []
+          "images": [],
+          "text_ar": "قرابة دم من الدرجة الأولى بين الفروع والأصول"
         },
         {
           "letter": "D",
           "text": "Birinci dereceden yan soy kan hısımlığı",
-          "images": []
+          "images": [],
+          "text_ar": "قرابة دم من الدرجة الأولى في الفروع الجانبية"
         },
         {
           "letter": "E",
           "text": "İkinci dereceden alt soy üstsoy kan hısımlığı",
-          "images": []
+          "images": [],
+          "text_ar": "قرابة دم من الدرجة الثانية بين الفروع والأصول"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما علاقة القرابة بين الجد والحفيد؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Nişanlıların hısım haline gelmesi",
-          "images": []
+          "images": [],
+          "text_ar": "صيرورة الخطيبين من الأقارب"
         },
         {
           "letter": "B",
           "text": "Sadakat yükümlülüğü",
-          "images": []
+          "images": [],
+          "text_ar": "واجب الوفاء"
         },
         {
           "letter": "C",
           "text": "Evlenmeyi gerçekleştirme yükümlülüğü",
-          "images": []
+          "images": [],
+          "text_ar": "واجب تحقيق الزواج"
         },
         {
           "letter": "D",
           "text": "Tanıklıktan ve hakimlikten kaçınma hakkı tanıması",
-          "images": []
+          "images": [],
+          "text_ar": "منح الحق في الامتناع عن الشهادة والقضاء"
         },
         {
           "letter": "E",
           "text": "Nişanlının yakın sayılması ve haksız fiil sebebi ile ölmesi durumunda tazminat talebi vermesi",
-          "images": []
+          "images": [],
+          "text_ar": "اعتبار الخطيب من الأقرباء واستحقاق التعويض إذا توفي بسبب عمل غير مشروع"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي لا يُعدّ من نتائج الخطوبة؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Tanıma",
-          "images": []
+          "images": [],
+          "text_ar": "الإقرار بالنسب"
         },
         {
           "letter": "B",
           "text": "Soy bağının reddi",
-          "images": []
+          "images": [],
+          "text_ar": "نفي النسب"
         },
         {
           "letter": "C",
           "text": "Evlat edinme",
-          "images": []
+          "images": [],
+          "text_ar": "التبني"
         },
         {
           "letter": "D",
           "text": "Babalık davası",
-          "images": []
+          "images": [],
+          "text_ar": "دعوى الأبوة"
         },
         {
           "letter": "E",
           "text": "Çocuğun annesi ile biyolojik babasının evlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "زواج أم الطفل من أبيه البيولوجي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ينتج عنه وضع قانوني مختلف عن الباقي؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Para kazanmayı hedefleyen bir vakıf kurma",
-          "images": []
+          "images": [],
+          "text_ar": "إنشاء وقف يهدف إلى تحقيق الربح"
         },
         {
           "letter": "B",
           "text": "Arkadaşına pahalı bir saat hediye etme",
-          "images": []
+          "images": [],
+          "text_ar": "إهداء ساعة غالية لصديقه"
         },
         {
           "letter": "C",
           "text": "Kedilere bakmayı amaçlayan bir vakıf kurma",
-          "images": []
+          "images": [],
+          "text_ar": "إنشاء وقف يهدف إلى رعاية القطط"
         },
         {
           "letter": "D",
           "text": "Arkadaşına kalem kutusunu hediye etme",
-          "images": []
+          "images": [],
+          "text_ar": "إهداء مقلمة لصديقه"
         },
         {
           "letter": "E",
           "text": "Komşusuna kredi borcu için kefil olma",
-          "images": []
+          "images": [],
+          "text_ar": "كفالة جاره لدين قرض"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من التصرفات التالية يمكن للطفل غير الراشد الخاضع للوصاية القيام به منفردًا؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "15 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "15 سنة"
         },
         {
           "letter": "B",
           "text": "16 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "16 سنة"
         },
         {
           "letter": "C",
           "text": "18 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "18 سنة"
         },
         {
           "letter": "D",
           "text": "17 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "17 سنة"
         },
         {
           "letter": "E",
           "text": "14 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "14 سنة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "كم سنة يجب إتمامها لعقد عقد الميراث؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Nişan yüzükleri takılınca",
-          "images": []
+          "images": [],
+          "text_ar": "عند لبس خواتم الخطوبة"
         },
         {
           "letter": "B",
           "text": "Nişanlanma ilan edilince",
-          "images": []
+          "images": [],
+          "text_ar": "عند إعلان الخطوبة"
         },
         {
           "letter": "C",
           "text": "Taraflar birbirine evlenme vaadedince",
-          "images": []
+          "images": [],
+          "text_ar": "عندما يعد كل من الطرفين الآخر بالزواج"
         },
         {
           "letter": "D",
           "text": "Nişan töreni sona erince",
-          "images": []
+          "images": [],
+          "text_ar": "عند انتهاء حفل الخطوبة"
         },
         {
           "letter": "E",
           "text": "Nişan defteri imzalanınca",
-          "images": []
+          "images": [],
+          "text_ar": "عند توقيع سجل الخطوبة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "متى تنشأ رابطة الخطوبة بين الطرفين؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Sınırlı ehliyetli",
-          "images": []
+          "images": [],
+          "text_ar": "محدود الأهلية"
         },
         {
           "letter": "B",
           "text": "Tam ehliyetli",
-          "images": []
+          "images": [],
+          "text_ar": "كامل الأهلية"
         },
         {
           "letter": "C",
           "text": "Sınırlı ehliyetsiz",
-          "images": []
+          "images": [],
+          "text_ar": "محدود عدم الأهلية"
         },
         {
           "letter": "D",
           "text": "Tam ehliyetsiz",
-          "images": []
+          "images": [],
+          "text_ar": "كامل عدم الأهلية"
         },
         {
           "letter": "E",
           "text": "Sınırsız ehliyetli",
-          "images": []
+          "images": [],
+          "text_ar": "غير محدود الأهلية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من المفاهيم المستخدمة في تصنيف الأشخاص وفق أهليتهم للتصرف؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Velisinin tek başına talebi ve noter onayı",
-          "images": []
+          "images": [],
+          "text_ar": "طلب وليها منفردًا وتصديق كاتب العدل"
         },
         {
           "letter": "B",
           "text": "Elif’in isteği ve okul müdürünün onayı",
-          "images": []
+          "images": [],
+          "text_ar": "طلب إيليف وموافقة مدير المدرسة"
         },
         {
           "letter": "C",
           "text": "Velisinin rızası ve nüfus müdürlüğünün kararı",
-          "images": []
+          "images": [],
+          "text_ar": "موافقة وليها وقرار مديرية الأحوال المدنية"
         },
         {
           "letter": "D",
           "text": "Elif’in isteği, velisinin rızası ve mahkemenin kararı",
-          "images": []
+          "images": [],
+          "text_ar": "طلب إيليف وموافقة وليها وقرار المحكمة"
         },
         {
           "letter": "E",
           "text": "Elif’in tek başına vereceği yazılı beyan",
-          "images": []
+          "images": [],
+          "text_ar": "إقرار مكتوب تقدمه إيليف وحدها"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "سؤال إضافي من Lolonolo: إيليف البالغة 16 عامًا والخاضعة للولاية تريد أن تُؤهَّل راشدة بقرار من المحكمة. وفقًا للمادة 12 من القانون المدني التركي، أي خيار يجمع معًا الإعلانات الإرادية اللازمة والقرار؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         },
         {
           "letter": "B",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "C",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "D",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "E",
           "text": "Yalnız I",
-          "images": []
+          "images": [],
+          "text_ar": "I فقط"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "I. يتضمن قانون الدستور مبادئ أساسية تتعلق بحماية الأطفال.\nII. ورد في الدستور أن التدابير اللازمة لإدماج الأطفال المحتاجين إلى الحماية في المجتمع تتخذها الدولة.\nIII. انعكاس قانون الطفل في مجال القانون العام يظهر في مجال القانون المدني.\nأي مما ورد أعلاه صحيح بشأن موقع قانون الطفل في القانون العام وقانون الدستور؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Alkolik olan birisi, kesin olarak ayırt etme gücünden yoksundur.",
-          "images": []
+          "images": [],
+          "text_ar": "المدمن على الكحول فاقد لقوة التمييز بشكل مؤكد."
         },
         {
           "letter": "B",
           "text": "Akıl hastalığı, ayırt etme gücünü tamamen ortadan kaldırıyorsa kişiyi tam ehliyetsiz hale getirir.",
-          "images": []
+          "images": [],
+          "text_ar": "إذا أزال المرض العقلي قوة التمييز تمامًا، صار الشخص كامل عدم الأهلية."
         },
         {
           "letter": "C",
           "text": "Bir kişi tıbben akıl hastası olsa bile ayırt etme gücüne sahip olabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن أن يمتلك الشخص قوة التمييز حتى إذا كان مريضًا عقليًا طبيًا."
         },
         {
           "letter": "D",
           "text": "Epilepsi ve melankolide hasta nöbet geldiği zamanlarda geçici olarak ayırt etme gücünü kaybeder.",
-          "images": []
+          "images": [],
+          "text_ar": "في الصرع والاكتئاب الميلانخولي يفقد المريض قوة التمييز مؤقتًا في أوقات النوبة."
         },
         {
           "letter": "E",
           "text": "Bir akıl hastalığı olan şizofreninin ilk evrelerinde hasta ayırt etme gücüne sahiptir.",
-          "images": []
+          "images": [],
+          "text_ar": "في المراحل الأولى لمرض الفصام، تكون للمريض قوة تمييز."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من المعلومات التالية عن المرض العقلي خطأ؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Tanıyan küçük veya kısıtlı ise kanuni temsilcinin rızası olmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "إذا كان المُقرّ قاصرًا أو محجورًا عليه، يجب موافقة ممثله القانوني."
         },
         {
           "letter": "B",
           "text": "Tanıma vasiyetname, mahkeme veya nüfus memuruna yazılı başvuru ya da resmi senet ile yapılmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "يجب أن يتم الإقرار بوصية أو بطلب مكتوب إلى المحكمة أو إلى موظف الأحوال المدنية أو بسند رسمي."
         },
         {
           "letter": "C",
           "text": "Tanıyan kişinin biyolojik baba olması gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "يجب أن يكون المُقرّ هو الأب البيولوجي."
         },
         {
           "letter": "D",
           "text": "Tanıma, çocuğun kayıtlı olduğu nüfus memurluğuna tanıyan tarafından bildirilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "يجب أن يُبلّغ المُقرّ الإقرار إلى مكتب الأحوال المدنية المسجّل فيه الطفل."
         },
         {
           "letter": "E",
           "text": "Tanıma işlemine konu çocuk ile başka bir erkek arasında soybağı ilişkisi bulunmamalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ألا توجد رابطة نسب بين الطفل موضوع الإقرار وذكر آخر."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من شروط صحة الإقرار بالنسب؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Doğum",
-          "images": []
+          "images": [],
+          "text_ar": "الولادة"
         },
         {
           "letter": "B",
           "text": "Babanın çocuğu tanıması",
-          "images": []
+          "images": [],
+          "text_ar": "إقرار الأب بالطفل"
         },
         {
           "letter": "C",
           "text": "Annenin doğumu nüfus müdürlüğüne bildirmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إبلاغ الأم عن الولادة إلى مديرية الأحوال المدنية"
         },
         {
           "letter": "D",
           "text": "Çocuğa annenin soyadının verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إعطاء الطفل كنية الأم"
         },
         {
           "letter": "E",
           "text": "Annenin velayet için dava açması",
-          "images": []
+          "images": [],
+          "text_ar": "رفع الأم دعوى الحضانة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما الحدث الذي ينشئ رابطة النسب بين المرأة التي تلد والطفل الذي تنجبه؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Gebeliğin öğrenildiği anda",
-          "images": []
+          "images": [],
+          "text_ar": "لحظة العلم بالحمل"
         },
         {
           "letter": "B",
           "text": "Doğumun sağ ve tam olarak gerçekleştiği anda",
-          "images": []
+          "images": [],
+          "text_ar": "لحظة تحقق الولادة حية وكاملة"
         },
         {
           "letter": "C",
           "text": "Doğum belgesinin düzenlendiği anda",
-          "images": []
+          "images": [],
+          "text_ar": "لحظة تحرير شهادة الميلاد"
         },
         {
           "letter": "D",
           "text": "Nüfusa kaydedildiği anda",
-          "images": []
+          "images": [],
+          "text_ar": "لحظة تسجيله في السجل المدني"
         },
         {
           "letter": "E",
           "text": "Kendisine ad verildiği anda",
-          "images": []
+          "images": [],
+          "text_ar": "لحظة إعطائه اسمًا"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وُلد رضيع لم يُسجَّل بعد في السجل المدني حيًا وبشكل كامل. وفقًا للقانون المدني التركي، متى تبدأ شخصية الرضيع؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         },
         {
           "letter": "B",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "C",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "D",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "E",
           "text": "Yalnız I",
-          "images": []
+          "images": [],
+          "text_ar": "I فقط"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "I. جزاء القواعد الأخلاقية معنوي.\nII. يظهر جزاء القواعد الأخلاقية الشخصية في صورة الاستنكار واللوم.\nIII. تنقسم القواعد الأخلاقية إلى قواعد أخلاقية شخصية وقواعد أخلاقية اجتماعية.\nأي مما سبق من المعلومات عن خصائص القواعد الأخلاقية صحيح؟"
     }
   ],
   "_debug": {

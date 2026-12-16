@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "İnteraktif online test",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار تفاعلي عبر الإنترنت"
         },
         {
           "letter": "B",
           "text": "Tepegöz",
-          "images": []
+          "images": [],
+          "text_ar": "جهاز العرض العلوي"
         },
         {
           "letter": "C",
           "text": "Mobil uygulama",
-          "images": []
+          "images": [],
+          "text_ar": "تطبيق للهاتف المحمول"
         },
         {
           "letter": "D",
           "text": "Virtual reality",
-          "images": []
+          "images": [],
+          "text_ar": "الواقع الافتراضي"
         },
         {
           "letter": "E",
           "text": "Tablet bilgisayar",
-          "images": []
+          "images": [],
+          "text_ar": "الحاسوب اللوحي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي من تقنيات التعليم المستخدمة في دورات «مدرسة الآباء»؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Eğitim merkezlerinde aile eğitim yaklaşımının ikinci uygulama şekli",
-          "images": []
+          "images": [],
+          "text_ar": "الصيغة التطبيقية الثانية لنهج التربية الأسرية في مراكز التعليم"
         },
         {
           "letter": "B",
           "text": "Uzaktan öğretim yoluyla aile eğitimi",
-          "images": []
+          "images": [],
+          "text_ar": "التربية الأسرية عن طريق التعليم عن بُعد"
         },
         {
           "letter": "C",
           "text": "Eğitim merkezlerinde aile eğitim yaklaşımının birinci uygulama şekli",
-          "images": []
+          "images": [],
+          "text_ar": "الصيغة التطبيقية الأولى لنهج التربية الأسرية في مراكز التعليم"
         },
         {
           "letter": "D",
           "text": "Ev merkezli yaklaşım",
-          "images": []
+          "images": [],
+          "text_ar": "النهج القائم على المنزل"
         },
         {
           "letter": "E",
           "text": "Okul öncesi eğitimle bütünleştirilmiş yaklaşım",
-          "images": []
+          "images": [],
+          "text_ar": "النهج المدمج مع تعليم ما قبل المدرسة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "«في يومين من الأسبوع، يأتي الأطفال مع أمهاتهم إلى المركز، حيث ينفذون في صف تحت إشراف المعلم أنشطة أُعدّت بهدف تنمية نموهم الحركي النفسي والاجتماعي والمعرفي واللغوي.»\nإلى أي من نهج التربية الأسرية التالية تنتمي هذا التفسير؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "32 saat, 14 öğretim üyesi",
-          "images": []
+          "images": [],
+          "text_ar": "32 ساعة، 14 عضو هيئة تدريس"
         },
         {
           "letter": "B",
           "text": "24 saat, 12 öğretim üyesi",
-          "images": []
+          "images": [],
+          "text_ar": "24 ساعة، 12 عضو هيئة تدريس"
         },
         {
           "letter": "C",
           "text": "36 saat, 15 öğretim üyesi",
-          "images": []
+          "images": [],
+          "text_ar": "36 ساعة، 15 عضو هيئة تدريس"
         },
         {
           "letter": "D",
           "text": "38 saat, 8 öğretim üyesi",
-          "images": []
+          "images": [],
+          "text_ar": "38 ساعة، 8 أعضاء هيئة تدريس"
         },
         {
           "letter": "E",
           "text": "32 saat, 10 öğretim üyesi",
-          "images": []
+          "images": [],
+          "text_ar": "32 ساعة، 10 أعضاء هيئة تدريس"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما المدة الإجمالية لبرنامج «مدرسة الآباء» وعدد أعضاء هيئة التدريس المشاركين فيه؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Haftada üç gün",
-          "images": []
+          "images": [],
+          "text_ar": "ثلاثة أيام في الأسبوع"
         },
         {
           "letter": "B",
           "text": "Haftada iki gün",
-          "images": []
+          "images": [],
+          "text_ar": "يومان في الأسبوع"
         },
         {
           "letter": "C",
           "text": "Haftada bir gün",
-          "images": []
+          "images": [],
+          "text_ar": "يوم واحد في الأسبوع"
         },
         {
           "letter": "D",
           "text": "Haftada beş gün",
-          "images": []
+          "images": [],
+          "text_ar": "خمسة أيام في الأسبوع"
         },
         {
           "letter": "E",
           "text": "Haftada dört gün",
-          "images": []
+          "images": [],
+          "text_ar": "أربعة أيام في الأسبوع"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في الصيغة الثانية من التربية الأسرية في مراكز التعليم، كم يومًا في الأسبوع يأتي الأطفال إلى المركز مع أمهاتهم للمشاركة في الأنشطة؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Prof. Dr. Çiğdem Kağıtçıbaşı",
-          "images": []
+          "images": [],
+          "text_ar": "الأستاذة الدكتورة تشيدم كاغيتجي باشي"
         },
         {
           "letter": "B",
           "text": "Prof. Dr. Haluk Yavuzer",
-          "images": []
+          "images": [],
+          "text_ar": "الأستاذ الدكتور هالوك يافوزر"
         },
         {
           "letter": "C",
           "text": "Prof. Dr. İhsan Şükrü Aksel",
-          "images": []
+          "images": [],
+          "text_ar": "الأستاذ الدكتور إحسان شكري أكسل"
         },
         {
           "letter": "D",
           "text": "Prof. Dr. Sevda Bekman",
-          "images": []
+          "images": [],
+          "text_ar": "الأستاذة الدكتورة سيفدا بيكمان"
         },
         {
           "letter": "E",
           "text": "Prof. Dr. Selçuk Şirin",
-          "images": []
+          "images": [],
+          "text_ar": "الأستاذ الدكتور سلجوق شيرين"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "من بدأ أول جلسات الحوار في «مدرسة الآباء»؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "1962",
-          "images": []
+          "images": [],
+          "text_ar": "1962 م"
         },
         {
           "letter": "B",
           "text": "1968",
-          "images": []
+          "images": [],
+          "text_ar": "1968 م"
         },
         {
           "letter": "C",
           "text": "1970",
-          "images": []
+          "images": [],
+          "text_ar": "1970 م"
         },
         {
           "letter": "D",
           "text": "1982",
-          "images": []
+          "images": [],
+          "text_ar": "1982 م"
         },
         {
           "letter": "E",
           "text": "1967",
-          "images": []
+          "images": [],
+          "text_ar": "1967 م"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "في أي عام بدأ برنامج تعليم الأمهات الذي تديره ميرل كارنز؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Harry Harlow",
-          "images": []
+          "images": [],
+          "text_ar": "هاري هارلو"
         },
         {
           "letter": "B",
           "text": "Mary Ainsworth",
-          "images": []
+          "images": [],
+          "text_ar": "ماري أينسوورث"
         },
         {
           "letter": "C",
           "text": "Erik Erikson",
-          "images": []
+          "images": [],
+          "text_ar": "إريك إريكسون"
         },
         {
           "letter": "D",
           "text": "Diana Baumrind",
-          "images": []
+          "images": [],
+          "text_ar": "ديانا باومرند"
         },
         {
           "letter": "E",
           "text": "Maria Montessori",
-          "images": []
+          "images": [],
+          "text_ar": "ماريا مونتيسوري"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: من الباحث الذي طوّر «تجربة الموقف الغريب» لدراسة استجابات الرضّع عند انفصالهم عن مقدّم الرعاية وعند لقائهم بشخص غريب؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Anne odadayken oyun ve yabancı ile ilgilenir ancak duygularını anne ile paylaşmaz; anne döndüğünde de ilgilenmez.",
-          "images": []
+          "images": [],
+          "text_ar": "يهتم باللعب والغريب عندما تكون الأم في الغرفة، لكنه لا يشاركها مشاعره؛ ولا يهتم بها عند عودتها."
         },
         {
           "letter": "B",
           "text": "Anne odadayken aşırı bağımlı davranır, yabancı ile ilişkiye girmez; anne odadan ayrıldığında yoğun şekilde ağlar.",
-          "images": []
+          "images": [],
+          "text_ar": "يتصرف باعتماد مفرط عندما تكون الأم في الغرفة، ولا يدخل في علاقة مع الغريب؛ ويبكي بشدة عندما تخرج الأم من الغرفة."
         },
         {
           "letter": "C",
           "text": "Anne odadayken ortamı keşfeder, yabancı ile ilişki kurar ve anne döndüğünde rahatlıkla sarılır.",
-          "images": []
+          "images": [],
+          "text_ar": "يستكشف المحيط عندما تكون الأم في الغرفة، ويقيم علاقة مع الغريب، ويعانقها بارتياح عند عودتها."
         },
         {
           "letter": "D",
           "text": "Stresli durumlarda organize bir davranış gösteremez, donup kalma veya hareketlerde yavaşlama gibi tepkiler verir.",
-          "images": []
+          "images": [],
+          "text_ar": "لا يُظهر سلوكًا منظمًا في المواقف المسببة للتوتر، ويستجيب بتجمّد أو بتباطؤ في الحركة."
         },
         {
           "letter": "E",
           "text": "Anne odadayken sessiz ve içine kapanık davranır; anne döndüğünde tepkisi belirsizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "يتصرف بهدوء وانطواء عندما تكون الأم في الغرفة؛ واستجابته عند عودتها غير واضحة."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي وصف صحيح للأطفال ذوي التعلّق المشوّش/غير الواضح الاتجاه؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "John Dewey",
-          "images": []
+          "images": [],
+          "text_ar": "جون ديوي"
         },
         {
           "letter": "B",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "C",
           "text": "Maria Montessori",
-          "images": []
+          "images": [],
+          "text_ar": "ماريا مونتيسوري"
         },
         {
           "letter": "D",
           "text": "Friedrich Fröbel",
-          "images": []
+          "images": [],
+          "text_ar": "فريدريش فروبل"
         },
         {
           "letter": "E",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "من المربّي الذي أكّد أولًا على استخدام المكعبات كأداة تعليمية في تعليم الأطفال الصغار؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Farklı yörelerdeki ailelerin farklı eğitim ihtiyaçlarına göre programların düzenlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم البرامج وفق احتياجات التعليم المختلفة للأسر في المناطق المختلفة"
         },
         {
           "letter": "B",
           "text": "Tek bir program modelinin tüm ülkeye uygulanması",
-          "images": []
+          "images": [],
+          "text_ar": "تطبيق نموذج برنامج واحد على البلد بأكمله"
         },
         {
           "letter": "C",
           "text": "Sadece şehirlerde yaşayan ailelere yönelik olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكون موجّهًا فقط للأسر المقيمة في المدن"
         },
         {
           "letter": "D",
           "text": "Eğitim programlarının zorunlu olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تكون البرامج التعليمية إلزامية"
         },
         {
           "letter": "E",
           "text": "Yalnızca babaların eğitime katılımının sağlanması",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان مشاركة الآباء وحدهم في التعليم"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما العامل الذي ينبغي مراعاته عند تخطيط برامج تعليم الوالدين؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Yabancıya karşı ilgisizlik ve donup kalma",
-          "images": []
+          "images": [],
+          "text_ar": "عدم الاكتراث بالغريب والتجمّد"
         },
         {
           "letter": "B",
           "text": "Konuşma bozuklukları ve gecikmeler",
-          "images": []
+          "images": [],
+          "text_ar": "اضطرابات الكلام وتأخره"
         },
         {
           "letter": "C",
           "text": "Sebepsiz ağlama ve bağırma",
-          "images": []
+          "images": [],
+          "text_ar": "البكاء والصراخ بلا سبب"
         },
         {
           "letter": "D",
           "text": "Kilo kaybı ve gelişmenin durması",
-          "images": []
+          "images": [],
+          "text_ar": "فقدان الوزن وتوقف النمو"
         },
         {
           "letter": "E",
           "text": "Oyuncaklarla oynama ve bağımsız davranışların artması",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب بالدمى وازدياد السلوكيات المستقلة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "وفقًا ليافوزر، ما الآثار الأكثر شيوعًا الملاحظة عند الأطفال في حالة الحرمان الناتجة عن تدهور العلاقة (الأسر المضطربة)؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Kreş: 0–2 yaş / Yuva: 4–6 yaş / Anaokulu: 2–4 yaş / Anasınıfı: 5–6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة: 0–2 سنة / الحضانة: 4–6 سنوات / روضة الأطفال: 2–4 سنوات / الصف التمهيدي: 5–6 سنوات"
         },
         {
           "letter": "B",
           "text": "Kreş: 0–4 yaş / Yuva: 2–4 yaş / Anaokulu: 4–6 yaş / Anasınıfı: 5–6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة: 0–4 سنوات / الحضانة: 2–4 سنوات / روضة الأطفال: 4–6 سنوات / الصف التمهيدي: 5–6 سنوات"
         },
         {
           "letter": "C",
           "text": "Kreş: 0–2 yaş / Yuva: 2–4 yaş / Anaokulu: 5–6 yaş / Anasınıfı: 4–6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة: 0–2 سنة / الحضانة: 2–4 سنوات / روضة الأطفال: 5–6 سنوات / الصف التمهيدي: 4–6 سنوات"
         },
         {
           "letter": "D",
           "text": "Kreş: 0–2 yaş / Yuva: 2–4 yaş / Anaokulu: 4–6 yaş / Anasınıfı: 5–6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة: 0–2 سنة / الحضانة: 2–4 سنوات / روضة الأطفال: 4–6 سنوات / الصف التمهيدي: 5–6 سنوات"
         },
         {
           "letter": "E",
           "text": "Kreş: 2–4 yaş / Yuva: 0–2 yaş / Anaokulu: 4–6 yaş / Anasınıfı: 5–6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "دار الحضانة: 2–4 سنوات / الحضانة: 0–2 سنة / روضة الأطفال: 4–6 سنوات / الصف التمهيدي: 5–6 سنوات"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي يطابق بشكل صحيح بين مؤسسات تعليم ما قبل المدرسة والفئات العمرية التي تخدمها؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Bakıcının iş tanımı ve yerine getirmesi gereken sorumluluklar önceden belirlenmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي تحديد وصف عمل المربية والمسؤوليات المطلوب منها مسبقًا."
         },
         {
           "letter": "B",
           "text": "Bakıcıya çocuğun bakımı ve eğitimi ile ilgili ailenin prensipleri anlatılmalı, takipçisi olacağı söylenmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي شرح مبادئ الأسرة المتعلقة برعاية الطفل وتعليمه للمربية، وإخبارها بأن الأسرة ستتابع ذلك."
         },
         {
           "letter": "C",
           "text": "Bakıcı, anne ve babanın beklentilerini karşılayan uzman bir kişi olmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "ينبغي أن تكون المربية شخصًا متخصصًا يلبي توقعات الأم والأب."
         },
         {
           "letter": "D",
           "text": "Çocuğun uyumunu kolaylaştırmak için bakıcının, çocuğu kendi evinizde bakması sağlanmalıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "لتسهيل تكيّف الطفل، ينبغي الحرص على أن ترعى المربية الطفل في منزلكم."
         },
         {
           "letter": "E",
           "text": "Bakıcının yatılı kalması aile mahremiyeti ve çocuğun eğitimi açısından uygundur.",
-          "images": []
+          "images": [],
+          "text_ar": "إقامة المربية الدائمة مناسبة من حيث خصوصية الأسرة وتعليم الطفل."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "وفقًا لعلي جانقيريلي، أي مما يلي ليس من النقاط التي ينبغي مراعاتها عند اختيار مربية؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Çocuğun bağımsızlaşmak için annesinden uzaklaşma isteği",
-          "images": []
+          "images": [],
+          "text_ar": "رغبة الطفل في الابتعاد عن أمه ليصبح مستقلًا"
         },
         {
           "letter": "B",
           "text": "Çocuğun uykuya hazırlanmasında annenin kullandığı yöntemlerin önemi",
-          "images": []
+          "images": [],
+          "text_ar": "أهمية الأساليب التي تستخدمها الأم في تهيئة الطفل للنوم"
         },
         {
           "letter": "C",
           "text": "Çocuğun annesinin sesi, dokunuşu ve sıcaklığı aracılığıyla sevgi ve güven duygusu yaşaması",
-          "images": []
+          "images": [],
+          "text_ar": "خبرة الطفل بمشاعر الحب والأمان عبر صوت أمه ولمستها ودفئها"
         },
         {
           "letter": "D",
           "text": "Çocuğun hayal dünyasının masallar aracılığıyla geliştirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تنمية عالم خيال الطفل عبر الحكايات"
         },
         {
           "letter": "E",
           "text": "Çocuğun fiziksel gelişiminin ninni ve masal yoluyla desteklenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "دعم النمو البدني للطفل عبر التهويدات والحكايات"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في قصيدة «أمي» لسنور سيزر، أي مما يلي يبرز فيما يتعلق بعلاقة الطفل بأمه؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Kurumsal okul öncesi eğitimin yetersiz olduğu bölgelerde alternatif destek sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم دعم بديل في المناطق التي يكون فيها تعليم ما قبل المدرسة المؤسسي غير كافٍ"
         },
         {
           "letter": "B",
           "text": "Çocuğu çevresinden soyutlamadan, aileyi de eğitimin içine katmak",
-          "images": []
+          "images": [],
+          "text_ar": "إشراك الأسرة في العملية التعليمية دون عزل الطفل عن محيطه"
         },
         {
           "letter": "C",
           "text": "Sosyoekonomik düzeyi düşük ailelerde çocukların gelişim yetersizliklerini gidermek",
-          "images": []
+          "images": [],
+          "text_ar": "معالجة أوجه القصور النمائي عند الأطفال في الأسر ذات المستوى الاجتماعي والاقتصادي المنخفض"
         },
         {
           "letter": "D",
           "text": "Erken çocukluk döneminde ailenin çocuğun gelişim ve eğitiminde etkisini artırmak",
-          "images": []
+          "images": [],
+          "text_ar": "زيادة تأثير الأسرة في نمو الطفل وتعليمه خلال مرحلة الطفولة المبكرة"
         },
         {
           "letter": "E",
           "text": "Okul öncesi eğitimin yerini almak",
-          "images": []
+          "images": [],
+          "text_ar": "أن تحل محل تعليم ما قبل المدرسة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي يفسر بشكل خاطئ المبرر الأساسي للبرامج المتمركزة حول الأسرة؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Casa dei Bambini",
-          "images": []
+          "images": [],
+          "text_ar": "بيت الأطفال"
         },
         {
           "letter": "B",
           "text": "Kindergarten",
-          "images": []
+          "images": [],
+          "text_ar": "روضة الأطفال"
         },
         {
           "letter": "C",
           "text": "Waldorf Okulu",
-          "images": []
+          "images": [],
+          "text_ar": "مدرسة فالدورف"
         },
         {
           "letter": "D",
           "text": "Reggio Emilia",
-          "images": []
+          "images": [],
+          "text_ar": "ريجيو إميليا"
         },
         {
           "letter": "E",
           "text": "Head Start",
-          "images": []
+          "images": [],
+          "text_ar": "هيد ستارت"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم أول مدرسة أسستها ماريا مونتيسوري عام 1907 في روما للأطفال المحرومين وطبّقت فيها منهجها؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "İlgisiz tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه غير المبالٍ"
         },
         {
           "letter": "B",
           "text": "Tutarsız tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه غير المتسق"
         },
         {
           "letter": "C",
           "text": "Yetkinci tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه السلطوي"
         },
         {
           "letter": "D",
           "text": "Demokratik tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه الديمقراطي"
         },
         {
           "letter": "E",
           "text": "Aşırı koruyucu tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه المفرط في الحماية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "وفقًا لنتائج الاختبار القبلي والبعدي لمقياس بارتي (PARI) للاتجاهات، أي من الاتجاهات التالية لوحظ تراجعها عند الآباء المشاركين في دورة «مدرسة الآباء»؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "John Bowlby",
-          "images": []
+          "images": [],
+          "text_ar": "جون بولبي"
         },
         {
           "letter": "B",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "C",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         },
         {
           "letter": "D",
           "text": "B. F. Skinner",
-          "images": []
+          "images": [],
+          "text_ar": "ب. ف. سكينر"
         },
         {
           "letter": "E",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: من المنظّر الذي يُعدّ مؤسس نظرية التعلّق والذي أكّد أهمية علاقة الأم بالرضيع في نمو الطفل؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Otoriter tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه السلطوي"
         },
         {
           "letter": "B",
           "text": "İzin verici tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه المتسامح"
         },
         {
           "letter": "C",
           "text": "İhmalkar tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه المهمل"
         },
         {
           "letter": "D",
           "text": "Yetkili (demokratik) tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه الحازم (الديمقراطي)"
         },
         {
           "letter": "E",
           "text": "Aşırı koruyucu tutum",
-          "images": []
+          "images": [],
+          "text_ar": "الاتجاه المفرط في الحماية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفقًا لتصنيف ديانا باومرند لاتجاهات الوالدين، ما الاتجاه الذي يُظهر فيه الوالد الحب والدفء للطفل، ويشرح القواعد بأسبابها، ويضع حدودًا متسقة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "1960–1961",
-          "images": []
+          "images": [],
+          "text_ar": "1960–1961 م"
         },
         {
           "letter": "B",
           "text": "1966–1967",
-          "images": []
+          "images": [],
+          "text_ar": "1966–1967 م"
         },
         {
           "letter": "C",
           "text": "1982–1983",
-          "images": []
+          "images": [],
+          "text_ar": "1982–1983 م"
         },
         {
           "letter": "D",
           "text": "1989–1990",
-          "images": []
+          "images": [],
+          "text_ar": "1989–1990 م"
         },
         {
           "letter": "E",
           "text": "1970–1971",
-          "images": []
+          "images": [],
+          "text_ar": "1970–1971 م"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في أي عامين بدأ «مشروع تعليم الوالدين» و«مشروع دعم الطفولة المبكرة»؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "60–72 ay",
-          "images": []
+          "images": [],
+          "text_ar": "60–72 شهرًا"
         },
         {
           "letter": "B",
           "text": "0–6 ay",
-          "images": []
+          "images": [],
+          "text_ar": "0–6 أشهر"
         },
         {
           "letter": "C",
           "text": "12–36 ay",
-          "images": []
+          "images": [],
+          "text_ar": "12–36 شهرًا"
         },
         {
           "letter": "D",
           "text": "36–60 ay",
-          "images": []
+          "images": [],
+          "text_ar": "36–60 شهرًا"
         },
         {
           "letter": "E",
           "text": "6–12 ay",
-          "images": []
+          "images": [],
+          "text_ar": "6–12 شهرًا"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في إطار «مشروع الدعم المبكر»، عُلّمت الأمهات المشاركات في البرنامج دعم نمو وتعليم أي فئة عمرية من الأطفال؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "6",
-          "images": []
+          "images": [],
+          "text_ar": "6 أطفال"
         },
         {
           "letter": "B",
           "text": "2",
-          "images": []
+          "images": [],
+          "text_ar": "2 طفلان"
         },
         {
           "letter": "C",
           "text": "5",
-          "images": []
+          "images": [],
+          "text_ar": "5 أطفال"
         },
         {
           "letter": "D",
           "text": "3",
-          "images": []
+          "images": [],
+          "text_ar": "3 أطفال"
         },
         {
           "letter": "E",
           "text": "4",
-          "images": []
+          "images": [],
+          "text_ar": "4 أطفال"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في التعلّم المنزلي المُضاف إلى مشروع تعليم الوالدين ومشروع دعم الطفولة المبكرة، من كم طفل يتكون كل فريق؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Ailenin ekonomik durumunu değerlendirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم الحالة الاقتصادية للأسرة"
         },
         {
           "letter": "B",
           "text": "Aileye yazılı materyal ulaştırmak",
-          "images": []
+          "images": [],
+          "text_ar": "إيصال مواد مكتوبة إلى الأسرة"
         },
         {
           "letter": "C",
           "text": "Anne-çocuk ilişkisini gözlemlemek ve destek sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ملاحظة علاقة الأم بالطفل وتقديم الدعم"
         },
         {
           "letter": "D",
           "text": "Çocuğun akademik düzeyini ölçmek",
-          "images": []
+          "images": [],
+          "text_ar": "قياس المستوى الأكاديمي للطفل"
         },
         {
           "letter": "E",
           "text": "Ev ortamının fiziksel koşullarını denetlemek",
-          "images": []
+          "images": [],
+          "text_ar": "مراقبة الظروف المادية لبيئة المنزل"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما الهدف الأساسي من زيارة المربّي للأسر في منازلها مرتين شهريًا في النوع الأول من نهج التربية الأسرية في مراكز التعليم؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Eğiticiler arasında sınıf öğretmenleri yer alır, özel eğitim uzmanları bulunmaz.",
-          "images": []
+          "images": [],
+          "text_ar": "من بين المربّين معلمو الصفوف، ولا يوجد متخصصون في التربية الخاصة."
         },
         {
           "letter": "B",
           "text": "Aileler eğitim sürecinin dışında tutulmaktadır.",
-          "images": []
+          "images": [],
+          "text_ar": "تُستبعد الأسر من العملية التعليمية."
         },
         {
           "letter": "C",
           "text": "Amacı, sosyokültürel dezavantajlı çocukların eksik beceri ve yetilerini tamamlamaktır.",
-          "images": []
+          "images": [],
+          "text_ar": "هدفه إكمال المهارات والقدرات الناقصة عند الأطفال المحرومين اجتماعيًا وثقافيًا."
         },
         {
           "letter": "D",
           "text": "Hedef kitlesi 3–6 yaş arası çocuklardır.",
-          "images": []
+          "images": [],
+          "text_ar": "الجمهور المستهدف هو الأطفال بين 3 و6 سنوات."
         },
         {
           "letter": "E",
           "text": "Programda kullanılan araç, planlı oyundur.",
-          "images": []
+          "images": [],
+          "text_ar": "الأداة المستخدمة في البرنامج هي اللعب المخطط."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "فيما يتعلق ببرنامج تعليم ما قبل المدرسة القائم على المعلومات والمهارات، أي مما يلي خطأ؟ (ملاحظة: قد يكون الخيار B محل اعتراض لأنه يقول أيضًا إن الأسر تُستبعد من العملية؛ وقد وُضعت الإجابة الرسمية على أنها A.)"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Girişimciliğe karşı suçluluk",
-          "images": []
+          "images": [],
+          "text_ar": "المبادرة مقابل الشعور بالذنب"
         },
         {
           "letter": "B",
           "text": "Temel güvene karşı güvensizlik",
-          "images": []
+          "images": [],
+          "text_ar": "الثقة الأساسية مقابل عدم الثقة"
         },
         {
           "letter": "C",
           "text": "Özerkliğe karşı utanç ve şüphe",
-          "images": []
+          "images": [],
+          "text_ar": "الاستقلالية مقابل الخجل والشك"
         },
         {
           "letter": "D",
           "text": "Çalışkanlığa karşı aşağılık duygusu",
-          "images": []
+          "images": [],
+          "text_ar": "الاجتهاد مقابل الشعور بالنقص"
         },
         {
           "letter": "E",
           "text": "Kimlik kazanmaya karşı kimlik karmaşası",
-          "images": []
+          "images": [],
+          "text_ar": "اكتساب الهوية مقابل تشوّش الهوية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفقًا لنظرية النمو النفسي-الاجتماعي لإريكسون، ما الأزمة التي ينبغي حلها في مرحلة الرضاعة (0-1.5 سنة)؟"
     }
   ],
   "_debug": {

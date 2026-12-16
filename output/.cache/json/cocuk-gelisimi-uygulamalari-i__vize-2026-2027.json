@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "31. Madde",
-          "images": []
+          "images": [],
+          "text_ar": "المادة 31"
         },
         {
           "letter": "B",
           "text": "21. Madde",
-          "images": []
+          "images": [],
+          "text_ar": "المادة 21"
         },
         {
           "letter": "C",
           "text": "15. Madde",
-          "images": []
+          "images": [],
+          "text_ar": "المادة 15"
         },
         {
           "letter": "D",
           "text": "1. Madde",
-          "images": []
+          "images": [],
+          "text_ar": "المادة 1"
         },
         {
           "letter": "E",
           "text": "8. Madde",
-          "images": []
+          "images": [],
+          "text_ar": "المادة 8"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما المادة التي ورد فيها تعريف الطفل في اتفاقية الأمم المتحدة لحقوق الطفل؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Öğrenme sürecinin öğretmenin güçlü olduğu alanlara göre planlanmasını",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُخطط عملية التعلّم وفق المجالات التي يتفوق فيها المعلم"
         },
         {
           "letter": "B",
           "text": "Sınıf içindeki farklılıkların azaltılarak ortak etkinliklere yönelinmesini",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُقلَّل الفروق داخل الصف والتوجه إلى أنشطة مشتركة"
         },
         {
           "letter": "C",
           "text": "Her çocuğun gereksinim, ilgi ve gelişim özelliklerine uygun düzenlemeler yapılmasını",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُجرى ترتيبات مناسبة لاحتياجات كل طفل وميوله وخصائصه النمائية"
         },
         {
           "letter": "D",
           "text": "Tüm çocuklara aynı hızda aynı etkinliklerin uygulanmasını",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُطبَّق الأنشطة نفسها على جميع الأطفال بالوتيرة نفسها"
         },
         {
           "letter": "E",
           "text": "Çocukların performanslarının standart başarı ölçütleriyle sıralanmasını",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُرتَّب أداءات الأطفال وفق معايير التحصيل المعيارية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما الذي يتطلبه مراعاة الفروق الفردية في العملية التعليمية؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Defne kırmızı düğmeleri bir kaba, mavi düğmeleri başka bir kaba yerleştirdi.",
-          "images": []
+          "images": [],
+          "text_ar": "وضعت دفنة الأزرار الحمراء في وعاء والأزرار الزرقاء في وعاء آخر."
         },
         {
           "letter": "B",
           "text": "Defne elindeki düğmenin rengini söyledi.",
-          "images": []
+          "images": [],
+          "text_ar": "ذكرت دفنة لون الزر الذي في يدها."
         },
         {
           "letter": "C",
           "text": "Defne kutudaki düğmeleri tek tek saydı.",
-          "images": []
+          "images": [],
+          "text_ar": "عدّت دفنة الأزرار الموجودة في الصندوق واحدًا واحدًا."
         },
         {
           "letter": "D",
           "text": "Defne düğmeleri masanın kenarına yan yana dizdi.",
-          "images": []
+          "images": [],
+          "text_ar": "صفّت دفنة الأزرار جنبًا إلى جنب على حافة الطاولة."
         },
         {
           "letter": "E",
           "text": "Defne arkadaşının gösterdiği düğmeyi işaret etti.",
-          "images": []
+          "images": [],
+          "text_ar": "أشارت دفنة إلى الزر الذي أظهره صديقها."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "يريد المعلم تقييم مخرَج التعلم «يصنّف الأشياء وفق خاصية واحدة». أي من سجلات الملاحظة التالية يُظهر مباشرة تحقيق هذا المخرَج؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Çocuğun performansını sınıf ortalamasına göre sıralamak",
-          "images": []
+          "images": [],
+          "text_ar": "ترتيب أداء الطفل بالنسبة لمتوسط الصف"
         },
         {
           "letter": "B",
           "text": "Çocuğun becerisinde zaman içinde meydana gelen değişimi izlemek",
-          "images": []
+          "images": [],
+          "text_ar": "متابعة التغيّر الذي يطرأ على مهارة الطفل بمرور الزمن"
         },
         {
           "letter": "C",
           "text": "Makas etkinliğine yönelik aile beklentilerini belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد توقعات الأسرة من نشاط المقص"
         },
         {
           "letter": "D",
           "text": "Sınıftaki çocukların ortak ilgi alanlarını belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الاهتمامات المشتركة لأطفال الصف"
         },
         {
           "letter": "E",
           "text": "Tek uygulamayla çocuğun hazırbulunuşluk düzeyini saptamak",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد مستوى جاهزية الطفل بتطبيق واحد"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "يسجّل معلم مهارة قص الخط بالمقص عند الطفل نفسه كل أسبوعين لمدة ثلاثة أشهر بالمعايير نفسها. وفي نهاية الفصل يقارن أول تسجيل بآخره. ما الهدف الأساسي من هذه المقارنة؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "John Dewey",
-          "images": []
+          "images": [],
+          "text_ar": "جون ديوي"
         },
         {
           "letter": "B",
           "text": "Friedrich Fröbel",
-          "images": []
+          "images": [],
+          "text_ar": "فريدريش فروبل"
         },
         {
           "letter": "C",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "D",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         },
         {
           "letter": "E",
           "text": "Maria Montessori",
-          "images": []
+          "images": [],
+          "text_ar": "ماريا مونتيسوري"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "«أفضل معلم للأطفال هو الحياة نفسها؛ ونحن الكبار مجرد مرشدين لها.» لمن هذا الرأي من المربّين التالين؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Çocukların güçlü yanlarını belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد نقاط القوة عند الأطفال"
         },
         {
           "letter": "B",
           "text": "Çocuğun mevcut durumunu belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الوضع الحالي للطفل"
         },
         {
           "letter": "C",
           "text": "Gelişimsel ya da eğitimsel programlar oluşturma",
-          "images": []
+          "images": [],
+          "text_ar": "إعداد برامج نمائية أو تعليمية"
         },
         {
           "letter": "D",
           "text": "Gelişimsel izleme ve takip",
-          "images": []
+          "images": [],
+          "text_ar": "المتابعة والرصد النمائي"
         },
         {
           "letter": "E",
           "text": "Çocuğun ihtiyaçlarını anlama",
-          "images": []
+          "images": [],
+          "text_ar": "فهم احتياجات الطفل"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "يبدأ معلم العمل مع طفل مشخّص باضطراب طيف التوحد، فيقيّم قبل البدء بشكل منهجي ما إذا كان الطفل يستطيع إقامة انتباه مشترك، وما إذا كان ينفذ مهارة التقليد بشكل مستقل، وأي مهارات العناية الذاتية يستطيع أداءها دون مساعدة. إلى أي هدف من أهداف معرفة الطفل وتقييمه يخدم هذا الإجراء أولًا؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Süreç içinde süreklilik göstermesi",
-          "images": []
+          "images": [],
+          "text_ar": "استمراريته خلال العملية"
         },
         {
           "letter": "B",
           "text": "Bireysel farklılıklara duyarlı olması",
-          "images": []
+          "images": [],
+          "text_ar": "حساسيته للفروق الفردية"
         },
         {
           "letter": "C",
           "text": "Esnek ve uyarlanabilir olması",
-          "images": []
+          "images": [],
+          "text_ar": "مرونته وقابليته للتكيّف"
         },
         {
           "letter": "D",
           "text": "Çocuğun gelişim özelliklerini temel alması",
-          "images": []
+          "images": [],
+          "text_ar": "استناده إلى خصائص نمو الطفل"
         },
         {
           "letter": "E",
           "text": "Çocuğun etkin katılımını desteklemesi",
-          "images": []
+          "images": [],
+          "text_ar": "دعمه لمشاركة الطفل الفعّالة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "يراعي معلم الخصائص النمائية والفروق الفردية لأطفال صفه، فيستخدم مواد وأزمنة وأشكال أنشطة مختلفة للوصول إلى هدف التعلم نفسه. بعض الأطفال يعملون فرديًا وبعضهم يشارك في مجموعات صغيرة. ويستطيع المعلم تغيير خطته وفق الاحتياجات التي تظهر خلال العملية. أي سمة من سمات البرنامج يمكن أن تُستخدم في هذا المثال بوصفها المفهوم التوضيحي الأساسي؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Aile içindeki sorunların çözümünü yalnızca uzmanlara bırakmak",
-          "images": []
+          "images": [],
+          "text_ar": "ترك حل المشكلات داخل الأسرة للمختصين وحدهم"
         },
         {
           "letter": "B",
           "text": "Geleneksel aile yapısının yeniden oluşturulmasını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "السعي إلى إعادة تشكيل بنية الأسرة التقليدية"
         },
         {
           "letter": "C",
           "text": "Ailelerin sayısal olarak çoğalmasını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان الزيادة العددية للأسر"
         },
         {
           "letter": "D",
           "text": "Çekirdek aile yapısının toplumsal yaşamda yaygınlaşmasını önlemek",
-          "images": []
+          "images": [],
+          "text_ar": "منع انتشار بنية الأسرة النووية في الحياة الاجتماعية"
         },
         {
           "letter": "E",
           "text": "Ailelerin değişen koşullara uyumunu ve işlevselliğini desteklemek",
-          "images": []
+          "images": [],
+          "text_ar": "دعم تكيّف الأسر مع الظروف المتغيرة وفعاليتها الوظيفية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "بالنظر إلى التحول من بنية الأسرة الممتدة إلى الأسرة النووية، ما الذي يفسّر أفضل المبرر الأساسي لتطوير خدمات الإرشاد الأسري؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Sırasını beklemekten hoşlanmadığı için oyundan uzaklaştı.",
-          "images": []
+          "images": [],
+          "text_ar": "ابتعد عن اللعبة لأنه لا يحب انتظار دوره."
         },
         {
           "letter": "B",
           "text": "Arkadaşının dikkatini çekmek amacıyla yüksek sesle konuştu.",
-          "images": []
+          "images": [],
+          "text_ar": "تحدث بصوت عالٍ لجذب انتباه صديقه."
         },
         {
           "letter": "C",
           "text": "Arkadaşı zarı attıktan sonra zarı aldı ve önündeki kutuya bıraktı.",
-          "images": []
+          "images": [],
+          "text_ar": "بعد أن رمى صديقه حجر النرد، أخذ النرد ووضعه في الصندوق أمامه."
         },
         {
           "letter": "D",
           "text": "Oyunu kazanmak istediği için sırasını sabırsızlıkla bekledi.",
-          "images": []
+          "images": [],
+          "text_ar": "انتظر دوره بفارغ الصبر لأنه أراد الفوز باللعبة."
         },
         {
           "letter": "E",
           "text": "Arkadaşına kızdığı için oyun taşını elinde tuttu.",
-          "images": []
+          "images": [],
+          "text_ar": "أمسك قطعة اللعب بيده لأنه غضب من صديقه."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "يراقب معلم سلوك انتظار الدور عند طفل أثناء اللعب ويسجّله. أي من السجلات التالية يصف سلوكًا قابلًا للملاحظة دون أن يتضمن تفسيرًا لنية الطفل؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Çocuk Hakları Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون حقوق الطفل"
         },
         {
           "letter": "B",
           "text": "Çocuk Koruma Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون حماية الطفل"
         },
         {
           "letter": "C",
           "text": "Çocukların Eğitimi ve Korunması Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون تعليم الأطفال وحمايتهم"
         },
         {
           "letter": "D",
           "text": "Çocukların Korunması ve Eğitimi Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون حماية الأطفال وتعليمهم"
         },
         {
           "letter": "E",
           "text": "Çocuk Hakları ve Güvenliği Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون حقوق الطفل وسلامته"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما القانون الذي صدر في تركيا عام 2005 ويعرّف الطفل بأنه «الشخص الذي لم يُكمل الثامنة عشرة، حتى لو بلغ سن الرشد في سن مبكرة»؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Okulun bulunduğu bölgenin ekonomik yapısına",
-          "images": []
+          "images": [],
+          "text_ar": "على البنية الاقتصادية لمنطقة المدرسة"
         },
         {
           "letter": "B",
           "text": "Ailelerin mesleki özelliklerine",
-          "images": []
+          "images": [],
+          "text_ar": "على الخصائص المهنية للآباء"
         },
         {
           "letter": "C",
           "text": "Sınıfın fiziksel büyüklüğüne",
-          "images": []
+          "images": [],
+          "text_ar": "على الحجم المادي للصف"
         },
         {
           "letter": "D",
           "text": "Kazanım ve göstergelere",
-          "images": []
+          "images": [],
+          "text_ar": "على مخرجات التعلم ومؤشراتها"
         },
         {
           "letter": "E",
           "text": "Kullanılacak materyalin maliyetine",
-          "images": []
+          "images": [],
+          "text_ar": "على كلفة المواد التي ستُستخدم"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في مفهوم تعليم ما قبل المدرسة القائم على النمو، على أي أساس يعدّ المعلم خطة النشاط أساسًا؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Ankara Üniversitesi – 1982 – Çocuk Gelişimi Anabilim Dalı",
-          "images": []
+          "images": [],
+          "text_ar": "جامعة أنقرة – 1982 – قسم نمو الطفل"
         },
         {
           "letter": "B",
           "text": "Hacettepe Üniversitesi – 1996 – Çocuk Gelişimi Bölümü",
-          "images": []
+          "images": [],
+          "text_ar": "جامعة حاج تبه – 1996 – قسم نمو الطفل"
         },
         {
           "letter": "C",
           "text": "Ankara Üniversitesi – 1968 – Çocuk Gelişimi ve Eğitimi",
-          "images": []
+          "images": [],
+          "text_ar": "جامعة أنقرة – 1968 – نمو الطفل وتعليمه"
         },
         {
           "letter": "D",
           "text": "Hacettepe Üniversitesi – 1968 – Çocuk Gelişimi ve Eğitimi",
-          "images": []
+          "images": [],
+          "text_ar": "جامعة حاج تبه – 1968 – نمو الطفل وتعليمه"
         },
         {
           "letter": "E",
           "text": "Hacettepe Üniversitesi – 1972 – Çocuk Sağlığı ve Eğitimi",
-          "images": []
+          "images": [],
+          "text_ar": "جامعة حاج تبه – 1972 – صحة الطفل وتعليمه"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما الجامعة وسنة التأسيس واسم القسم الأول الذي أُنشئ فيه تخصص نمو الطفل في تركيا، بالترتيب؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Temple Grandin",
-          "images": []
+          "images": [],
+          "text_ar": "تمبل غراندين"
         },
         {
           "letter": "B",
           "text": "Alexander Graham Bell",
-          "images": []
+          "images": [],
+          "text_ar": "ألكسندر غراهام بيل"
         },
         {
           "letter": "C",
           "text": "Helen Keller",
-          "images": []
+          "images": [],
+          "text_ar": "هيلين كيلر"
         },
         {
           "letter": "D",
           "text": "Viktor Frankl",
-          "images": []
+          "images": [],
+          "text_ar": "فيكتور فرانكل"
         },
         {
           "letter": "E",
           "text": "Christopher Reeve",
-          "images": []
+          "images": [],
+          "text_ar": "كريستوفر ريف"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "«يجب ألا ننسى أن الأطفال هم أغلى كنوزنا.» لمن هذه المقولة؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "On Birinci Kalkınma Planı",
-          "images": []
+          "images": [],
+          "text_ar": "خطة التنمية الحادية عشرة"
         },
         {
           "letter": "B",
           "text": "Sekizinci Beş Yıllık Kalkınma Planı",
-          "images": []
+          "images": [],
+          "text_ar": "خطة التنمية الخمسية الثامنة"
         },
         {
           "letter": "C",
           "text": "Yedinci Beş Yıllık Kalkınma Planı",
-          "images": []
+          "images": [],
+          "text_ar": "خطة التنمية الخمسية السابعة"
         },
         {
           "letter": "D",
           "text": "Onuncu Kalkınma Planı",
-          "images": []
+          "images": [],
+          "text_ar": "خطة التنمية العاشرة"
         },
         {
           "letter": "E",
           "text": "Dokuzuncu Kalkınma Planı",
-          "images": []
+          "images": [],
+          "text_ar": "خطة التنمية التاسعة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما خطة التنمية التي يُؤكَّد فيها تحوّل بنية الأسرة في بلدنا من الأسرة الممتدة إلى الأسرة النووية؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "İlk görüşme/planlama → Strateji geliştirme → Değerlendirme → Hedef belirleme → Müdahale",
-          "images": []
+          "images": [],
+          "text_ar": "المقابلة الأولى/التخطيط → تطوير الاستراتيجية → التقييم → تحديد الهدف → التدخل"
         },
         {
           "letter": "B",
           "text": "İlk görüşme/planlama → Hedef belirleme → Değerlendirme → Strateji geliştirme → Müdahale",
-          "images": []
+          "images": [],
+          "text_ar": "المقابلة الأولى/التخطيط → تحديد الهدف → التقييم → تطوير الاستراتيجية → التدخل"
         },
         {
           "letter": "C",
           "text": "Değerlendirme → İlk görüşme/planlama → Hedef belirleme → Müdahale",
-          "images": []
+          "images": [],
+          "text_ar": "التقييم → المقابلة الأولى/التخطيط → تحديد الهدف → التدخل"
         },
         {
           "letter": "D",
           "text": "Değerlendirme → Hedef belirleme → İlk görüşme/planlama → Müdahale",
-          "images": []
+          "images": [],
+          "text_ar": "التقييم → تحديد الهدف → المقابلة الأولى/التخطيط → التدخل"
         },
         {
           "letter": "E",
           "text": "İlk görüşme/planlama → Değerlendirme → Hedef belirleme → Strateji geliştirme → Müdahale",
-          "images": []
+          "images": [],
+          "text_ar": "المقابلة الأولى/التخطيط → التقييم → تحديد الهدف → تطوير الاستراتيجية → التدخل"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما الترتيب الصحيح للتطبيقات في عملية الإرشاد المتمركز حول الطفل؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "2012",
-          "images": []
+          "images": [],
+          "text_ar": "2012 م"
         },
         {
           "letter": "B",
           "text": "2007",
-          "images": []
+          "images": [],
+          "text_ar": "2007 م"
         },
         {
           "letter": "C",
           "text": "2009",
-          "images": []
+          "images": [],
+          "text_ar": "2009 م"
         },
         {
           "letter": "D",
           "text": "2014",
-          "images": []
+          "images": [],
+          "text_ar": "2014 م"
         },
         {
           "letter": "E",
           "text": "2010",
-          "images": []
+          "images": [],
+          "text_ar": "2010 م"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "في أي سنة نُشرت في الجريدة الرسمية الترتيبات المتعلقة بإنشاء مراكز الإرشاد الأسري ومهام المستشارين الأسريين العاملين فيها ومؤهلاتهم؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Sonucu önceden belirlenmiş yapılandırılmış oyun",
-          "images": []
+          "images": [],
+          "text_ar": "لعب منظّم نتيجته محددة مسبقًا"
         },
         {
           "letter": "B",
           "text": "Tüm aşamaları çocukların başlattığı yapılandırılmamış oyun",
-          "images": []
+          "images": [],
+          "text_ar": "لعب غير منظّم يبدأ فيه الأطفال جميع المراحل"
         },
         {
           "letter": "C",
           "text": "Kazanma koşulu belirlenmiş yarışma oyunu",
-          "images": []
+          "images": [],
+          "text_ar": "لعب تنافسي محددة له شروط الفوز"
         },
         {
           "letter": "D",
           "text": "Yarı yapılandırılmış oyun",
-          "images": []
+          "images": [],
+          "text_ar": "لعب شبه منظّم"
         },
         {
           "letter": "E",
           "text": "Öğretmenin adım adım yönettiği kurallı oyun",
-          "images": []
+          "images": [],
+          "text_ar": "لعب ذو قواعد يديره المعلم خطوة بخطوة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "يقول معلم للأطفال: «لنقم اليوم بإنشاء سوق في الصف»، ويعرض عليهم سلالًا وفواكه لعب. يحدد الأطفال بأنفسهم أدوار البائع والزبون، وكيف يسير التسوق، ومتى ينتهي اللعب. كيف يُصنَّف هذا اللعب بحسب الإطار الذي يقدمه الشخص البالغ؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Ailenin gözlem notlarına",
-          "images": []
+          "images": [],
+          "text_ar": "على ملاحظات الأسرة المكتوبة"
         },
         {
           "letter": "B",
           "text": "Standardizasyon ve norm tablolarıyla karşılaştırmaya",
-          "images": []
+          "images": [],
+          "text_ar": "على المقارنة بالمعايير وجداول المرجعية المعيارية"
         },
         {
           "letter": "C",
           "text": "Çocuğun çizdiği ürünlerin yorumlanmasına",
-          "images": []
+          "images": [],
+          "text_ar": "على تفسير المنتجات التي يرسمها الطفل"
         },
         {
           "letter": "D",
           "text": "Çocuğun doğal ortam performansına",
-          "images": []
+          "images": [],
+          "text_ar": "على أداء الطفل في بيئته الطبيعية"
         },
         {
           "letter": "E",
           "text": "Öğretmenin serbest gözlem raporuna",
-          "images": []
+          "images": [],
+          "text_ar": "على تقرير الملاحظة الحرة للمعلم"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "على أي أساس يُفسَّر الدرجة التي يحصل عليها الطفل في أدوات التقييم الرسمية؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Koruyucu aile ve evlat edindirme hizmetlerinden yararlandırılamayacak çocuklara",
-          "images": []
+          "images": [],
+          "text_ar": "الأطفال الذين لا يمكن إفادتهم من خدمات الأسر الحاضنة والتبني"
         },
         {
           "letter": "B",
           "text": "Sağlık kontrolü tamamlanmış çocuklara",
-          "images": []
+          "images": [],
+          "text_ar": "الأطفال الذين اكتمل فحصهم الصحي"
         },
         {
           "letter": "C",
           "text": "Kardeşi olmayan çocuklara",
-          "images": []
+          "images": [],
+          "text_ar": "الأطفال الذين لا إخوة لهم"
         },
         {
           "letter": "D",
           "text": "Gönüllü aile ile ilişkisi bulunan çocuklara",
-          "images": []
+          "images": [],
+          "text_ar": "الأطفال الذين لهم علاقة بأسرة متطوعة"
         },
         {
           "letter": "E",
           "text": "Okul başarısı düşük olan çocuklara",
-          "images": []
+          "images": [],
+          "text_ar": "الأطفال ذوو التحصيل الدراسي المنخفض"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي فئة تُعطى الأولوية عند تحديد الأطفال الذين سيقيمون في دور الأطفال؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Çocuk yaşta gebe olan veya anne olan çocuklara bebeklik dönemi gelişimi konusunda eğitim vermek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم الأطفال الحوامل أو الأمهات في سن الطفولة تطور الرضيع"
         },
         {
           "letter": "B",
           "text": "Boşanma öncesi arabuluculuk planlamak",
-          "images": []
+          "images": [],
+          "text_ar": "التخطيط للوساطة قبل الطلاق"
         },
         {
           "letter": "C",
           "text": "Çocuk evlerinde gönüllü aile belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الأسر المتطوعة في دور الأطفال"
         },
         {
           "letter": "D",
           "text": "Sosyal inceleme raporlarını amire sunmak",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم تقارير الدراسة الاجتماعية إلى الرئيس المباشر"
         },
         {
           "letter": "E",
           "text": "Engelli bireyler için bireyselleştirilmiş bakım programı hazırlamak",
-          "images": []
+          "images": [],
+          "text_ar": "إعداد برنامج رعاية فردي للأفراد ذوي الإعاقة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي من مهام اختصاصي نمو الطفل العامل في مراكز دعم الطفل؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Çocukların bireysel farklılıklarını ortaya çıkarma",
-          "images": []
+          "images": [],
+          "text_ar": "إظهار الفروق الفردية للأطفال"
         },
         {
           "letter": "B",
           "text": "Çocuğun mevcut durumunu belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الوضع الحالي للطفل"
         },
         {
           "letter": "C",
           "text": "Gelişimsel ya da eğitimsel programlar oluşturma",
-          "images": []
+          "images": [],
+          "text_ar": "إعداد برامج نمائية أو تعليمية"
         },
         {
           "letter": "D",
           "text": "Gelişimsel izleme ve takip",
-          "images": []
+          "images": [],
+          "text_ar": "المتابعة والرصد النمائي"
         },
         {
           "letter": "E",
           "text": "Çocukların güçlü yanlarını belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد نقاط القوة عند الأطفال"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "راجع معلم ما قبل المدرسة سجلات الملاحظة التي جمعها خلال الفصل، فحلّل الاهتمامات المشتركة للأطفال ومستوياتهم النمائية واحتياجاتهم التعليمية؛ وعلى ضوء ذلك أعاد تنظيم أنشطة الشهر التالي ومراكز التعلم والمواد. أي هدف من أهداف معرفة الطفل وتقييمه يعكس هذا الإجراء أولًا؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "İlk görüşme",
-          "images": []
+          "images": [],
+          "text_ar": "المقابلة الأولى"
         },
         {
           "letter": "B",
           "text": "Gelişimsel değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "التقييم النمائي"
         },
         {
           "letter": "C",
           "text": "Hedef belirleme",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الهدف"
         },
         {
           "letter": "D",
           "text": "Müdahaleyi uygulama",
-          "images": []
+          "images": [],
+          "text_ar": "تنفيذ التدخل"
         },
         {
           "letter": "E",
           "text": "Strateji geliştirme",
-          "images": []
+          "images": [],
+          "text_ar": "تطوير الاستراتيجية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "اكتمل التقييم في الإرشاد المتمركز حول الطفل، وحُدّد هدف «أن يطلب الطفل من صديقه شفهيًا المشاركة في لعب الجماعة». يختار المستشار أسلوب لعب الأدوار لهذا الهدف ويخطط لبطاقات المواقف التي ستُستخدم في التطبيق. وبما أنه لم يُجرَّب شيء مع الطفل بعد، ففي أي مرحلة يوجد المستشار؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Yaşa göre, en fazla 2 personel",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب العمر، 2 من الطاقم كحد أقصى"
         },
         {
           "letter": "B",
           "text": "Engel türüne göre, en fazla 3 personel",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب نوع الإعاقة، 3 من الطاقم كحد أقصى"
         },
         {
           "letter": "C",
           "text": "Öz-yeterlilik düzeyine göre, en fazla 4 personel",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب مستوى الكفاءة الذاتية، 4 من الطاقم كحد أقصى"
         },
         {
           "letter": "D",
           "text": "Sosyal etkinlik sayısına göre, en fazla 6 personel",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب عدد الأنشطة الاجتماعية، 6 من الطاقم كحد أقصى"
         },
         {
           "letter": "E",
           "text": "Ev büyüklüğüne göre, en fazla 5 personel",
-          "images": []
+          "images": [],
+          "text_ar": "بحسب حجم المنزل، 5 من الطاقم كحد أقصى"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "بأي معيار ويبلغ الحد الأقصى كم شخصًا يُحدد عدد طاقم الرعاية في دور الأمل (Umut Evleri)؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Yapılandırılmış oyun — Başlangıç, ilerleyiş ve sonucun önceden belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب المنظّم — البداية والمسار والنتيجة محددة مسبقًا"
         },
         {
           "letter": "B",
           "text": "Yapılandırılmış oyun — Çocukların tüm kuralları kendilerinin belirlemesi",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب المنظّم — الأطفال يحددون جميع القواعد بأنفسهم"
         },
         {
           "letter": "C",
           "text": "Yarı yapılandırılmış oyun — Öğretmenin belirlediği kurallar doğrultusunda çocukların yalnızca oyunun akışını takip etmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب شبه المنظّم — يتبع الأطفال فقط مسار اللعب وفق القواعد التي يحددها المعلم"
         },
         {
           "letter": "D",
           "text": "Yapılandırılmamış oyun — Öğretmenin oyunda belirleyici rol üstlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب غير المنظّم — المعلم يتولى دورًا حاسمًا في اللعب"
         },
         {
           "letter": "E",
           "text": "Yarı yapılandırılmış oyun — Oyunun bütün aşamalarının öğretmen tarafından belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب شبه المنظّم — جميع مراحل اللعب يحددها المعلم"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي من مطابقات نوع اللعب وخصائصه التالية صحيحة؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Şehir dışında, yerleşimden uzak bölgelerde kurulması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُنشأ خارج المدينة، في مناطق بعيدة عن العمران"
         },
         {
           "letter": "B",
           "text": "Şehir merkezlerinde, hastane ve okullara yakın güvenli bölgelerde yer alması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تقع في مراكز المدن، في مناطق آمنة قريبة من المستشفيات والمدارس"
         },
         {
           "letter": "C",
           "text": "Ulaşımı sınırlı alanlarda mahremiyeti öncelemesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُعطي الأولوية للخصوصية في مناطق محدودة المواصلات"
         },
         {
           "letter": "D",
           "text": "Sanayi bölgelerine yakın konumlandırılması",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُوضع قرب المناطق الصناعية"
         },
         {
           "letter": "E",
           "text": "Kurumsal kampüs içinde büyük yurt yapıları olarak düzenlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "أن تُنظَّم كأبنية سكنية كبيرة داخل حرم مؤسسي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي من الخصائص التي تُراعى عند اختيار موقع دور الأطفال؟"
     }
   ],
   "_debug": {

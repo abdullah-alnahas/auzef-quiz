@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Bakımverenden alınan bilgiyi esas alıp tedavi planlamak",
-          "images": []
+          "images": [],
+          "text_ar": "الاعتماد على المعلومات المأخوذة من مقدّم الرعاية والتخطيط للعلاج"
         },
         {
           "letter": "B",
           "text": "Bilgiler arasındaki tutarsızlığın kaynağını araştırarak çok kaynaklı değerlendirmeyi sürdürmek",
-          "images": []
+          "images": [],
+          "text_ar": "البحث عن مصدر التباين بين المعلومات ومواصلة التقييم متعدد المصادر"
         },
         {
           "letter": "C",
           "text": "Kesin bir karara varmak için öğretmen formunun kısa aralıklarla tekrar doldurulmasını istemek",
-          "images": []
+          "images": [],
+          "text_ar": "طلب إعادة ملء نموذج المعلم على فترات قصيرة للوصول إلى قرار قاطع"
         },
         {
           "letter": "D",
           "text": "Çocuğun bildirimini tek başına ölçüt kabul etmek",
-          "images": []
+          "images": [],
+          "text_ar": "اعتبار إفادة الطفل معيارًا وحيدًا"
         },
         {
           "letter": "E",
           "text": "Öğretmen bildirimini esas alıp aile bilgisini geçersiz saymak",
-          "images": []
+          "images": [],
+          "text_ar": "الاعتماد على إفادة المعلم واعتبار معلومات الأسرة باطلة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في تقييم طفل في السادسة، أفادت أمه، وهي ذات بنية قلقة، بأن الطفل يعاني مشكلات سلوكية خطيرة في المدرسة وأنه لا يلتزم بأي قاعدة. لكن نماذج المعلم لم تُبلّغ عن مشكلة واضحة، كما تبيّن في الملاحظة القائمة على اللعب أن الطفل يتكيف مع التوجيهات. ما أنسب مسار ينبغي للمقيّم اتباعه في هذه الحالة؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "B",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "C",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "D",
           "text": "II ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "II و IV"
         },
         {
           "letter": "E",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "I. يهدف القياس إلى الحصول على بيانات رقمية تتعلق بصفة معينة.\nII. يتضمن القياس تفسير البيانات المحصلة وفق معيار معين والوصول إلى قرار.\nIII. التقييم هو عملية إصدار حكم بمقارنة نتائج القياس بمعيار ما.\nIV. يقتصر التقييم على التطبيق والتصحيح القائمين على إجراءات معيارية.\nأي مما سبق صحيح بشأن القياس والتقييم؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Puanlayıcının yanlı değerlendirme yapması",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء المصحح تقييمًا متحيزًا"
         },
         {
           "letter": "B",
           "text": "Çocuğun fizyolojik gereksinimlerinin karşılanmamış olması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم تلبية الاحتياجات الفسيولوجية للطفل"
         },
         {
           "letter": "C",
           "text": "Uygulama ortamının standart koşulları sağlamaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم توفير بيئة التطبيق للظروف المعيارية"
         },
         {
           "letter": "D",
           "text": "Test materyallerinin çocuğun gelişim düzeyine uygun olmaması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم ملاءمة مواد الاختبار للمستوى النمائي للطفل"
         },
         {
           "letter": "E",
           "text": "Test öncesi bilgilendirmenin yapılmamış olması",
-          "images": []
+          "images": [],
+          "text_ar": "عدم تقديم التوضيحات قبل الاختبار"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سيُطبَّق اختبار فردي على إيليف، البالغة سبع سنوات، لتقييم وظائف الانتباه والذاكرة. قبل الاختبار شُرح الهدف من العملية وإجراءاتها بالتفصيل لإيليف وأسرتها، وجاءت الطفلة إلى الاختبار وقد استراحت وتناولت فطورها. غير أن التطبيق جرى في غرفة من العيادة تطل على الممر وبابها يُفتح ويُغلق باستمرار، فقُوطعت إيليف عدة مرات بسبب أصوات الحديث القادمة من الخارج. وفي نهاية الاختبار كان أداء إيليف أقل بوضوح من المتوقع بحسب ملاحظات المعلم والأسرة. ما السبب الأكثر احتمالًا لانخفاض أداء الطفل في الاختبار في هذه الحالة؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "B",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "C",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "D",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "E",
           "text": "III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "III و IV"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. ينبغي أن يكون نشاط الإحماء من النوع الذي يجذب اهتمام الطفل ويمتعه.\nII. ينبغي أن يكون نشاط الإحماء جاذبًا إلى درجة لا يستطيع الطفل إنهاءه بسهولة.\nIII. ينبغي التأكيد بوضوح على الانتقال من الإحماء إلى الاختبار بما يجذب انتباه الطفل.\nIV. ينبغي أن يحمل نشاط الإحماء خصائص مشابهة للاختبار الذي سيُطبَّق.\nأي من العبارات أعلاه عن نشاط الإحماء صحيحة؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Eşit Aralıklı (Interval)",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الفتري"
         },
         {
           "letter": "B",
           "text": "Sınıflama (Nominal)",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الاسمي"
         },
         {
           "letter": "C",
           "text": "Likert Tipi Ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس ليكرت"
         },
         {
           "letter": "D",
           "text": "Eşit Oranlı (Ratio)",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس النسب المتساوية"
         },
         {
           "letter": "E",
           "text": "Sıralama (Ordinal)",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الترتيبي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "تُقسَّم الأشياء أو الأفراد إلى مجموعات وفق خاصية مشتركة.\nلا توجد بين المجموعات علاقة أكبر-أصغر أو ترتيب.\nتؤدي الأرقام وظيفة التسمية فقط؛ ولا يمكن إجراء عمليات حسابية.\nأمثلة الاستخدام: الجنس، فصيلة الدم، فئات التشخيص.\nأي نوع من المقاييس ذُكر أعلاه؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Kapsam geçerliği düşüktür.",
-          "images": []
+          "images": [],
+          "text_ar": "صدق المحتوى منخفض."
         },
         {
           "letter": "B",
           "text": "Yapı geçerliği düşüktir.",
-          "images": []
+          "images": [],
+          "text_ar": "صدق البناء منخفض."
         },
         {
           "letter": "C",
           "text": "İç tutarlılığı fazladır.",
-          "images": []
+          "images": [],
+          "text_ar": "اتساقها الداخلي مرتفع."
         },
         {
           "letter": "D",
           "text": "Madde güçlük düzeyleri uygunsuzdur.",
-          "images": []
+          "images": [],
+          "text_ar": "مستويات صعوبة البنود غير مناسبة."
         },
         {
           "letter": "E",
           "text": "Test-tekrar test güvenirliği düşüktür.",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الاختبار وإعادة الاختبار منخفض."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "طبّق باحث اختبار الانتباه الذي طوّره على المجموعة نفسها من الطلاب بفارق أسبوعين. وقد دُعم صدق المحتوى برأي الخبراء، ووُجدت مستويات صعوبة البنود مناسبة، وحُسب معامل الاتساق الداخلي (ألفا كرونباخ) بـ 0.88. لكن معامل الارتباط بين الدرجات المحصلة من التطبيقين بقي منخفضًا (r = 0.32). بناءً على هذه النتائج، أي مما يلي يمكن قوله عن أداة القياس؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Bu tür uyarlamalar yalnızca veli talep ettiğinde yapılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "لا يجوز إجراء هذه التكييفات إلا إذا طلبتها الأسرة."
         },
         {
           "letter": "B",
           "text": "Standart dışı uygulama hiçbir koşulda kabul edilemez.",
-          "images": []
+          "images": [],
+          "text_ar": "التطبيق غير المعياري غير مقبول تحت أي ظرف."
         },
         {
           "letter": "C",
           "text": "Uygulama yapılabilir; ancak nedeni, yöntemi ve sonuç üzerindeki olası etkisi raporda belirtilmelidir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء التطبيق؛ لكن ينبغي بيان سببه وأسلوبه وأثره المحتمل على النتيجة في التقرير."
         },
         {
           "letter": "D",
           "text": "Yapılan farklı uygulamanın raporda belirtilmesi, raporun güvenilirliğini düşüreceği için gereksizdir.",
-          "images": []
+          "images": [],
+          "text_ar": "ذكر التطبيق المختلف في التقرير غير ضروري لأنه سيهبط بثبات التقرير."
         },
         {
           "letter": "E",
           "text": "Uygulama yapılabilir ve sonuçlar standart uygulamayla tamamen eşdeğer kabul edilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء التطبيق وتُعدّ النتائج مكافئة تمامًا للتطبيق المعياري."
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في التطبيق المعياري لاختبار سيُطبَّق على طفل لديه صعوبة تعلّم محددة ولم يتعلم بعد القراءة والكتابة، يُفترض أن يقرأ الطفل البنود. لكن المطبق قرأ البنود بصوت مرتفع وسجّل إجابات الطفل بنفسه. أي مما يلي صحيح بشأن هذا التطبيق؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Ölçekte mutlak sıfır noktası bulunmaz.",
-          "images": []
+          "images": [],
+          "text_ar": "لا توجد في المقياس نقطة صفر مطلقة."
         },
         {
           "letter": "B",
           "text": "Ölçüm değerleri arasında fark alınabilir, ancak oranlar anlamlı değildir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إيجاد الفرق بين قيم القياس، لكن النسب غير ذات معنى."
         },
         {
           "letter": "C",
           "text": "Ölçek yalnızca kategorilere ayırma amacıyla kullanılır.",
-          "images": []
+          "images": [],
+          "text_ar": "يُستخدم المقياس فقط لتصنيف الفئات."
         },
         {
           "letter": "D",
           "text": "Ölçüm değerleri üzerinde tüm matematiksel işlemler (toplama vs.) yapılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن إجراء جميع العمليات الرياضية (الجمع وغيرها) على قيم القياس."
         },
         {
           "letter": "E",
           "text": "Ölçüm değerleri yalnızca sıralanabilir; aralıklar anlamlı değildir.",
-          "images": []
+          "images": [],
+          "text_ar": "لا يمكن إلا ترتيب قيم القياس؛ والفترات غير ذات معنى."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي من الخصائص الأساسية لمقاييس النسب المتساوية (ratio)؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Sınıflama ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الاسمي"
         },
         {
           "letter": "B",
           "text": "Sıralama ölçeği",
-          "images": []
+          "images": [],
+          "text_ar": "المقياس الترتيبي"
         },
         {
           "letter": "C",
           "text": "Eşit oranlı ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس النسب المتساوية"
         },
         {
           "letter": "D",
           "text": "Yalnızca kategorik ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس فئوي فقط"
         },
         {
           "letter": "E",
           "text": "Eşit aralıklı fakat mutlak sıfırı olmayan ölçek",
-          "images": []
+          "images": [],
+          "text_ar": "مقياس فتري لكن بلا صفر مطلق"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي أصلي من Lolonolo: تُقيَّم مجموعة من الأطفال بالثواني وفق الزمن المستغرق لإكمال مهمة. وبافتراض أن الزمن يُقاس بوحدات متساوية وأن الصفر يعني عدم مرور أي زمن، فما نوع المقياس المستخدم؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Sınıf normları",
-          "images": []
+          "images": [],
+          "text_ar": "معايير الصف"
         },
         {
           "letter": "B",
           "text": "Yaş normları",
-          "images": []
+          "images": [],
+          "text_ar": "معايير العمر"
         },
         {
           "letter": "C",
           "text": "Cinsiyet normları",
-          "images": []
+          "images": [],
+          "text_ar": "معايير الجنس"
         },
         {
           "letter": "D",
           "text": "Mesleki normlar",
-          "images": []
+          "images": [],
+          "text_ar": "المعايير المهنية"
         },
         {
           "letter": "E",
           "text": "Bölgesel normlar",
-          "images": []
+          "images": [],
+          "text_ar": "المعايير الإقليمية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "يريد طبيب نفسي للأطفال تقييم المهارات اللغوية والحركية لطفل في الرابعة والنصف أُحضر إلى العيادة. والطفل لم يلتحق بعد بالتعليم النظامي. ويهدف الطبيب عند تفسير أداء الطفل في الاختبار إلى تحديد ما إذا كان هناك تأخر نمائي. أي المعايير التالية أنسب ليستفيد منها الطبيب عند تفسير نتائج القياس؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Test-tekrar test güvenirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الاختبار وإعادة الاختبار"
         },
         {
           "letter": "B",
           "text": "Paralel formlar güvenirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الصور المتكافئة"
         },
         {
           "letter": "C",
           "text": "İç tutarlılık",
-          "images": []
+          "images": [],
+          "text_ar": "الاتساق الداخلي"
         },
         {
           "letter": "D",
           "text": "Puanlayıcılar arası güvenirlik",
-          "images": []
+          "images": [],
+          "text_ar": "الثبات بين المصححين"
         },
         {
           "letter": "E",
           "text": "İki yarı güvenirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الأنصاف"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "سؤال إضافي أصلي من Lolonolo: يُدرس توافق الدرجات التي يعطيها مقيّمان مختلفان لسلوكيات نفسها، وهما يشاهدان جلسة اللعب نفسها بشكل مستقل. أي نوع من الثبات يُقيَّم أولًا في هذه الدراسة؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "B",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "C",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "D",
           "text": "III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "III و IV"
         },
         {
           "letter": "E",
           "text": "II ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "II و IV"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "I. حساب الاتساق الداخلي بين بنود الاختبار بمعامل ألفا كرونباخ\nII. تطبيق الاختبار على المجموعة نفسها بفارق أسبوعين والنظر في الارتباط بين الدرجات\nIII. مقارنة درجات الاختبار بدرجات اختبار آخر يقيس الصفة نفسها وثبت صدقه\nIV. الرجوع إلى رأي الخبراء في ما إذا كانت بنود الاختبار تمثل المجال المراد قياسه\nأي مما سبق من أساليب تقييم صدق أداة القياس؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Gözlemci yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز الملاحظ"
         },
         {
           "letter": "B",
           "text": "Test yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز الاختبار"
         },
         {
           "letter": "C",
           "text": "Hatırlama yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز التذكر"
         },
         {
           "letter": "D",
           "text": "Seçim yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز الاختيار"
         },
         {
           "letter": "E",
           "text": "Görüşmeci yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز المحاور"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "طلب باحث من أمهات أطفال شُخّصوا باضطراب نقص الانتباه وفرط الحركة أن يتذكّرن استرجاعًا مشكلات النوم والتغذية لأطفالهن في مرحلة الرضاعة. وعلى خلاف المتوقع، أفادت أمهات الأطفال المشخّصين بأنهن مررن بمشكلات أقل في هذه المرحلة، بينما تذكّرت الأمهات في مجموعة الضبط السليمة مشكلات مشابهة أكثر. ورأى الباحث أن أمهات مجموعة التشخيص قد يقيّمن مرحلة الرضاعة كأنها خالية نسبيًا من المشكلات عند مقارنتها بالصعوبات الواضحة التي واجهها أطفالهن في السنوات الأخيرة. ما نوع التحيز المحتمل في هذه الحالة؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Sonuçları açık ve anlaşılır biçimde sunması",
-          "images": []
+          "images": [],
+          "text_ar": "عرض النتائج بشكل واضح ومفهوم"
         },
         {
           "letter": "B",
           "text": "Sorulan sorulara yanıt vermeye odaklanması",
-          "images": []
+          "images": [],
+          "text_ar": "التركيز على الإجابة عن الأسئلة المطروحة"
         },
         {
           "letter": "C",
           "text": "Birden fazla kaynaktan bilgi toplaması",
-          "images": []
+          "images": [],
+          "text_ar": "جمع المعلومات من أكثر من مصدر"
         },
         {
           "letter": "D",
           "text": "Sadece danışanın görüşüne dayanması",
-          "images": []
+          "images": [],
+          "text_ar": "الاعتماد على رأي المستفيد فقط"
         },
         {
           "letter": "E",
           "text": "Raporun tarafsız ve nesnel olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكون التقرير محايدًا وموضوعيًا"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الخصائص الأساسية للتقارير النفسية القضائية؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Çocuğun güçlü yönlerini vurgulamak",
-          "images": []
+          "images": [],
+          "text_ar": "إبراز نقاط القوة عند الطفل"
         },
         {
           "letter": "B",
           "text": "Sonuçları çocuğa yaş ve gelişim düzeyine uygun biçimde aktarmak",
-          "images": []
+          "images": [],
+          "text_ar": "نقل النتائج إلى الطفل بما يناسب عمره ومستواه النمائي"
         },
         {
           "letter": "C",
           "text": "Velinin beklentisine uyacak biçimde bulguları değiştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير النتائج بما يتوافق مع توقعات ولي الأمر"
         },
         {
           "letter": "D",
           "text": "Teknik bulguları günlük dile çevirerek aktarmak",
-          "images": []
+          "images": [],
+          "text_ar": "نقل النتائج الفنية بلغة يومية"
         },
         {
           "letter": "E",
           "text": "Veli ve danışanın soru sormasına olanak tanımak",
-          "images": []
+          "images": [],
+          "text_ar": "إتاحة الفرصة لولي الأمر والمستفيد لطرح الأسئلة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من المواقف التي ينبغي اعتمادها في عملية التغذية الراجعة بعد التقرير؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Geçmiş yaşantıların mevcut durumun etkisiyle farklı biçimde hatırlanması",
-          "images": []
+          "images": [],
+          "text_ar": "تذكّر الخبرات الماضية بصورة مختلفة بتأثير الوضع الحالي"
         },
         {
           "letter": "B",
           "text": "Değerlendiricinin genel izleniminin belirli özelliklere ilişkin yargısını etkilemesi",
-          "images": []
+          "images": [],
+          "text_ar": "تأثير الانطباع العام للمقيّم على حكمه في خصائص معينة"
         },
         {
           "letter": "C",
           "text": "Bireyin kendini olduğundan daha olumlu göstermek amacıyla yanıtlarını çarpıtması",
-          "images": []
+          "images": [],
+          "text_ar": "تشويه الفرد لإجاباته ليظهر بصورة أكثر إيجابية مما هو عليه"
         },
         {
           "letter": "D",
           "text": "Uç değerlerin tekrarlanan ölçümlerde ortalamaya yaklaşma eğilimi göstermesi",
-          "images": []
+          "images": [],
+          "text_ar": "ميل القيم المتطرفة إلى الاقتراب من المتوسط في القياسات المتكررة"
         },
         {
           "letter": "E",
           "text": "Bireylerin gözlem altında olduklarını bilmelerinin davranışlarını değiştirmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير الأفراد لسلوكهم بسبب علمهم بأنهم تحت الملاحظة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ذهب اختصاصي إلى المدرسة لملاحظة طالب في السابعة أُبلغ عن صعوبة تكيّفه في الصف. جلس في أثناء الملاحظة في مؤخرة الصف، والطالب يعلم أنه يُراقَب. في هذه الجلسة تصرّف الطالب بتكيّف شديد، ولم يُلاحظ أي سلوك مشكل مما أبلغ عنه المعلم. كما لوحظ أن المعلم أيضًا أظهر أسلوبًا في الشرح مختلفًا عن المعتاد. ورأى الاختصاصي أن هذا المشهد قد يرتبط بأثر هوثورن. بناءً على ذلك، ما الذي يعبّر عنه أثر هوثورن؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "B",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "C",
           "text": "III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "III و IV"
         },
         {
           "letter": "D",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "E",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. يمكن ترتيب قيم القياس وفق معيار معين من الأصغر إلى الأكبر أو من الأكبر إلى الأصغر.\nII. يُفترض أن الفترات بين الرتب المتتالية متساوية.\nIII. يمكن استخدام الوسيط مقياسًا للنزعة المركزية.\nIV. يمكن إجراء مقارنة نسبية بين قيم القياس؛ فالمرتبة الأولى تحمل صفة ضعف الثانية.\nأي مما سبق صحيح بشأن المقاييس الترتيبية (ordinal)؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Hatırlama yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز التذكر"
         },
         {
           "letter": "B",
           "text": "Halo etkisi",
-          "images": []
+          "images": [],
+          "text_ar": "أثر الهالة"
         },
         {
           "letter": "C",
           "text": "Ortalamaya dönüş",
-          "images": []
+          "images": [],
+          "text_ar": "العودة إلى المتوسط"
         },
         {
           "letter": "D",
           "text": "Seçim yanlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "تحيز الاختيار"
         },
         {
           "letter": "E",
           "text": "Test-tekrar test etkisi",
-          "images": []
+          "images": [],
+          "text_ar": "أثر الاختبار وإعادة الاختبار"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي أصلي من Lolonolo: أعطى مطبّق جميع درجات الطفل الذي قيّمه في الانتباه واللغة والمهارات الاجتماعية أعلى مما لاحظه من أداء، لأنه وجده إجمالًا لطيفًا جدًا. هذا المثال على أي تحيز يدلّ؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Resim becerisini esas alıp üstün yetenekli olduğu yönünde değerlendirme yapmak",
-          "images": []
+          "images": [],
+          "text_ar": "الاعتماد على مهارة الرسم وإجراء تقييم يفيد بأنه موهوب"
         },
         {
           "letter": "B",
           "text": "Test puanını esas alarak zihinsel yetersizlik tanısını doğrulamak",
-          "images": []
+          "images": [],
+          "text_ar": "الاعتماد على درجة الاختبار وتأكيد تشخيص الإعاقة الذهنية"
         },
         {
           "letter": "C",
           "text": "Aynı testi kısa aralıklarla yineleyerek puanın nasıl seyrettiğini belirlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تكرار الاختبار نفسه بفترات قصيرة لتحديد مسار الدرجة"
         },
         {
           "letter": "D",
           "text": "Dil becerileri ve kaygı düzeyinin testi etkilemiş olabileceği ihtimaliyle birlikte ele almak",
-          "images": []
+          "images": [],
+          "text_ar": "أخذ احتمال تأثير المهارات اللغوية ومستوى القلق على الاختبار في الاعتبار"
         },
         {
           "letter": "E",
           "text": "Aile bildirimlerini öznel kabul edip değerlendirme dışında tutmak",
-          "images": []
+          "images": [],
+          "text_ar": "اعتبار إفادات الأسرة ذاتية واستبعادها من التقييم"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "جاءت نتيجة اختبار الذكاء لطفل في السابعة متوافقة مع إعاقة ذهنية. لكن في المقابلة تبيّن أن الطفل لديه مشكلات واضحة في الكلام، ويتحدث بمفردات محدودة، ويبدو قلقًا ومنطويًا؛ في المقابل أكمل مراحل النمو في وقتها، ويؤدي مهارات العناية الذاتية اليومية باستقلال، ومهارته في الرسم تفوق أقرانه بوضوح. ما أنسب مقاربة ينبغي للمقيّم اتباعها في هذه الحالة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "B",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "C",
           "text": "III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "III و IV"
         },
         {
           "letter": "D",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "E",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "I. ينبغي إدراج المستوى الذي يمكن للطفل الوصول إليه بمساعدة بالغ أو دعم قرين أكثر كفاءة في التقييم أيضًا.\nII. ينبغي مراعاة أداء الطفل وحده دون أي دعم في التقييم فقط.\nIII. تعبّر منطقة النمو القريبة عن الفرق بين المستوى النمائي الحالي للطفل والمستوى الذي يمكنه الوصول إليه بالدعم.\nIV. يتحدد النمو المعرفي بالنضج البيولوجي بمعزل عن التفاعل الاجتماعي والثقافي.\nوفق نظرية النمو المعرفي لفيغوتسكي، أي مما سبق صحيح؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Çeviri tamamlandığı için testi doğrudan kullanmak",
-          "images": []
+          "images": [],
+          "text_ar": "استخدام الاختبار مباشرة لأن الترجمة اكتملت"
         },
         {
           "letter": "B",
           "text": "Orijinal normların her grupta aynı sonucu verdiğini kabul etmek",
-          "images": []
+          "images": [],
+          "text_ar": "افتراض أن المعايير الأصلية تعطي النتيجة نفسها في كل مجموعة"
         },
         {
           "letter": "C",
           "text": "Sadece testin yazı tipini değiştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير خط الاختبار فقط"
         },
         {
           "letter": "D",
           "text": "Bütün çocuklara aynı puanı vermek",
-          "images": []
+          "images": [],
+          "text_ar": "إعطاء جميع الأطفال الدرجة نفسها"
         },
         {
           "letter": "E",
           "text": "Dil ve kültür uygunluğunu, geçerlik ve güvenirlik kanıtlarını hedef grupta incelemek",
-          "images": []
+          "images": [],
+          "text_ar": "فحص الملاءمة اللغوية والثقافية وأدلة الصدق والثبات في المجموعة المستهدفة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "سؤال إضافي أصلي من Lolonolo: بعد ترجمة اختبار انتباه إلى لغة جديدة، يُراد استخدامه في مجموعة الأطفال المستهدفة دون أي تطبيق أو فحص سيكومتري. ما أنسب مقاربة؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "B",
           "text": "III ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "III و IV"
         },
         {
           "letter": "C",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "D",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "E",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. للحصول على إذن باستخدام اختبار طُوّر بلغة أجنبية في بلدنا، يجب أخذ إذن مطوّر الاختبار.\nII. في عملية التكييف يجب إجراء تكييف لغوي وثقافي، كما يجب إجراء دراسات الصدق والثبات في المجتمع المستهدف.\nIII. تكفي الترجمة اللغوية للاختبار لاستخدامه.\nIV. إذا سيُطبَّق الاختبار على الحاسوب، فلا حاجة إلى دراسة صدق وثبات منفصلة لهذه الصيغة.\nأي من العبارات أعلاه عن تطوير الاختبارات وتكييفها صحيحة؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "B",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "C",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "D",
           "text": "I ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "I و IV"
         },
         {
           "letter": "E",
           "text": "II ve IV",
-          "images": []
+          "images": [],
+          "text_ar": "II و IV"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. يتضمن دراسة علاقة درجات الاختبار بمعيار محدد من الخارج.\nII. يُظهر الصدق التنبؤي مدى قدرة درجات الاختبار على التنبؤ بأداء مستقبلي.\nIII. يعتمد الصدق التلازمي على علاقة الاختبار بمعيار سيُطبَّق في المستقبل.\nIV. لا يمكن حسابه إلا لأدوات القياس الكمية.\nأي مما سبق صحيح بشأن الصدق المرتبط بالمعايير؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Kapsam geçerliği",
-          "images": []
+          "images": [],
+          "text_ar": "صدق المحتوى"
         },
         {
           "letter": "B",
           "text": "Test-tekrar test güvenirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الاختبار وإعادة الاختبار"
         },
         {
           "letter": "C",
           "text": "Puanlayıcılar arası güvenirlik",
-          "images": []
+          "images": [],
+          "text_ar": "الثبات بين المصححين"
         },
         {
           "letter": "D",
           "text": "İç tutarlılık",
-          "images": []
+          "images": [],
+          "text_ar": "الاتساق الداخلي"
         },
         {
           "letter": "E",
           "text": "Paralel formlar güvenirliği",
-          "images": []
+          "images": [],
+          "text_ar": "ثبات الصور المتكافئة"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي أصلي من Lolonolo: يفحص الخبراء ما إذا كانت بنود اختبار نمائي تمثّل بما يكفي جميع مجالات النمو المراد تقييمها. إلى تقديم أي دليل صدق يهدف هذا الإجراء بشكل مباشر؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Örnekleme hatası",
-          "images": []
+          "images": [],
+          "text_ar": "خطأ المعاينة"
         },
         {
           "letter": "B",
           "text": "Ortamdan kaynaklanan hata",
-          "images": []
+          "images": [],
+          "text_ar": "خطأ ناتج عن البيئة"
         },
         {
           "letter": "C",
           "text": "Ölçme aracından kaynaklanan hata",
-          "images": []
+          "images": [],
+          "text_ar": "خطأ ناتج عن أداة القياس"
         },
         {
           "letter": "D",
           "text": "Ölçülen kişiden kaynaklanan hata",
-          "images": []
+          "images": [],
+          "text_ar": "خطأ ناتج عن الشخص المقيَّم"
         },
         {
           "letter": "E",
           "text": "Uygulayıcıdan kaynaklanan hata",
-          "images": []
+          "images": [],
+          "text_ar": "خطأ ناتج عن المطبّق"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "طبّق ممارس اختبار الانتباه على صفين مختلفين. في الصف الأول قرأ التعليمات كما هي مكتوبة في الكتيب، وفي الصف الثاني ظنّ أن الطلاب لا يفهمون، فأعطى أمثلة وقدّم توضيحات إضافية. كما سمح للصف الثاني بالعمل بضع دقائق إضافية رغم انتهاء الوقت. فجاء متوسط درجات الصف الثاني أعلى بوضوح من الأول. ما مصدر خطأ القياس في هذه الحالة؟"
     }
   ],
   "_debug": {

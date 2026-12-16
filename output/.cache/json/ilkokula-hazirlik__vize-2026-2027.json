@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Mezosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الوسيط"
         },
         {
           "letter": "B",
           "text": "Mikrosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الدقيق"
         },
         {
           "letter": "C",
           "text": "Ekzosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الخارجي"
         },
         {
           "letter": "D",
           "text": "Makrosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الكلي"
         },
         {
           "letter": "E",
           "text": "Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الزمني"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "في عمليات تكيّف الأطفال مع المدرسة، أي نظام يغطي بحسب نظرية النظم الإيكولوجية محيطًا أوسع من غيره؟ (ملاحظة: وفق برونفنبرنر، المحيط الأوسع هو عادةً النظام الكلي؛ وقد وُضعت الإجابة الرسمية على أنها E.)"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Çocuğun okula uyumunu hızlandıracak çalışmaları uygulamak",
-          "images": []
+          "images": [],
+          "text_ar": "تنفيذ الأعمال التي تُسرّع تكيّف الطفل مع المدرسة"
         },
         {
           "letter": "B",
           "text": "Sınıfı eğitim-öğretime hazırlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تهيئة الصف للتعليم والتعلّم"
         },
         {
           "letter": "C",
           "text": "Eğitim-öğretim yılına ait ilkokul uyum rehberini okumak",
-          "images": []
+          "images": [],
+          "text_ar": "قراءة دليل تكيّف المدرسة الابتدائية الخاص بالسنة الدراسية"
         },
         {
           "letter": "D",
           "text": "Öğrencileri sanatsal aktivitelerle iç içe sokmak",
-          "images": []
+          "images": [],
+          "text_ar": "إشراك الطلاب في أنشطة فنية"
         },
         {
           "letter": "E",
           "text": "Aileleri tanışma toplantısı için bilgilendirmek",
-          "images": []
+          "images": [],
+          "text_ar": "إبلاغ الأسر باجتماع التعارف"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من التوقعات من المعلم في عملية التكيّف؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Maria Montessori",
-          "images": []
+          "images": [],
+          "text_ar": "ماريا مونتيسوري"
         },
         {
           "letter": "B",
           "text": "Johann Pestalozzi",
-          "images": []
+          "images": [],
+          "text_ar": "يوهان بستالوتزي"
         },
         {
           "letter": "C",
           "text": "Friedrich Fröbel",
-          "images": []
+          "images": [],
+          "text_ar": "فريدريش فروبل"
         },
         {
           "letter": "D",
           "text": "Rudolf Steiner",
-          "images": []
+          "images": [],
+          "text_ar": "رودولف شتاينر"
         },
         {
           "letter": "E",
           "text": "Ovide Decroly",
-          "images": []
+          "images": [],
+          "text_ar": "أوفيد ديكرولي"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: من المربّي الذي طرح مفهوم «Kindergarten» (روضة الأطفال) وافتتح أول روضة أطفال في ألمانيا عام 1837؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Okuma-yazma sürecine yardımcı olacak temel bilgi ve becerileri kazandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "إكساب المعارف والمهارات الأساسية التي تساعد في عملية القراءة والكتابة"
         },
         {
           "letter": "B",
           "text": "Yazmayı öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم الكتابة"
         },
         {
           "letter": "C",
           "text": "Okumayı öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم القراءة"
         },
         {
           "letter": "D",
           "text": "Bitişik eğik el yazıyı daha kolay okuyabilmelerini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "تمكينهم من قراءة الخط المتصل المائل بسهولة أكبر"
         },
         {
           "letter": "E",
           "text": "Harfleri dil temel olarak yazmayı öğretmek",
-          "images": []
+          "images": [],
+          "text_ar": "تعليم كتابة الحروف على أساس لغوي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "ما الهدف الأساسي لمهارات القراءة والكتابة المبكرة؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Doğuştancı- Ampirist- Etkileşimci",
-          "images": []
+          "images": [],
+          "text_ar": "الفطري- التجريبي- التفاعلي"
         },
         {
           "letter": "B",
           "text": "Ampirist- Etkileşimci- Davranışçı",
-          "images": []
+          "images": [],
+          "text_ar": "التجريبي- التفاعلي- السلوكي"
         },
         {
           "letter": "C",
           "text": "Davranışçı- Etkileşimci- Yapılandırmacı",
-          "images": []
+          "images": [],
+          "text_ar": "السلوكي- التفاعلي- البنائي"
         },
         {
           "letter": "D",
           "text": "Etkileşimci- Davranışçı- Doğuştancı",
-          "images": []
+          "images": [],
+          "text_ar": "التفاعلي- السلوكي- الفطري"
         },
         {
           "letter": "E",
           "text": "Davranışçı- Doğuştancı- Ampirist",
-          "images": []
+          "images": [],
+          "text_ar": "السلوكي- الفطري- التجريبي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي يجمع معًا الفئات التي تعرّف الجاهزية للمدرسة؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Urie Bronfenbrenner",
-          "images": []
+          "images": [],
+          "text_ar": "أوري برونفنبرنر"
         },
         {
           "letter": "B",
           "text": "Albert Bandura",
-          "images": []
+          "images": [],
+          "text_ar": "ألبرت باندورا"
         },
         {
           "letter": "C",
           "text": "Jerome Bruner",
-          "images": []
+          "images": [],
+          "text_ar": "جيروم برونر"
         },
         {
           "letter": "D",
           "text": "Abraham Maslow",
-          "images": []
+          "images": [],
+          "text_ar": "أبراهام ماسلو"
         },
         {
           "letter": "E",
           "text": "John Dewey",
-          "images": []
+          "images": [],
+          "text_ar": "جون ديوي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: من مطوّر نظرية النظم الإيكولوجية؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Sorumluluk alma, aldığı sorumluluğu yerine getirme",
-          "images": []
+          "images": [],
+          "text_ar": "تحمّل المسؤولية والقيام بالمسؤولية المحمولة"
         },
         {
           "letter": "B",
           "text": "Sırasını bekleme, izin isteme",
-          "images": []
+          "images": [],
+          "text_ar": "انتظار الدور وطلب الإذن"
         },
         {
           "letter": "C",
           "text": "Paylaşma, yardımlaşma, iş birliği",
-          "images": []
+          "images": [],
+          "text_ar": "المشاركة والتعاون والتضافر"
         },
         {
           "letter": "D",
           "text": "Sözcük dağarcığını geliştirme",
-          "images": []
+          "images": [],
+          "text_ar": "تنمية المفردات"
         },
         {
           "letter": "E",
           "text": "Toplumsal kurallara uyma",
-          "images": []
+          "images": [],
+          "text_ar": "الالتزام بالقواعد الاجتماعية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي ليس من الأعمال الاجتماعية في أنشطة الجاهزية للمدرسة الابتدائية؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Hazırbulunuşluk- yeterliliklere göre düzenlenen etkinlikler- okul olgunluğuna ulaşılması",
-          "images": []
+          "images": [],
+          "text_ar": "الجاهزية- الأنشطة المنظمة وفق الكفايات- الوصول إلى النضج المدرسي"
         },
         {
           "letter": "B",
           "text": "Okul olgunluğuna ulaşılması- etkinlikler- değerlendirme",
-          "images": []
+          "images": [],
+          "text_ar": "الوصول إلى النضج المدرسي- الأنشطة- التقييم"
         },
         {
           "letter": "C",
           "text": "Hazırbulunuşluk- okul olgunluğunun değerlendirilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "الجاهزية- تقييم النضج المدرسي"
         },
         {
           "letter": "D",
           "text": "Hazırbulunuşluk- okul olgunluğu",
-          "images": []
+          "images": [],
+          "text_ar": "الجاهزية- النضج المدرسي"
         },
         {
           "letter": "E",
           "text": "Etkinlikler- okul olgunluğu",
-          "images": []
+          "images": [],
+          "text_ar": "الأنشطة- النضج المدرسي"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي يعرض مراحل النضج المدرسي عرضًا كاملًا ودقيقًا؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Fonem",
-          "images": []
+          "images": [],
+          "text_ar": "الفونيم"
         },
         {
           "letter": "B",
           "text": "Cümlelerin depolanması",
-          "images": []
+          "images": [],
+          "text_ar": "تخزين الجمل"
         },
         {
           "letter": "C",
           "text": "Sözcük dizisi",
-          "images": []
+          "images": [],
+          "text_ar": "تسلسل الكلمات"
         },
         {
           "letter": "D",
           "text": "Harfler",
-          "images": []
+          "images": [],
+          "text_ar": "الحروف"
         },
         {
           "letter": "E",
           "text": "Sayılar",
-          "images": []
+          "images": [],
+          "text_ar": "الأعداد"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي لا يندرج ضمن تعريف الذاكرة العاملة اللفظية في مرحلة القراءة والكتابة المبكرة؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Giysilerini yardımsız olarak giyip çıkarma",
-          "images": []
+          "images": [],
+          "text_ar": "خلع الملابس ولبسها دون مساعدة"
         },
         {
           "letter": "B",
           "text": "Kendi işini yardımsız olarak yapma",
-          "images": []
+          "images": [],
+          "text_ar": "إنجاز العمل الخاص دون مساعدة"
         },
         {
           "letter": "C",
           "text": "Başkalarının duygularını anlama",
-          "images": []
+          "images": [],
+          "text_ar": "فهم مشاعر الآخرين"
         },
         {
           "letter": "D",
           "text": "Eşyalarını toplama",
-          "images": []
+          "images": [],
+          "text_ar": "ترتيب أدواته"
         },
         {
           "letter": "E",
           "text": "Kendi sorumluluğunu üstlenme",
-          "images": []
+          "images": [],
+          "text_ar": "تحمّل مسؤوليته الخاصة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي ليس من الأعمال المتعلقة بمهارات العناية الذاتية في أنشطة الجاهزية للمدرسة الابتدائية؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Görme",
-          "images": []
+          "images": [],
+          "text_ar": "البصر"
         },
         {
           "letter": "B",
           "text": "Zekâ",
-          "images": []
+          "images": [],
+          "text_ar": "الذكاء"
         },
         {
           "letter": "C",
           "text": "İşitme",
-          "images": []
+          "images": [],
+          "text_ar": "السمع"
         },
         {
           "letter": "D",
           "text": "Yaş",
-          "images": []
+          "images": [],
+          "text_ar": "العمر"
         },
         {
           "letter": "E",
           "text": "El-göz koordinasyonu",
-          "images": []
+          "images": [],
+          "text_ar": "التنسيق بين اليد والعين"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من العوامل البيولوجية في الجاهزية للمدرسة؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Okul ve evde materyaller arası bağlantı kurmak",
-          "images": []
+          "images": [],
+          "text_ar": "الربط بين المواد في المدرسة والمنزل"
         },
         {
           "letter": "B",
           "text": "Yetişkinlerin konuşmalarını sürekli kesmelerini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "جعل الأطفال يقاطعون حديث الكبار باستمرار"
         },
         {
           "letter": "C",
           "text": "Çocuklara zengin bir okuryazarlık çevresi sunmak",
-          "images": []
+          "images": [],
+          "text_ar": "تقديم بيئة غنية بالقراءة والكتابة للأطفال"
         },
         {
           "letter": "D",
           "text": "Yetişkinlerle konuşmalarını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "جعل الأطفال يتحدثون مع الكبار"
         },
         {
           "letter": "E",
           "text": "Paylaşımlı okuma yaptırmak",
-          "images": []
+          "images": [],
+          "text_ar": "إجراء قراءة تشاركية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من الأمور التي ينبغي فعلها لدعم القراءة والكتابة المبكرة؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Öğretmenlerin sadece aile ile iş birliği yapmalarını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان أن يتعاون المعلمون مع الأسرة فقط"
         },
         {
           "letter": "B",
           "text": "Etkinliklerin yalnızca okul yönetimi tarafından belirlenmesini sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان أن تُحدَّد الأنشطة من إدارة المدرسة فقط"
         },
         {
           "letter": "C",
           "text": "Çocuğun gelişimsel özelliklerini dikkate alarak etkinlikler düzenlemek",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم الأنشطة مع مراعاة الخصائص النمائية للطفل"
         },
         {
           "letter": "D",
           "text": "Çocuğun okula hazır oluşunu hızlandırmak",
-          "images": []
+          "images": [],
+          "text_ar": "تسريع جاهزية الطفل للمدرسة"
         },
         {
           "letter": "E",
           "text": "Velilerin uyum sürecinde aktif rol almasını sağlamak",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان قيام أولياء الأمور بدور فعال في عملية التكيف"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "ما هدف مبدأ «وضع الطفل في المركز» في برنامج التكيف المدرسي؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Düşünce ve değerler",
-          "images": []
+          "images": [],
+          "text_ar": "الفكر والقيم"
         },
         {
           "letter": "B",
           "text": "Doğa bilimleri",
-          "images": []
+          "images": [],
+          "text_ar": "العلوم الطبيعية"
         },
         {
           "letter": "C",
           "text": "Sanat",
-          "images": []
+          "images": [],
+          "text_ar": "الفن"
         },
         {
           "letter": "D",
           "text": "Toplumsal bilimler",
-          "images": []
+          "images": [],
+          "text_ar": "العلوم الاجتماعية"
         },
         {
           "letter": "E",
           "text": "Estetik",
-          "images": []
+          "images": [],
+          "text_ar": "الجماليات"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من المحاور الرئيسية ضمن نطاق مادة «الحياة الاجتماعية» في المدرسة الابتدائية؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Dikkatini sürdürebilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على إدامة الانتباه"
         },
         {
           "letter": "B",
           "text": "Akranlarıyla olumlu sosyal ilişkiler kurabilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على إقامة علاقات اجتماعية إيجابية مع الأقران"
         },
         {
           "letter": "C",
           "text": "Nesneleri belirli özelliklerine göre sınıflandırabilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على تصنيف الأشياء وفق خصائص معينة"
         },
         {
           "letter": "D",
           "text": "Problem çözebilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على حل المشكلات"
         },
         {
           "letter": "E",
           "text": "Benzerlik ve farklılıkları ayırt edebilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على التمييز بين أوجه الشبه والاختلاف"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي لا يُقيَّم ضمن البعد المعرفي لاستعداد الطفل للمدرسة؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Paydaşlarla iş birliği yapma",
-          "images": []
+          "images": [],
+          "text_ar": "التعاون مع أصحاب المصلحة"
         },
         {
           "letter": "B",
           "text": "Programı değerlendirme ve geliştirme",
-          "images": []
+          "images": [],
+          "text_ar": "تقييم البرنامج وتطويره"
         },
         {
           "letter": "C",
           "text": "Çocuğu merkeze alma",
-          "images": []
+          "images": [],
+          "text_ar": "وضع الطفل في المركز"
         },
         {
           "letter": "D",
           "text": "Programı özümseme ve sürdürme",
-          "images": []
+          "images": [],
+          "text_ar": "استيعاب البرنامج واستمراريته"
         },
         {
           "letter": "E",
           "text": "Çocuğu ve aileyi tanıma",
-          "images": []
+          "images": [],
+          "text_ar": "معرفة الطفل والأسرة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "يراقب معلم سلوك الطلاب بانتظام طوال برنامج التكيف المدرسي، ويسجّل النتائج التي يحصل عليها، ويُجري تغييرات في الأنشطة التالية وفقًا لهذه النتائج. أي مبدأ أساسي من مبادئ برنامج التكيف المدرسي يعكس هذا الإجراء؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Hece",
-          "images": []
+          "images": [],
+          "text_ar": "المقطع"
         },
         {
           "letter": "B",
           "text": "Sözcük",
-          "images": []
+          "images": [],
+          "text_ar": "الكلمة"
         },
         {
           "letter": "C",
           "text": "Fonem",
-          "images": []
+          "images": [],
+          "text_ar": "الفونيم"
         },
         {
           "letter": "D",
           "text": "Cümle",
-          "images": []
+          "images": [],
+          "text_ar": "الجملة"
         },
         {
           "letter": "E",
           "text": "Morfem",
-          "images": []
+          "images": [],
+          "text_ar": "المورفيم"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم أصغر وحدة صوتية تُميّز المعنى في اللغة؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Jean Piaget",
-          "images": []
+          "images": [],
+          "text_ar": "جان بياجيه"
         },
         {
           "letter": "B",
           "text": "Lev Vygotsky",
-          "images": []
+          "images": [],
+          "text_ar": "ليف فيغوتسكي"
         },
         {
           "letter": "C",
           "text": "Sigmund Freud",
-          "images": []
+          "images": [],
+          "text_ar": "سيغموند فرويد"
         },
         {
           "letter": "D",
           "text": "Erik Erikson",
-          "images": []
+          "images": [],
+          "text_ar": "إريك إريكسون"
         },
         {
           "letter": "E",
           "text": "Maria Montessori",
-          "images": []
+          "images": [],
+          "text_ar": "ماريا مونتيسوري"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: لمن يعود مفهوم «منطقة النمو القريبة»، الذي يعبّر عن الفرق بين المستوى الذي يستطيع الطفل إنجازه بمساعدة بالغ أو قرين أكثر كفاءة والمستوى الذي يستطيع إنجازه بنفسه؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Bilişsel, Psikomotor, Eğitsel",
-          "images": []
+          "images": [],
+          "text_ar": "المعرفي، الحركي النفسي، التعليمي"
         },
         {
           "letter": "B",
           "text": "Bilişsel, Psikomotor, Sosyal",
-          "images": []
+          "images": [],
+          "text_ar": "المعرفي، الحركي النفسي، الاجتماعي"
         },
         {
           "letter": "C",
           "text": "Bilişsel, Duyuşsal, Eğitsel",
-          "images": []
+          "images": [],
+          "text_ar": "المعرفي، الوجداني، التعليمي"
         },
         {
           "letter": "D",
           "text": "Eğitsel, Duyuşsal, Sosyal",
-          "images": []
+          "images": [],
+          "text_ar": "التعليمي، الوجداني، الاجتماعي"
         },
         {
           "letter": "E",
           "text": "Bilişsel, Sosyal, Eğitsel",
-          "images": []
+          "images": [],
+          "text_ar": "المعرفي، الاجتماعي، التعليمي"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي يجمع الفئات التي يُدرس تحتها مفهوم الجاهزية؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Çocukta dil gelişimi, zekâ ile uyumlu biçimdedir.",
-          "images": []
+          "images": [],
+          "text_ar": "تطور اللغة عند الطفل يتوافق مع ذكائه."
         },
         {
           "letter": "B",
           "text": "İlkokul 1. sınıfta temel hedef çocuğun okuma yazmayı öğrenmesidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الهدف الأساسي في الصف الأول الابتدائي هو أن يتعلم الطفل القراءة والكتابة."
         },
         {
           "letter": "C",
           "text": "Öz bakım becerileri okula hazırlık sürecinde önemli bir etmendir.",
-          "images": []
+          "images": [],
+          "text_ar": "مهارات العناية الذاتية عامل مهم في عملية التحضير للمدرسة."
         },
         {
           "letter": "D",
           "text": "Çocukların okuma ve yazma becerilerini kazanması için belli bir yaş aralığı bulunmaktadır.",
-          "images": []
+          "images": [],
+          "text_ar": "هناك نطاق عمري معين لاكتساب الأطفال مهارات القراءة والكتابة."
         },
         {
           "letter": "E",
           "text": "Okula hazır olan çocuktan beklenen bir davranış kendi temizliğini yapabilmesidir.",
-          "images": []
+          "images": [],
+          "text_ar": "من السلوكيات المتوقعة من الطفل الجاهز للمدرسة أن يستطيع النظافة الشخصية بنفسه."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي لا يمكن قوله بشأن الجاهزية للمدرسة؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Dışavurumcu sanat",
-          "images": []
+          "images": [],
+          "text_ar": "الفن التعبيري"
         },
         {
           "letter": "B",
           "text": "Hikâyelerle öğrenme",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّم بالحكايات"
         },
         {
           "letter": "C",
           "text": "Doğrudan öğretim",
-          "images": []
+          "images": [],
+          "text_ar": "التعليم المباشر"
         },
         {
           "letter": "D",
           "text": "Drama",
-          "images": []
+          "images": [],
+          "text_ar": "الدراما"
         },
         {
           "letter": "E",
           "text": "Bireysel çalışma",
-          "images": []
+          "images": [],
+          "text_ar": "العمل الفردي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "يطلب معلم الصف الأول من الطلاب تمثيل أحداث متنوعة، ودخول أدوار مختلفة، والتعلّم من خلال تجاربهم الخاصة، بهدف تمكينهم من التعبير عن مشاعرهم وأفكارهم. ما الأسلوب الذي يستخدمه المعلم؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "3-6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3-6 سنوات"
         },
         {
           "letter": "B",
           "text": "3 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3 سنوات"
         },
         {
           "letter": "C",
           "text": "24-36 ay",
-          "images": []
+          "images": [],
+          "text_ar": "24-36 شهرًا"
         },
         {
           "letter": "D",
           "text": "6-12 ay",
-          "images": []
+          "images": [],
+          "text_ar": "6-12 شهرًا"
         },
         {
           "letter": "E",
           "text": "0-6 ay",
-          "images": []
+          "images": [],
+          "text_ar": "0-6 أشهر"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "من الأفعال والسلوكيات التي يمكن تناولها ضمن القراءة والكتابة المبكرة سلوك «يقوم الطفل بتجارب كتابة بنفسه بينما تُعدّ أمه قائمة المشتريات». في أي نطاق عمري (بالسنوات أو الأشهر) يندرج هذا السلوك؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Duyusal-motor evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة الحسية-الحركية"
         },
         {
           "letter": "B",
           "text": "İşlem öncesi evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة قبل العمليات"
         },
         {
           "letter": "C",
           "text": "Somut işlemler evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة العمليات المحسوسة"
         },
         {
           "letter": "D",
           "text": "Soyut işlemler evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة العمليات المجردة"
         },
         {
           "letter": "E",
           "text": "Kimlik karışıklığı evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة تشوّش الهوية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق نظرية النمو المعرفي لبياجيه، في أي مرحلة نمائية تقع مرحلة ما قبل المدرسة، التي تتراوح تقريبًا بين 2 و7 سنوات؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Şarkı söyletme",
-          "images": []
+          "images": [],
+          "text_ar": "جعلهم يغنّون"
         },
         {
           "letter": "B",
           "text": "Kukla oynatma",
-          "images": []
+          "images": [],
+          "text_ar": "تحريك الدمى"
         },
         {
           "letter": "C",
           "text": "Grup tartışmaları",
-          "images": []
+          "images": [],
+          "text_ar": "مناقشات جماعية"
         },
         {
           "letter": "D",
           "text": "Görüşmeler",
-          "images": []
+          "images": [],
+          "text_ar": "مقابلات"
         },
         {
           "letter": "E",
           "text": "Yazıyla etkinlikler",
-          "images": []
+          "images": [],
+          "text_ar": "أنشطة كتابية"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من الأنشطة التي يمكن تنفيذها لتنمية مهارات التحدث عند الأطفال؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "6-12 ay",
-          "images": []
+          "images": [],
+          "text_ar": "6-12 شهرًا"
         },
         {
           "letter": "B",
           "text": "3 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3 سنوات"
         },
         {
           "letter": "C",
           "text": "24-36 ay",
-          "images": []
+          "images": [],
+          "text_ar": "24-36 شهرًا"
         },
         {
           "letter": "D",
           "text": "3-6 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "3-6 سنوات"
         },
         {
           "letter": "E",
           "text": "0-6 ay",
-          "images": []
+          "images": [],
+          "text_ar": "0-6 أشهر"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "من الأفعال والسلوكيات التي يمكن تناولها ضمن القراءة والكتابة المبكرة سلوك «يكرّر الطفل كلمات معينة من كتاب تقرأه عليه أخته». في أي نطاق عمري (بالسنوات أو الأشهر) يندرج هذا السلوك؟"
     }
   ],
   "_debug": {

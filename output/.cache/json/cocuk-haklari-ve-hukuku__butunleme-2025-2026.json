@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "Çocuğun ruhsal gelişimini karşılayacak nitelikte olmaları",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكونوا مؤهلين لتلبية النمو النفسي للطفل"
         },
         {
           "letter": "B",
           "text": "Çocuğun bakımını karşılayacak nitelikte olmaları",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكونوا مؤهلين لتلبية رعاية الطفل"
         },
         {
           "letter": "C",
           "text": "Çocuğun bedensel gelişimini karşılayacak nitelikte olmaları",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكونوا مؤهلين لتلبية النمو الجسدي للطفل"
         },
         {
           "letter": "D",
           "text": "Çocuğun refah içerisinde olmasını sağlayacak maddi varlığa sahip olmaları",
-          "images": []
+          "images": [],
+          "text_ar": "أن يمتلكوا القدرة المادية الكفيلة بضمان رفاهية الطفل"
         },
         {
           "letter": "E",
           "text": "Çocuğun eğitimini karşılayacak nitelikte olmaları",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكونوا مؤهلين لتلبية تعليم الطفل"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي من الخصائص التي يجب توفرها في المتبنّي تبقى في المرتبة الثانية مقارنة بغيرها، وفقًا لمبدأ المصلحة العليا للطفل؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Tedbir nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "النفقة الاحترازية"
         },
         {
           "letter": "B",
           "text": "Yoksulluk nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة الفقر"
         },
         {
           "letter": "C",
           "text": "Yardım nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة الإعانة"
         },
         {
           "letter": "D",
           "text": "Bakım nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة الرعاية"
         },
         {
           "letter": "E",
           "text": "İştirak nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة المشاركة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من أنواع النفقة المدفوعة للأطفال؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Tam doğum, doğan çocuğun tüm organlarının eksiksiz ve tam olması demektir.",
-          "images": []
+          "images": [],
+          "text_ar": "الولادة الكاملة تعني أن جميع أعضاء الطفل المولود كاملة وسليمة."
         },
         {
           "letter": "B",
           "text": "TMK'ya göre kişilik tam ve sağ olarak doğma ile başlar.",
-          "images": []
+          "images": [],
+          "text_ar": "وفقًا للقانون المدني التركي (TMK)، تبدأ الشخصية بالولادة كاملة وحية."
         },
         {
           "letter": "C",
           "text": "Sağ doğum çocuğun anneden ayrılarak bir süre hayatta kalmasıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "الولادة الحية هي أن يبقى الطفل حيًا مدة من الزمن بعد انفصاله عن أمه."
         },
         {
           "letter": "D",
           "text": "Sağ doğan çocuk geçmişe etkili olarak hak ehliyetini kazanır.",
-          "images": []
+          "images": [],
+          "text_ar": "الطفل المولود حيًا يكتسب أهلية الحقوق بأثر رجعي."
         },
         {
           "letter": "E",
           "text": "Çocuğun kişilik kazanabilmesi için anneden tamamen ayrılması gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "لكي يكتسب الطفل الشخصية، يجب أن ينفصل تمامًا عن أمه."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "فيما يتعلق ببداية الشخصية القانونية، أي مما يلي خطأ؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "İkişer aylık dönemlerde",
-          "images": []
+          "images": [],
+          "text_ar": "كل شهرين"
         },
         {
           "letter": "B",
           "text": "Dörder aylık dönemlerde",
-          "images": []
+          "images": [],
+          "text_ar": "كل أربعة أشهر"
         },
         {
           "letter": "C",
           "text": "Birer aylık dönemlerde",
-          "images": []
+          "images": [],
+          "text_ar": "كل شهر"
         },
         {
           "letter": "D",
           "text": "Üçer aylık dönemlerde",
-          "images": []
+          "images": [],
+          "text_ar": "كل ثلاثة أشهر"
         },
         {
           "letter": "E",
           "text": "İkişer haftalık dönemlerde",
-          "images": []
+          "images": [],
+          "text_ar": "كل أسبوعين"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "في ما يتعلق بخطر الطفل المصاب بمرض عقلي على المجتمع ومقدار هذا الخطر، كم من الوقت كحد أقصى يجب إبلاغ المحكمة أو قاضي الطفل بالمعلومات؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Evlat edinilecek kişinin çocuk olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكون المتبنّى قاصرًا (طفلًا)"
         },
         {
           "letter": "B",
           "text": "Evlat edinenin diğer çocuklarının haklarının zedelenmemesi",
-          "images": []
+          "images": [],
+          "text_ar": "ألا تتضرر حقوق أطفال المتبنّي الآخرين"
         },
         {
           "letter": "C",
           "text": "Küçüğün evlat edinilmeden önce evlat edinecekler tarafından bir yıl süre ile bakılmış ve eğitilmiş olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكون القاصر قد رُعي وعُلّم من قِبل المتبنّين لمدة سنة قبل التبني"
         },
         {
           "letter": "D",
           "text": "Evlat edinmenin küçüğün üstün yararına uygun olması",
-          "images": []
+          "images": [],
+          "text_ar": "أن يكون التبني متوافقًا مع المصلحة العليا للقاصر"
         },
         {
           "letter": "E",
           "text": "Evlat edinenlerin başka küçük çocuklarının olmaması",
-          "images": []
+          "images": [],
+          "text_ar": "ألا يكون للمتبنّين أطفال قُصّر آخرون"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من الشروط العامة اللازمة لتبني القُصّر؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Danışmanlık tedbiri",
-          "images": []
+          "images": [],
+          "text_ar": "تدبير الإرشاد"
         },
         {
           "letter": "B",
           "text": "Eğitim tedbiri",
-          "images": []
+          "images": [],
+          "text_ar": "تدبير التعليم"
         },
         {
           "letter": "C",
           "text": "Bakım tedbiri",
-          "images": []
+          "images": [],
+          "text_ar": "تدبير الرعاية"
         },
         {
           "letter": "D",
           "text": "Cezalandırma tedbiri",
-          "images": []
+          "images": [],
+          "text_ar": "تدبير العقاب"
         },
         {
           "letter": "E",
           "text": "Sağlık ve barınma tedbiri",
-          "images": []
+          "images": [],
+          "text_ar": "تدبير الصحة والإسكان"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "سؤال إضافي من Lolonolo: في المادة 5 من قانون حماية الطفل رقم 5395، أي مما يلي ليس من «التدابير الوقائية والداعمة» التي يجوز للمحكمة أن تحكم بها بشأن الأطفال المحتاجين إلى الحماية أو الأطفال المسحوبين إلى الجريمة؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "21 saat",
-          "images": []
+          "images": [],
+          "text_ar": "21 ساعة"
         },
         {
           "letter": "B",
           "text": "14 saat",
-          "images": []
+          "images": [],
+          "text_ar": "14 ساعة"
         },
         {
           "letter": "C",
           "text": "35 saat",
-          "images": []
+          "images": [],
+          "text_ar": "35 ساعة"
         },
         {
           "letter": "D",
           "text": "30 saat",
-          "images": []
+          "images": [],
+          "text_ar": "30 ساعة"
         },
         {
           "letter": "E",
           "text": "28 saat",
-          "images": []
+          "images": [],
+          "text_ar": "28 ساعة"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "ما الحد الأقصى لساعات عمل الأطفال العاملين في أنشطة الفن والثقافة والإعلان في الأسبوع؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "14 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "14 سنة"
         },
         {
           "letter": "B",
           "text": "15 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "15 سنة"
         },
         {
           "letter": "C",
           "text": "18 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "18 سنة"
         },
         {
           "letter": "D",
           "text": "17 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "17 سنة"
         },
         {
           "letter": "E",
           "text": "16 yaş",
-          "images": []
+          "images": [],
+          "text_ar": "16 سنة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "كم سنة يجب إتمامها لعقد عقد الميراث؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Kusur sorumluluğu denildiğinde kural olarak kast sorumluluğu akla gelir.",
-          "images": []
+          "images": [],
+          "text_ar": "عندما يُقال مسؤولية الخطأ، يتبادر إلى الذهن كقاعدة مسؤولية العمد."
         },
         {
           "letter": "B",
           "text": "Ceza hukukuna hakim olan ilke kusur sorumluluğu ilkesidir.",
-          "images": []
+          "images": [],
+          "text_ar": "المبدأ السائد في قانون العقوبات هو مبدأ مسؤولية الخطأ."
         },
         {
           "letter": "C",
           "text": "Ceza hukukunda yer almayan sorumluluk türlerinden birisi de kusursuz sorumluluktur.",
-          "images": []
+          "images": [],
+          "text_ar": "من أنواع المسؤولية غير الموجودة في قانون العقوبات المسؤولية بلا خطأ."
         },
         {
           "letter": "D",
           "text": "Kast için \"hukuka aykırılığı bilmek\" ve \"hukuka aykırı sonucu istemek\" unsurlarından birinin varlığı yeterlidir.",
-          "images": []
+          "images": [],
+          "text_ar": "يكفي في العمد وجود أحد عنصري «معرفة المخالفة القانونية» و«إرادة النتيجة المخالفة للقانون»."
         },
         {
           "letter": "E",
           "text": "Kural olarak failin taksir nedeni ile cezalandırılabilmesi için bunun kanunda açıkça belirtilmesi gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "كقاعدة، لكي يُعاقب الفاعل بسبب الإهمال، يجب أن ينص القانون على ذلك صراحة."
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "فيما يتعلق بالخطأ (الذنب)، أي مما يلي خطأ؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "Görgü kuralları yeme, içme, giyinme gibi insanın günlük yaşantısında uyması gereken kurallar ile bayram ve tören gibi topluluklarda uyması gereken kurallardan oluşur.",
-          "images": []
+          "images": [],
+          "text_ar": "تتكون قواعد الآداب من قواعد يجب على الإنسان اتباعها في حياته اليومية كالأكل والشرب واللباس، ومن قواعد يجب اتباعها في المناسبات كالأعياد والاحتفالات."
         },
         {
           "letter": "B",
           "text": "Hukuk kuralları diğer sosyal düzen kuralları gibi içerisinde yaşanılan toplumda düzeni sağlamaya yönelik olan kurallardır. Bu kuralların en önemli özelliği maddi müeyyideye bağlı olmasıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد القانونية، كغيرها من قواعد النظام الاجتماعي، تهدف إلى تحقيق النظام في المجتمع الذي تُعاش فيه. وأهم خصائصها ارتباطها بجزاء مادي."
         },
         {
           "letter": "C",
           "text": "Ahlak kuralları içerisinde yaşanılan toplumda iyi ve kötü şeklinde oluşan değer yargılarına göre yapılması gereken ya da yapılmaması gereken davranışlara yönelik kurallar bütünüdür.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الأخلاقية هي مجموعة قواعد تتعلق بالسلوكيات التي ينبغي أو لا ينبغي القيام بها وفق أحكام القيمة المتكونة في المجتمع بصيغة الخير والشر."
         },
         {
           "letter": "D",
           "text": "Örf adet kuralları, toplumda ortaya çıkış zamanı bilinmeyecek kadar eski olup tekrarlana gelen ve bu sebeple toplumun bu kurallara uymayı zorunluluk olarak kabul ettiği kurallar şeklinde tanımlanabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تعريف قواعد العرف والعادة بأنها قواعد قديمة قدمًا بحيث لا يُعرف زمن ظهورها في المجتمع، وتتكرر، ولذلك يعتبر المجتمع الالتزام بها أمرًا واجبًا."
         },
         {
           "letter": "E",
           "text": "Din kuralları ilahi iradeye dayanan kurallardır. Bu kurallara uyulmamasının maddi bir müeyyidesi olmadığı için sosyal düzen kuralları içerisinde en kolay değişeni din kurallarıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد الدينية قواعد تقوم على الإرادة الإلهية. ولأن مخالفتها لا يترتب عليها جزاء مادي، فإن القواعد الدينية هي الأسهل تغييرًا بين قواعد النظام الاجتماعي."
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "فيما يتعلق بقواعد النظام الاجتماعي، أي مما يلي خطأ؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Hukuk kurallarını diğer sosyal düzen kurallarından ayıran en belirgin fark kamu gücü ile desteklenen maddi bir yaptırıma sahip olmasıdır.",
-          "images": []
+          "images": [],
+          "text_ar": "أبرز ما يميز القواعد القانونية عن غيرها من قواعد النظام الاجتماعي أنها تملك جزاءً ماديًا تدعمه السلطة العامة."
         },
         {
           "letter": "B",
           "text": "Hukuk kurallarının tamamı yaptırıma sahip kurallardır.",
-          "images": []
+          "images": [],
+          "text_ar": "جميع القواعد القانونية قواعد لها جزاء."
         },
         {
           "letter": "C",
           "text": "Hukuk kuralını koyan organın devreye girmesiyle koyulan kural değiştirilebilir.",
-          "images": []
+          "images": [],
+          "text_ar": "يمكن تغيير القاعدة الموضوعة بتدخل الجهة التي وضعتها."
         },
         {
           "letter": "D",
           "text": "Hukuk kurallarının değiştirilmesi diğer sosyal düzen kurallarına nazaran daha kolaydır.",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير القواعد القانونية أسهل مقارنة بقواعد النظام الاجتماعي الأخرى."
         },
         {
           "letter": "E",
           "text": "Hukuk kuralları, uyulması maddi yaptırıma bağlanmış kurallardır.",
-          "images": []
+          "images": [],
+          "text_ar": "القواعد القانونية هي قواعد رُبط اتباعها بجزاء مادي."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي من المعلومات التالية عن القواعد القانونية خطأ؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Çocuk ve ailesine karşı hangi nedenle olursa olsun ayrımcılık yasağı",
-          "images": []
+          "images": [],
+          "text_ar": "حظر التمييز ضد الطفل وأسرته لأي سبب كان"
         },
         {
           "letter": "B",
           "text": "Tedbir kararı verilirken kurumda bakım ve kurumda tutmanın ilk çare olarak belirlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "تحديد الرعاية المؤسسية والإقامة المؤسسية كخيار أول عند إصدار قرار التدبير"
         },
         {
           "letter": "C",
           "text": "Çocukla ilgili tüm konularda çocuğun yarar ve esenliğinin gözetilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "مراعاة مصلحة الطفل ورفاهه في جميع المسائل المتعلقة به"
         },
         {
           "letter": "D",
           "text": "Çocuğun yaşama, gelişme, korunma ve katılım haklarının güvence altına alınması",
-          "images": []
+          "images": [],
+          "text_ar": "ضمان حقوق الطفل في الحياة والنمو والحماية والمشاركة"
         },
         {
           "letter": "E",
           "text": "Tüm süreç boyunca insan haklarına dayalı, adil, etkili ve süratli bir usul izlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اتباع إجراء قائم على حقوق الإنسان، عادل وفعّال وسريع طوال العملية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "رُوعيت في قانون حماية الطفل مجموعة من المبادئ الأساسية بهدف حماية الأطفال.\nأي مما يلي ليس من هذه المبادئ؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Küçüğün menfaatinin (üstün yararının) bulunması",
-          "images": []
+          "images": [],
+          "text_ar": "وجود مصلحة للقاصر (مصلحته العليا)"
         },
         {
           "letter": "B",
           "text": "Küçüğün kendi şirketinin bulunması",
-          "images": []
+          "images": [],
+          "text_ar": "امتلاك القاصر لشركته الخاصة"
         },
         {
           "letter": "C",
           "text": "Küçüğün lise mezunu olması",
-          "images": []
+          "images": [],
+          "text_ar": "حصول القاصر على شهادة الثانوية"
         },
         {
           "letter": "D",
           "text": "Anne ve babanın boşanmış olması",
-          "images": []
+          "images": [],
+          "text_ar": "طلاق الأب والأم"
         },
         {
           "letter": "E",
           "text": "Küçüğün yurt dışında ikamet etmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إقامة القاصر في الخارج"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفقًا للمادة 12 من القانون المدني التركي رقم 4721، ما الشرط الموضوعي الأساسي المطلوب لتأهيل قاصر أتم الخامسة عشرة بقرار من المحكمة بناءً على رغبته وموافقة وليه (الرشد القضائي)؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "10 yaşını",
-          "images": []
+          "images": [],
+          "text_ar": "10 سنوات"
         },
         {
           "letter": "B",
           "text": "12 yaşını",
-          "images": []
+          "images": [],
+          "text_ar": "12 سنة"
         },
         {
           "letter": "C",
           "text": "15 yaşını",
-          "images": []
+          "images": [],
+          "text_ar": "15 سنة"
         },
         {
           "letter": "D",
           "text": "16 yaşını",
-          "images": []
+          "images": [],
+          "text_ar": "16 سنة"
         },
         {
           "letter": "E",
           "text": "18 yaşını",
-          "images": []
+          "images": [],
+          "text_ar": "18 سنة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفقًا للمادة 31 من قانون العقوبات التركي رقم 5237، الأطفال الذين لم يتموا أي عمر وقت ارتكاب الفعل لا تكون لهم مسؤولية جزائية على الإطلاق ولا يمكن اتخاذ إجراءات جزائية بحقهم؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Kötü yaşam tarzı",
-          "images": []
+          "images": [],
+          "text_ar": "سوء نمط الحياة"
         },
         {
           "letter": "B",
           "text": "Savurganlık",
-          "images": []
+          "images": [],
+          "text_ar": "التبذير"
         },
         {
           "letter": "C",
           "text": "Uyuşturucu madde bağımlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "إدمان المخدرات"
         },
         {
           "letter": "D",
           "text": "Alkol bağımlılığı",
-          "images": []
+          "images": [],
+          "text_ar": "إدمان الكحول"
         },
         {
           "letter": "E",
           "text": "Tecrübesizlik",
-          "images": []
+          "images": [],
+          "text_ar": "قلة الخبرة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي من الأسباب التالية ليس من أسباب الحجر التي تتم بقرار من المحكمة؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Yoksulluk nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة الفقر"
         },
         {
           "letter": "B",
           "text": "Manevi tazminat",
-          "images": []
+          "images": [],
+          "text_ar": "التعويض المعنوي"
         },
         {
           "letter": "C",
           "text": "Tedbir nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "النفقة الاحترازية"
         },
         {
           "letter": "D",
           "text": "Maddi tazminat",
-          "images": []
+          "images": [],
+          "text_ar": "التعويض المادي"
         },
         {
           "letter": "E",
           "text": "İştirak nafakası",
-          "images": []
+          "images": [],
+          "text_ar": "نفقة المشاركة"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في قضايا الطلاق، ما الدعوى التي يمكن للزوج ذي الحال الاقتصادي السيئ أن يرفعها على الطرف الآخر بهدف حصوله مؤقتًا على دفعة مالية كي لا يتضرر خلال الفترة حتى يصبح قرار الطلاق نهائيًا؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "Tanıma işleminin yapılabilmesi için tanınacak çocuğun hayatta olması gerekir.",
-          "images": []
+          "images": [],
+          "text_ar": "لكي يتم الإقرار بالنسب، يجب أن يكون الطفل المُقرّ به على قيد الحياة."
         },
         {
           "letter": "B",
           "text": "Annesi belli olmayan çocuklar tanınamaz.",
-          "images": []
+          "images": [],
+          "text_ar": "لا يمكن الإقرار بالأطفال المجهولة الأم."
         },
         {
           "letter": "C",
           "text": "Tanıma, sadece baba tarafından gerçekleştirilen tek taraflı bir işlemdir.",
-          "images": []
+          "images": [],
+          "text_ar": "الإقرار بالنسب إجراء أحادي يقوم به الأب فقط."
         },
         {
           "letter": "D",
           "text": "Tanıma sonucunda çocuk, geçmişe etkili olarak doğum anından itibaren babaya bağlanır.",
-          "images": []
+          "images": [],
+          "text_ar": "يترتب على الإقرار بالنسب ارتباط الطفل بأبيه بأثر رجعي من لحظة ولادته."
         },
         {
           "letter": "E",
           "text": "Tanıma işlemi bir süreye bağlı değildir. Yıllar sonra bile yapılabilir.",
-          "images": []
+          "images": [],
+          "text_ar": "الإقرار بالنسب لا يرتبط بمدة؛ ويمكن القيام به حتى بعد سنوات."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "فيما يتعلق بالإقرار بالنسب (التعرّف بالبنوة)، أي مما يلي خطأ؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Yalnızca babaya aittir.",
-          "images": []
+          "images": [],
+          "text_ar": "يعود إلى الأب فقط."
         },
         {
           "letter": "B",
           "text": "Anne ve babaya birlikte aittir.",
-          "images": []
+          "images": [],
+          "text_ar": "يعود إلى الأم والأب معًا."
         },
         {
           "letter": "C",
           "text": "Yalnızca anneye aittir.",
-          "images": []
+          "images": [],
+          "text_ar": "يعود إلى الأم فقط."
         },
         {
           "letter": "D",
           "text": "Vesayet makamınca atanan vasiye aittir.",
-          "images": []
+          "images": [],
+          "text_ar": "يعود إلى الوصي الذي تعينه سلطة الوصاية."
         },
         {
           "letter": "E",
           "text": "Çocuğun en büyük kardeşine aittir.",
-          "images": []
+          "images": [],
+          "text_ar": "يعود إلى أكبر إخوة الطفل."
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفقًا للقانون المدني التركي رقم 4721، أثناء استمرار الزواج، أي مما يلي صحيح بشأن ممارسة حق الولاية على الطفل غير البالغ؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Birleşmiş Milletler Çocuk Haklarına Dair Sözleşme",
-          "images": []
+          "images": [],
+          "text_ar": "اتفاقية الأمم المتحدة لحقوق الطفل"
         },
         {
           "letter": "B",
           "text": "Avrupa Sosyal Şartı",
-          "images": []
+          "images": [],
+          "text_ar": "الميثاق الاجتماعي الأوروبي"
         },
         {
           "letter": "C",
           "text": "Lahey Çocuk Kaçırma Sözleşmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اتفاقية لاهاي لاختطاف الأطفال"
         },
         {
           "letter": "D",
           "text": "İstanbul Sözleşmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اتفاقية إسطنبول"
         },
         {
           "letter": "E",
           "text": "Cenevre Sözleşmesi",
-          "images": []
+          "images": [],
+          "text_ar": "اتفاقية جنيف"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما الاتفاقية الأساسية التي اعتمدتها الجمعية العامة للأمم المتحدة في 20 تشرين الثاني/نوفمبر 1989، والتي تعدّ كل إنسان دون 18 عامًا طفلًا وتضمن دوليًا حقوقه في الحياة والنمو والحماية والمشاركة؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Nişanlısından başkası ile evlenerek nişanı bozan taraf",
-          "images": []
+          "images": [],
+          "text_ar": "الطرف الذي فسخ الخطوبة بتزوجه من غير خطيبه"
         },
         {
           "letter": "B",
           "text": "Nişanlısı sadakat yükümlülüğüne aykırı davrandığı için nişanı bozan taraf",
-          "images": []
+          "images": [],
+          "text_ar": "الطرف الذي فسخ الخطوبة لأن خطيبه خالف واجب الوفاء"
         },
         {
           "letter": "C",
           "text": "Hiçbir sebep beyan etmeden nişanı bozan taraf",
-          "images": []
+          "images": [],
+          "text_ar": "الطرف الذي فسخ الخطوبة دون ذكر أي سبب"
         },
         {
           "letter": "D",
           "text": "Nişanlısından önce davranarak nişanı bozan taraf",
-          "images": []
+          "images": [],
+          "text_ar": "الطرف الذي فسخ الخطوبة مبادرًا قبل خطيبه"
         },
         {
           "letter": "E",
           "text": "Başka birisi ile nişanlanarak nişanı bozan taraf",
-          "images": []
+          "images": [],
+          "text_ar": "الطرف الذي فسخ الخطوبة بخطوبته من شخص آخر"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "في أي مما يلي يمكن للطرف الذي فسخ الخطوبة أن يطلب تعويضًا ماديًا؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Gazete, dergi ya da yazılı matbuatın dağıtımı ve satımı işleri (yük taşıma ve istifleme hariç)",
-          "images": []
+          "images": [],
+          "text_ar": "أعمال توزيع وبيع الصحف والمجلات أو المطبوعات المكتوبة (باستثناء حمل الأثقال وتخزينها)"
         },
         {
           "letter": "B",
           "text": "Kütüphane, fuar, panayır ve sergi yerlerinde yardımcı işler (yük taşıma ve istifleme hariç)",
-          "images": []
+          "images": [],
+          "text_ar": "الأعمال المساعدة في المكتبات والمعارض والأسواق والمناسبات (باستثناء حمل الأثقال وتخزينها)"
         },
         {
           "letter": "C",
           "text": "Kasaplarda yardımcı işler",
-          "images": []
+          "images": [],
+          "text_ar": "الأعمال المساعدة عند القصابين"
         },
         {
           "letter": "D",
           "text": "Spor tesislerinde yardımcı işler",
-          "images": []
+          "images": [],
+          "text_ar": "الأعمال المساعدة في المنشآت الرياضية"
         },
         {
           "letter": "E",
           "text": "Büro hizmetlerine yardımcı işler",
-          "images": []
+          "images": [],
+          "text_ar": "الأعمال المساعدة في الخدمات المكتبية"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "الطفل العامل الذي أتم 14 سنة ولم يتم 15 وأكمل تعليمه الابتدائي، أي من الأعمال التالية لم يُسمح له بالعمل فيها؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "Evlat edinme ile birlikte çocuğun asıl anne ve babası ile tüm ilişkisi kesilir.",
-          "images": []
+          "images": [],
+          "text_ar": "بالتبني تنقطع جميع علاقات الطفل بأمه وأبيه الأصليين."
         },
         {
           "letter": "B",
           "text": "Evlat edinenlerin maddi gücü bakım için yeterli olmazsa anne ve babanın bakım yükümlülüğü devreye tekrar girer.",
-          "images": []
+          "images": [],
+          "text_ar": "إذا لم تكفِ القدرة المادية للمتبنّين للرعاية، تعود مسؤولية الرعاية على الأب والأم."
         },
         {
           "letter": "C",
           "text": "Evlatlığın anne ve babası ile olan mirasçılık ilişkisi devam eder.",
-          "images": []
+          "images": [],
+          "text_ar": "تبقى العلاقة الإرثية للمتبنّى بأمه وأبيه."
         },
         {
           "letter": "D",
           "text": "Evlat edinilen evlat edinenlere mirasçı olur.",
-          "images": []
+          "images": [],
+          "text_ar": "يرث المتبنّى المتبنّين."
         },
         {
           "letter": "E",
           "text": "Evlat edinme ile birlikte çocuğun bakım yükümlülüğü evlat edinenlere geçer.",
-          "images": []
+          "images": [],
+          "text_ar": "بالتبني تنتقل مسؤولية رعاية الطفل إلى المتبنّين."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من نتائج التبني؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Hayata kast, pek kötü ve onur kırıcı davranış sebebi ile boşanma davası açmak için kusursuz olsa bile eşin bu eylemleri yapması yeterlidir.",
-          "images": []
+          "images": [],
+          "text_ar": "لرفع دعوى الطلاق بسبب محاولة الاعتداء على الحياة أو السلوك البالغ السوء والمخل بالشرف، يكفي أن يقوم الزوج بهذه الأفعال حتى لو لم يكن مذنبًا."
         },
         {
           "letter": "B",
           "text": "Hayata kast, pek kötü ve onur kırıcı davranış sebebi ile boşanma mutlak bir boşanma sebebidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الطلاق بسبب محاولة الاعتداء على الحياة أو السلوك البالغ السوء والمخل بالشرف سبب مطلق للطلاق."
         },
         {
           "letter": "C",
           "text": "Hayata kast, pek kötü ve onur kırıcı davranış sebebi ile boşanma davası açma hakkı, boşanma sebebini öğrendikten itibaren altı ay içerisinde dava açılmazsa düşer.",
-          "images": []
+          "images": [],
+          "text_ar": "يسقط حق رفع دعوى الطلاق بسبب محاولة الاعتداء على الحياة أو السلوك البالغ السوء والمخل بالشرف إذا لم تُرفع الدعوى خلال ستة أشهر من العلم بسبب الطلاق."
         },
         {
           "letter": "D",
           "text": "Hayata kast, pek kötü ve onur kırıcı davranış sebebi ile boşanma özel bir boşanma sebebidir.",
-          "images": []
+          "images": [],
+          "text_ar": "الطلاق بسبب محاولة الاعتداء على الحياة أو السلوك البالغ السوء والمخل بالشرف سبب خاص للطلاق."
         },
         {
           "letter": "E",
           "text": "Hayatına kasteden ya da onur kırıcı davranışta bulunan eşini affeden tarafın dava hakkı düşer.",
-          "images": []
+          "images": [],
+          "text_ar": "يسقط حق الطرف الذي عفا عن زوجه الذي حاول الاعتداء على حياته أو أتى سلوكًا مخلًا بالشرف."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "فيما يتعلق بالطلاق بسبب محاولة الاعتداء على الحياة أو السلوك البالغ السوء والمخل بالشرف، أي مما يلي خطأ؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Çocuğun annesi ile biyolojik babasının evlenmesi",
-          "images": []
+          "images": [],
+          "text_ar": "زواج أم الطفل من أبيه البيولوجي"
         },
         {
           "letter": "B",
           "text": "Evlat edinme",
-          "images": []
+          "images": [],
+          "text_ar": "التبني"
         },
         {
           "letter": "C",
           "text": "Tanıma",
-          "images": []
+          "images": [],
+          "text_ar": "الإقرار بالنسب"
         },
         {
           "letter": "D",
           "text": "Babalık davası",
-          "images": []
+          "images": [],
+          "text_ar": "دعوى الأبوة"
         },
         {
           "letter": "E",
           "text": "Soy bağının reddi",
-          "images": []
+          "images": [],
+          "text_ar": "نفي النسب"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ينتج عنه وضع قانوني مختلف عن الباقي؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Umumi Hıfzıssıhha Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون الصحة العامة"
         },
         {
           "letter": "B",
           "text": "Çocuk ve Genç İşçilerin Çalıştırılma Usul ve Esasları Hakkında Yönetmelik",
-          "images": []
+          "images": [],
+          "text_ar": "اللائحة المتعلقة بأصول ومبادئ تشغيل الأطفال والعمال الشباب"
         },
         {
           "letter": "C",
           "text": "İdari Yargılama Usulü Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون أصول القضاء الإداري"
         },
         {
           "letter": "D",
           "text": "Polis Vazife ve Salahiyet Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون مهام وصلاحيات الشرطة"
         },
         {
           "letter": "E",
           "text": "İş Kanunu",
-          "images": []
+          "images": [],
+          "text_ar": "قانون العمل"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي لا تتضمن تنظيمات تشغيل الأطفال؟"
     }
   ],
   "_debug": {

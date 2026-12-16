@@ -19,30 +19,36 @@
         {
           "letter": "A",
           "text": "birlikte hareket etme becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "مهارة الحركة معًا"
         },
         {
           "letter": "B",
           "text": "kendine güven becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "مهارة الثقة بالنفس"
         },
         {
           "letter": "C",
           "text": "problem çözme becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "مهارة حل المشكلات"
         },
         {
           "letter": "D",
           "text": "özdenetim becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "مهارة الضبط الذاتي"
         },
         {
           "letter": "E",
           "text": "işbirliği yapma becerisi",
-          "images": []
+          "images": [],
+          "text_ar": "مهارة التعاون"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "يطلب البالغ من المجموعة أن يصطفوا في صف مستقيم. ويقول إن على المشاركين أن يتحركوا في الوقت نفسه وفق الأمر الذي يقوله. فيتقدمون خطوة عند كلمة «البحر»، ويتأخرون خطوة عند كلمة «البر»، ويحركون أيديهم في «المنطقة الوسطى» بهدف …..\nما المهارة التي ينبغي أن توضع في الفراغ في اللعبة أعلاه؟"
     },
     {
       "n": 2,
@@ -54,30 +60,36 @@
         {
           "letter": "A",
           "text": "Bilişsel teoriye",
-          "images": []
+          "images": [],
+          "text_ar": "النظرية المعرفية"
         },
         {
           "letter": "B",
           "text": "Psikanalitik teoriye",
-          "images": []
+          "images": [],
+          "text_ar": "النظرية التحليلية النفسية"
         },
         {
           "letter": "C",
           "text": "Genetik-olgunlaşma teorisine",
-          "images": []
+          "images": [],
+          "text_ar": "نظرية النضج الوراثي"
         },
         {
           "letter": "D",
           "text": "Fonksiyonalist (işlevselci) görüşe",
-          "images": []
+          "images": [],
+          "text_ar": "الرؤية الوظيفية"
         },
         {
           "letter": "E",
           "text": "Öğrenme teorisine",
-          "images": []
+          "images": [],
+          "text_ar": "نظرية التعلّم"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "وفق ….. تساعد الانفعالات في تحقيق الأهداف والتكيف مع البيئة.\nما الذي ينبغي أن يوضع في الفراغ في الجملة أعلاه؟"
     },
     {
       "n": 3,
@@ -89,30 +101,36 @@
         {
           "letter": "A",
           "text": "Görsel Uçurum Deneyi",
-          "images": []
+          "images": [],
+          "text_ar": "تجربة الجرف البصري"
         },
         {
           "letter": "B",
           "text": "Yabancı Durum Deneyi",
-          "images": []
+          "images": [],
+          "text_ar": "تجربة الموقف الغريب"
         },
         {
           "letter": "C",
           "text": "Bobo Bebek Deneyi",
-          "images": []
+          "images": [],
+          "text_ar": "تجربة دمية بوبو"
         },
         {
           "letter": "D",
           "text": "Marshmallow Testi",
-          "images": []
+          "images": [],
+          "text_ar": "اختبار المارشميلو"
         },
         {
           "letter": "E",
           "text": "Üç Dağ Problemi",
-          "images": []
+          "images": [],
+          "text_ar": "مشكلة الجبال الثلاثة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما اسم الأسلوب المخبري الذي طوّرته ماري أينسوورث لتحديد أنماط التعلّق عند الرضّع، والمكوّن من حلقات انفصال عن الأم ولقاء بها مجددًا؟"
     },
     {
       "n": 4,
@@ -124,30 +142,36 @@
         {
           "letter": "A",
           "text": "Paralel oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الموازي"
         },
         {
           "letter": "B",
           "text": "İşbirlikçi oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب التعاوني"
         },
         {
           "letter": "C",
           "text": "İlişkisel oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب الترابطي"
         },
         {
           "letter": "D",
           "text": "Seyirci oyunu",
-          "images": []
+          "images": [],
+          "text_ar": "لعب المشاهدة"
         },
         {
           "letter": "E",
           "text": "Kuralı oyun",
-          "images": []
+          "images": [],
+          "text_ar": "اللعب ذو القواعد"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق تصنيف بارتن، ما نوع اللعب الذي يلعب فيه الأطفال جنبًا إلى جنب بألعاب متشابهة دون أن يتفاعلوا مع بعضهم؟"
     },
     {
       "n": 5,
@@ -159,30 +183,36 @@
         {
           "letter": "A",
           "text": "Nedeni açıklanırsa bekleyebilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على الانتظار إذا شُرح السبب"
         },
         {
           "letter": "B",
           "text": "Bir kişiye tercihli yönelim",
-          "images": []
+          "images": [],
+          "text_ar": "التوجه التفضيلي نحو شخص واحد"
         },
         {
           "letter": "C",
           "text": "Bakıcının planını ve motivasyonunu anlayabilme",
-          "images": []
+          "images": [],
+          "text_ar": "فهم خطة مقدّم الرعاية ودافعيته"
         },
         {
           "letter": "D",
           "text": "Ayrılık protestosu ve yakınlık arayışı",
-          "images": []
+          "images": [],
+          "text_ar": "الاحتجاج على الانفصال والبحث عن القرب"
         },
         {
           "letter": "E",
           "text": "Sevgi ve güven gibi soyut düşüncelere dayanan ilişki kurabilme",
-          "images": []
+          "images": [],
+          "text_ar": "القدرة على إقامة علاقة قائمة على أفكار مجردة كالحب والثقة"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "ما سلوكيات التعلّق التي تظهر في سن الرابعة وما بعدها؟"
     },
     {
       "n": 6,
@@ -194,30 +224,36 @@
         {
           "letter": "A",
           "text": "Göz ardı eden anneler",
-          "images": []
+          "images": [],
+          "text_ar": "الأمهات المتجاهلات"
         },
         {
           "letter": "B",
           "text": "Duyarsız anneler",
-          "images": []
+          "images": [],
+          "text_ar": "الأمهات غير المستجيبات"
         },
         {
           "letter": "C",
           "text": "Çatışmacı anneler",
-          "images": []
+          "images": [],
+          "text_ar": "الأمهات المتصارعات"
         },
         {
           "letter": "D",
           "text": "Reddeden anneler",
-          "images": []
+          "images": [],
+          "text_ar": "الأمهات الرافضات"
         },
         {
           "letter": "E",
           "text": "Umursamaz",
-          "images": []
+          "images": [],
+          "text_ar": "الأمهات اللامباليات"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "….. لا يعترف باستقلال رضّعه أو يحترمه. ويحاولون وصف خبرات رضّعهم بصورة عادةً ما تكون مفاجئة وغير صابرة وعدوانية.\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 7,
@@ -229,30 +265,36 @@
         {
           "letter": "A",
           "text": "Dil",
-          "images": []
+          "images": [],
+          "text_ar": "اللغة"
         },
         {
           "letter": "B",
           "text": "Taklit",
-          "images": []
+          "images": [],
+          "text_ar": "التقليد"
         },
         {
           "letter": "C",
           "text": "Hatırda tutma",
-          "images": []
+          "images": [],
+          "text_ar": "الاحتفاظ"
         },
         {
           "letter": "D",
           "text": "Güdülenme",
-          "images": []
+          "images": [],
+          "text_ar": "الدافعية"
         },
         {
           "letter": "E",
           "text": "Dikkat",
-          "images": []
+          "images": [],
+          "text_ar": "الانتباه"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من عمليات التعلّم بالملاحظة عند باندورا؟"
     },
     {
       "n": 8,
@@ -264,30 +306,36 @@
         {
           "letter": "A",
           "text": "Duygusal zekâ",
-          "images": []
+          "images": [],
+          "text_ar": "الذكاء الانفعالي"
         },
         {
           "letter": "B",
           "text": "Duygu düzenleme",
-          "images": []
+          "images": [],
+          "text_ar": "تنظيم الانفعالات"
         },
         {
           "letter": "C",
           "text": "Duygusal sağlamlık",
-          "images": []
+          "images": [],
+          "text_ar": "الصلابة الانفعالية"
         },
         {
           "letter": "D",
           "text": "Duygu farkındalığı",
-          "images": []
+          "images": [],
+          "text_ar": "الوعي الانفعالي"
         },
         {
           "letter": "E",
           "text": "Duygusal uyum",
-          "images": []
+          "images": [],
+          "text_ar": "التوافق الانفعالي"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "….. هو تحكم الفرد في استجاباته الانفعالية ومراقبتها وتقييمها وتغييرها لتحقيق أهدافه.\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 9,
@@ -299,30 +347,36 @@
         {
           "letter": "A",
           "text": "Yabancının davranışı",
-          "images": []
+          "images": [],
+          "text_ar": "سلوك الغريب"
         },
         {
           "letter": "B",
           "text": "Bağlam",
-          "images": []
+          "images": [],
+          "text_ar": "السياق"
         },
         {
           "letter": "C",
           "text": "Yabancının karakteristikleri",
-          "images": []
+          "images": [],
+          "text_ar": "خصائص الغريب"
         },
         {
           "letter": "D",
           "text": "Yabancı kişi ve nesne üzerinde kontrol düzeyi",
-          "images": []
+          "images": [],
+          "text_ar": "مستوى التحكم في الشخص الغريب والأشياء"
         },
         {
           "letter": "E",
           "text": "Cinsiyet",
-          "images": []
+          "images": [],
+          "text_ar": "الجنس"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من العوامل التي تغيّر خوف الرضّع من الغريب؟"
     },
     {
       "n": 10,
@@ -334,30 +388,36 @@
         {
           "letter": "A",
           "text": "İnsülin",
-          "images": []
+          "images": [],
+          "text_ar": "الأنسولين"
         },
         {
           "letter": "B",
           "text": "Adrenalin",
-          "images": []
+          "images": [],
+          "text_ar": "الأدرينالين"
         },
         {
           "letter": "C",
           "text": "Vazopressin",
-          "images": []
+          "images": [],
+          "text_ar": "الفازوبريسين"
         },
         {
           "letter": "D",
           "text": "Tiroksin",
-          "images": []
+          "images": [],
+          "text_ar": "الثيروكسين"
         },
         {
           "letter": "E",
           "text": "Melatonin",
-          "images": []
+          "images": [],
+          "text_ar": "الميلاتونين"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "أي مما يلي من الهرمونات الببتيدية العصبية التي أُكّد على أهميتها في تكوين الرابطة بين الأم والرضيع؟"
     },
     {
       "n": 11,
@@ -369,30 +429,36 @@
         {
           "letter": "A",
           "text": "Belirli duyguları bastırmak",
-          "images": []
+          "images": [],
+          "text_ar": "كبت انفعالات معينة"
         },
         {
           "letter": "B",
           "text": "Kendi kendini yatıştırmak",
-          "images": []
+          "images": [],
+          "text_ar": "تهدئة الذات"
         },
         {
           "letter": "C",
           "text": "Rahatlık aramak",
-          "images": []
+          "images": [],
+          "text_ar": "البحث عن الراحة"
         },
         {
           "letter": "D",
           "text": "Duyguları uyaran olaylardan kaçınmak veya görmezden gelmek",
-          "images": []
+          "images": [],
+          "text_ar": "تجنّب الأحداث المثيرة للانفعالات أو تجاهلها"
         },
         {
           "letter": "E",
           "text": "Eskimiş hedefleri değiştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "تغيير الأهداف القديمة"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "حديث أيشين مع نفسها أثناء ذهابها إلى جزء مظلم من القبو يرتبط بأي استراتيجية لتنظيم الانفعالات؟"
     },
     {
       "n": 12,
@@ -404,30 +470,36 @@
         {
           "letter": "A",
           "text": "Ayrılık kaygısı",
-          "images": []
+          "images": [],
+          "text_ar": "قلق الانفصال"
         },
         {
           "letter": "B",
           "text": "Güvenli üs",
-          "images": []
+          "images": [],
+          "text_ar": "القاعدة الآمنة"
         },
         {
           "letter": "C",
           "text": "Sosyal referans",
-          "images": []
+          "images": [],
+          "text_ar": "الإسناد الاجتماعي"
         },
         {
           "letter": "D",
           "text": "Nesne sürekliliği",
-          "images": []
+          "images": [],
+          "text_ar": "دوام الشيء"
         },
         {
           "letter": "E",
           "text": "Taklit",
-          "images": []
+          "images": [],
+          "text_ar": "التقليد"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "سؤال إضافي من Lolonolo: ما مفهوم التعلّق الذي يعبّر عن استخدام الرضيع لمقدّم الرعاية قاعدةً ينطلق منها للاستكشاف ويعود إليها عند الخطر؟"
     },
     {
       "n": 13,
@@ -439,30 +511,36 @@
         {
           "letter": "A",
           "text": "Tutarsız, genellikle yanıt vermeyen",
-          "images": []
+          "images": [],
+          "text_ar": "غير متسق، وغالبًا لا يستجيب"
         },
         {
           "letter": "B",
           "text": "Korkutan",
-          "images": []
+          "images": [],
+          "text_ar": "مخيف"
         },
         {
           "letter": "C",
           "text": "Ürküten",
-          "images": []
+          "images": [],
+          "text_ar": "مُرعب"
         },
         {
           "letter": "D",
           "text": "Reddeden veya müdahaleci",
-          "images": []
+          "images": [],
+          "text_ar": "رافض أو متدخل"
         },
         {
           "letter": "E",
           "text": "Hassas, duyarlı",
-          "images": []
+          "images": [],
+          "text_ar": "حساس ومستجيب"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس من أنماط التربية المرتبطة بالتعلّق غير الآمن؟"
     },
     {
       "n": 14,
@@ -474,30 +552,36 @@
         {
           "letter": "A",
           "text": "Zor bebek",
-          "images": []
+          "images": [],
+          "text_ar": "الرضيع الصعب"
         },
         {
           "letter": "B",
           "text": "Geç ısınan bebek",
-          "images": []
+          "images": [],
+          "text_ar": "الرضيع بطيء الاحترار"
         },
         {
           "letter": "C",
           "text": "Kolay bebek",
-          "images": []
+          "images": [],
+          "text_ar": "الرضيع السهل"
         },
         {
           "letter": "D",
           "text": "Düzensiz bebek",
-          "images": []
+          "images": [],
+          "text_ar": "الرضيع غير المنتظم"
         },
         {
           "letter": "E",
           "text": "Kaygılı bebek",
-          "images": []
+          "images": [],
+          "text_ar": "الرضيع القلق"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: في تصنيف توماس وتشيس للمزاج، ما اسم الرضّع الذين لديهم إيقاعات بيولوجية منتظمة، ويتكيفون بسهولة مع المواقف الجديدة، ويُظهرون عادةً مزاجًا إيجابيًا؟"
     },
     {
       "n": 15,
@@ -509,30 +593,36 @@
         {
           "letter": "A",
           "text": "Oral evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة الفموية"
         },
         {
           "letter": "B",
           "text": "Fallik evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة القضيبية"
         },
         {
           "letter": "C",
           "text": "Latent evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة الكامنة"
         },
         {
           "letter": "D",
           "text": "Genital evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة التناسلية"
         },
         {
           "letter": "E",
           "text": "Anal evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة الشرجية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "ما المرحلة النفسية-الجنسية عند فرويد التي يستدمج فيها الأطفال خصائص الدور الجنسي والمعايير الأخلاقية للوالد من الجنس نفسه؟"
     },
     {
       "n": 16,
@@ -544,30 +634,36 @@
         {
           "letter": "A",
           "text": "Özel bağlanma evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة التعلّق الخاص"
         },
         {
           "letter": "B",
           "text": "Açık bağlanma evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة التعلّق الصريح"
         },
         {
           "letter": "C",
           "text": "Rastgele bağlanma evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة التعلّق العشوائي"
         },
         {
           "letter": "D",
           "text": "Çoklu bağlanma evresi",
-          "images": []
+          "images": [],
+          "text_ar": "مرحلة التعلّق المتعدد"
         },
         {
           "letter": "E",
           "text": "Asosyal evre",
-          "images": []
+          "images": [],
+          "text_ar": "المرحلة اللاجتماعية"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "stem_ar": "أي مما يلي ليس من مراحل التعلّق عند شافير وإيمرسون؟"
     },
     {
       "n": 17,
@@ -579,30 +675,36 @@
         {
           "letter": "A",
           "text": "I ve II",
-          "images": []
+          "images": [],
+          "text_ar": "I و II"
         },
         {
           "letter": "B",
           "text": "II ve III",
-          "images": []
+          "images": [],
+          "text_ar": "II و III"
         },
         {
           "letter": "C",
           "text": "I ve III",
-          "images": []
+          "images": [],
+          "text_ar": "I و III"
         },
         {
           "letter": "D",
           "text": "Yalnız I",
-          "images": []
+          "images": [],
+          "text_ar": "I فقط"
         },
         {
           "letter": "E",
           "text": "Yalnız II",
-          "images": []
+          "images": [],
+          "text_ar": "II فقط"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "I. يمكنه التكيف مع الأدوار التكاملية في سيناريوهات اللعب، مثل الطبيب-المريض والأم-الرضيع.\nII. يدرك ما هو اللعب التخيلي. يمكنه التصرف كأنه يتألم أو كأنه رضيع جائع.\nIII. يبدأ الصراع مع الأصدقاء.\nوردت في البنود أعلاه معلومات عن تطور الصداقة حسب العمر. أي منها يتعلق بسن 2.5 سنة؟"
     },
     {
       "n": 18,
@@ -614,30 +716,36 @@
         {
           "letter": "A",
           "text": "Mikrosistem-Ekzosistem-Mezosistem-Makrosistem-Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الدقيق-النظام الخارجي-النظام الوسيط-النظام الكلي-النظام الزمني"
         },
         {
           "letter": "B",
           "text": "Ekzosistem-Mikrosistem-Mezosistem-Makrosistem-Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الخارجي-النظام الدقيق-النظام الوسيط-النظام الكلي-النظام الزمني"
         },
         {
           "letter": "C",
           "text": "Mikrosistem-Mezosistem-Ekzosistem-Makrosistem-Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الدقيق-النظام الوسيط-النظام الخارجي-النظام الكلي-النظام الزمني"
         },
         {
           "letter": "D",
           "text": "Mezosistem-Mikrosistem-Ekzosistem-Makrosistem-Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الوسيط-النظام الدقيق-النظام الخارجي-النظام الكلي-النظام الزمني"
         },
         {
           "letter": "E",
           "text": "Mikrosistem-Ekzosistem-Makrosistem-Mezosistem-Kronosistem",
-          "images": []
+          "images": [],
+          "text_ar": "النظام الدقيق-النظام الخارجي-النظام الكلي-النظام الوسيط-النظام الزمني"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "وفق نظرية النظم الإيكولوجية لأوري برونفنبرنر، توجد خمسة أنظمة رئيسية لفهم تفاعلات الفرد مع بيئته.\nما ترتيب هذه الأنظمة من الداخل إلى الخارج؟"
     },
     {
       "n": 19,
@@ -649,30 +757,36 @@
         {
           "letter": "A",
           "text": "Ne bekleyeceğimi bilmiyorum, endişeliyim ve kızgınım.",
-          "images": []
+          "images": [],
+          "text_ar": "لا أعرف ماذا أتوقع، أنا قلق وغاضب."
         },
         {
           "letter": "B",
           "text": "Benden beklenenleri yaparsam reddedilmeyeceğim.",
-          "images": []
+          "images": [],
+          "text_ar": "لن أُرفض إذا فعلت ما هو متوقع مني."
         },
         {
           "letter": "C",
           "text": "Diğer insanlar mevcut değil ve reddediyor.",
-          "images": []
+          "images": [],
+          "text_ar": "الآخرون غير موجودين ويرفضون."
         },
         {
           "letter": "D",
           "text": "Eğer ihtiyaçlarımı inkâr edersem reddedilmeyeceğim.",
-          "images": []
+          "images": [],
+          "text_ar": "لن أُرفض إذا أنكرت احتياجاتي."
         },
         {
           "letter": "E",
           "text": "Kendimi korumak zorundayım.",
-          "images": []
+          "images": [],
+          "text_ar": "عليّ أن أحمي نفسي."
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "stem_ar": "أي مما يلي ليس من أمثلة نماذج العمل الداخلية لنمط التعلّق التجنّبي؟"
     },
     {
       "n": 20,
@@ -684,30 +798,36 @@
         {
           "letter": "A",
           "text": "Kişilik",
-          "images": []
+          "images": [],
+          "text_ar": "الشخصية"
         },
         {
           "letter": "B",
           "text": "Sosyalleşme",
-          "images": []
+          "images": [],
+          "text_ar": "التنشئة الاجتماعية"
         },
         {
           "letter": "C",
           "text": "Sosyal gelişim",
-          "images": []
+          "images": [],
+          "text_ar": "النمو الاجتماعي"
         },
         {
           "letter": "D",
           "text": "Sosyalleştirme",
-          "images": []
+          "images": [],
+          "text_ar": "الاجتماعية"
         },
         {
           "letter": "E",
           "text": "Sosyal olgunluk",
-          "images": []
+          "images": [],
+          "text_ar": "النضج الاجتماعي"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "هو تعليم الفرد، وخاصة الطفل، عادات وتقاليد وقيم المجتمع أو الجماعة التي ينتمي إليها ومقاييسها وترسيخها فيه.\nلمن يعود التعريف المذكور أعلاه؟"
     },
     {
       "n": 21,
@@ -719,30 +839,36 @@
         {
           "letter": "A",
           "text": "Özerkliğe karşı utanç ve şüphe",
-          "images": []
+          "images": [],
+          "text_ar": "الاستقلالية مقابل الخجل والشك"
         },
         {
           "letter": "B",
           "text": "Girişimciliğe karşı suçluluk",
-          "images": []
+          "images": [],
+          "text_ar": "المبادرة مقابل الشعور بالذنب"
         },
         {
           "letter": "C",
           "text": "Temel güvene karşı güvensizlik",
-          "images": []
+          "images": [],
+          "text_ar": "الثقة الأساسية مقابل عدم الثقة"
         },
         {
           "letter": "D",
           "text": "Çalışkanlığa karşı aşağılık duygusu",
-          "images": []
+          "images": [],
+          "text_ar": "الاجتهاد مقابل الشعور بالنقص"
         },
         {
           "letter": "E",
           "text": "Kimliğe karşı rol karmaşası",
-          "images": []
+          "images": [],
+          "text_ar": "الهوية مقابل تشوّش الدور"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "سؤال إضافي من Lolonolo: وفق نظرية النمو النفسي-الاجتماعي لإريكسون، ما المرحلة التي تشمل السنة الأولى من الحياة وتنتهي بنتيجة إيجابية بفضل اهتمام مقدّم الرعاية المستمر؟"
     },
     {
       "n": 22,
@@ -754,30 +880,36 @@
         {
           "letter": "A",
           "text": "güvensiz",
-          "images": []
+          "images": [],
+          "text_ar": "غير الآمن"
         },
         {
           "letter": "B",
           "text": "kaçınmacı",
-          "images": []
+          "images": [],
+          "text_ar": "التجنّبي"
         },
         {
           "letter": "C",
           "text": "karşı koyucu",
-          "images": []
+          "images": [],
+          "text_ar": "المقاوم"
         },
         {
           "letter": "D",
           "text": "güvenli",
-          "images": []
+          "images": [],
+          "text_ar": "الآمن"
         },
         {
           "letter": "E",
           "text": "düzensiz",
-          "images": []
+          "images": [],
+          "text_ar": "المشوّش"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "stem_ar": "في بلدان جماعية مثل اليابان وإسرائيل يوجد مستوى عالٍ من نمط التعلّق …..\nما الذي ينبغي أن يوضع في الفراغ أعلاه؟"
     },
     {
       "n": 23,
@@ -789,30 +921,36 @@
         {
           "letter": "A",
           "text": "Çocuğun oyununda sonuca odaklanmak",
-          "images": []
+          "images": [],
+          "text_ar": "التركيز على النتيجة في لعب الطفل"
         },
         {
           "letter": "B",
           "text": "Çocuğun oyununa karışmak",
-          "images": []
+          "images": [],
+          "text_ar": "التدخل في لعب الطفل"
         },
         {
           "letter": "C",
           "text": "Çocuğu oyun oynarken eleştirmek",
-          "images": []
+          "images": [],
+          "text_ar": "انتقاد الطفل أثناء لعبه"
         },
         {
           "letter": "D",
           "text": "Çocuğu ciddi bir şekilde gözlemlemek",
-          "images": []
+          "images": [],
+          "text_ar": "ملاحظة الطفل بجدية"
         },
         {
           "letter": "E",
           "text": "Sabırsız bir tutum içinde olmak",
-          "images": []
+          "images": [],
+          "text_ar": "التصرف بنفاد صبر"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "أي مما يلي من الأمور التي ينبغي أن يفعلها البالغ أثناء لعب الطفل؟"
     },
     {
       "n": 24,
@@ -824,30 +962,36 @@
         {
           "letter": "A",
           "text": "Sınıf ortamında nitelikli oyunlara yer verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إتاحة ألعاب ذات جودة في بيئة الصف"
         },
         {
           "letter": "B",
           "text": "Sınıf ortamında çeşitli oyun türlerine yer verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إتاحة أنواع متنوعة من الألعاب في بيئة الصف"
         },
         {
           "letter": "C",
           "text": "Oyun için yeterli süre verilmesi",
-          "images": []
+          "images": [],
+          "text_ar": "إعطاء وقت كافٍ للعب"
         },
         {
           "letter": "D",
           "text": "Çeşitli oyun türleri için gerekli oyuncak ve malzemenin sağlanması",
-          "images": []
+          "images": [],
+          "text_ar": "توفير الدمى والمواد اللازمة لأنواع اللعب المختلفة"
         },
         {
           "letter": "E",
           "text": "Çocukların sürekli birbirleri ile kıyaslanması",
-          "images": []
+          "images": [],
+          "text_ar": "المقارنة المستمرة بين الأطفال"
         }
       ],
-      "answer": "E"
+      "answer": "E",
+      "stem_ar": "أي مما يلي ليس مؤثرًا في بلوغ تعلّم الأطفال أعلى مستوى في بيئة اللعب؟"
     },
     {
       "n": 25,
@@ -859,30 +1003,36 @@
         {
           "letter": "A",
           "text": "Etolojik",
-          "images": []
+          "images": [],
+          "text_ar": "الإيثولوجية"
         },
         {
           "letter": "B",
           "text": "Bilişsel",
-          "images": []
+          "images": [],
+          "text_ar": "المعرفية"
         },
         {
           "letter": "C",
           "text": "Olgunlaşmacı",
-          "images": []
+          "images": [],
+          "text_ar": "النضجية"
         },
         {
           "letter": "D",
           "text": "Öğrenme",
-          "images": []
+          "images": [],
+          "text_ar": "التعلّم"
         },
         {
           "letter": "E",
           "text": "Psikanalitik",
-          "images": []
+          "images": [],
+          "text_ar": "التحليلية النفسية"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "stem_ar": "يصبح مقدّم الرعاية معززًا ثانويًا.\nما النظرية التي تفسّر أساس التعلّق بالشكل أعلاه؟"
     }
   ],
   "_debug": {
