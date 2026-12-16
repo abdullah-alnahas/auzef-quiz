@@ -8,6 +8,24 @@ async function openCourse(page: Page): Promise<void> {
   await expect(page.locator(".exam-card").first()).toBeVisible();
 }
 
+async function bookmarkCount(page: Page): Promise<number> {
+  return page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const req = indexedDB.open("auzef");
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    return new Promise<number>((resolve, reject) => {
+      const req = db
+        .transaction("bookmarks", "readonly")
+        .objectStore("bookmarks")
+        .count();
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+  });
+}
+
 test("Turkish UI switches direction and strings", async ({ page }) => {
   await page.goto("/");
   await page.locator(".app-header button").click();
@@ -29,6 +47,9 @@ test("bookmark persists across reload and filters results", async ({ page }) => 
     "aria-pressed",
     "true",
   );
+  // The UI updates optimistically; wait for IndexedDB before reloading so the
+  // pending write cannot be aborted by the navigation.
+  await expect.poll(() => bookmarkCount(page)).toBe(1);
 
   await page.reload();
   await expect(page.getByRole("button", { name: "إزالة الحفظ" })).toHaveAttribute(
