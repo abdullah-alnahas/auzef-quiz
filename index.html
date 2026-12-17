@@ -2,18 +2,24 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#1f3d32" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f3ec" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icons/icon-192.png" />
     <title>مذاكرة AUZEF</title>
     <script>
-      // Apply the stored theme before first paint. Preferences live in
-      // IndexedDB, which is async, so the theme choice is mirrored here.
+      // Apply the stored theme and language before first paint. Preferences
+      // live in IndexedDB, which is async, so they are mirrored here.
       try {
         var storedTheme = localStorage.getItem("auzef.theme");
         if (storedTheme === "light" || storedTheme === "dark") {
           document.documentElement.dataset.theme = storedTheme;
+        }
+        var storedLang = localStorage.getItem("auzef.lang");
+        if (storedLang === "tr") {
+          document.documentElement.lang = "tr";
+          document.documentElement.dir = "ltr";
         }
       } catch (error) {
         /* storage blocked: fall back to the system preference */

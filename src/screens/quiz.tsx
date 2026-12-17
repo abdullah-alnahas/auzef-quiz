@@ -1,7 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import { parseScope } from "../combine.ts";
 import {
-  Badge,
   ChoiceContent,
   ConfirmDialog,
   DataValue,
@@ -23,7 +22,8 @@ import {
   score,
   select,
 } from "../engine.ts";
-import { backArrow, scopeTitle, t } from "../i18n.ts";
+import { Icon } from "../icons.tsx";
+import { scopeTitle, t } from "../i18n.ts";
 import type { ScreenProps } from "../props.ts";
 import {
   deleteSession,
@@ -34,6 +34,7 @@ import {
   sessionKey,
   setBookmark,
 } from "../storage.ts";
+import { formatNumber } from "../text.ts";
 import type { Exam, Mode, ScopeGroup, SessionState } from "../types.ts";
 import { QuizNavigator } from "./quiz-navigator.tsx";
 
@@ -71,9 +72,11 @@ export function Quiz({
   navigate,
   manifest,
 }: QuizProps) {
+  const { lang } = prefs;
   const [state, setState] = useState<LoadState>({ kind: "loading" });
   const [showNavigator, setShowNavigator] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const [confirmQuit, setConfirmQuit] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
   const [submitting, setSubmitting] = useState(false);
@@ -87,7 +90,9 @@ export function Quiz({
       try {
         let loaded: Exam;
         if (courseId && scopeGroups && scopeGroups.length > 0) {
-          const course = manifest.courses.find((entry) => entry.courseId === courseId);
+          const course = manifest.courses.find(
+            (entry) => entry.courseId === courseId,
+          );
           if (!course) {
             if (alive) setState({ kind: "failed", failure: { kind: "empty" } });
             return;
@@ -147,44 +152,56 @@ export function Quiz({
 
   if (state.kind === "failed") {
     const { failure } = state;
-    const separator = prefs.lang === "ar" ? "، " : ", ";
+    const separator = lang === "ar" ? "، " : ", ";
     return (
-      <div class="stack">
+      <main class="quiz-main" id="main" tabIndex={-1}>
         {failure.kind === "missing" ? (
           <p class="notice notice-bad">
             <DataValue
-              template={t(prefs.lang, "missingExams", { names: "\u0000" })}
+              template={t(lang, "missingExams", { names: "\u0000" })}
               value={failure.missing.join(separator)}
               lang="tr"
             />
           </p>
         ) : (
           <p class="notice notice-bad">
-            {t(prefs.lang, failure.kind === "empty" ? "emptyScope" : "notDownloaded")}
+            {t(lang, failure.kind === "empty" ? "emptyScope" : "notDownloaded")}
           </p>
         )}
         <div class="row-actions">
-          <button type="button" class="primary" onClick={() => setRetryKey((n) => n + 1)}>
-            {t(prefs.lang, "retry")}
+          <button
+            type="button"
+            class="btn btn-primary"
+            onClick={() => setRetryKey((n) => n + 1)}
+          >
+            {t(lang, "retry")}
           </button>
           <button
             type="button"
-            class="secondary"
+            class="btn secondary"
             onClick={() => navigate(courseId ? `/course/${courseId}` : "/")}
           >
-            {t(prefs.lang, "back")}
+            {t(lang, "back")}
           </button>
         </div>
-      </div>
+      </main>
     );
   }
   if (state.kind === "loading") {
-    return <p class="muted">{t(prefs.lang, "loading")}</p>;
+    return (
+      <main class="quiz-main" id="main" tabIndex={-1}>
+        <p class="muted">{t(lang, "loading")}</p>
+      </main>
+    );
   }
   const { exam, session, bookmarks, changed } = state.data;
   const current = exam.questions[session.index];
   if (!current) {
-    return <p class="muted">{t(prefs.lang, "loading")}</p>;
+    return (
+      <main class="quiz-main" id="main" tabIndex={-1}>
+        <p class="muted">{t(lang, "loading")}</p>
+      </main>
+    );
   }
 
   const updateSession = (next: SessionState): void => {
@@ -201,6 +218,11 @@ export function Quiz({
   const correctLetter = current.answer;
   const selected = session.answers[current.id];
   const isBookmarked = bookmarks.has(current.number);
+  const locked = isLocked(session, current.id);
+  const activeChoiceIndex = Math.max(
+    0,
+    current.choices.findIndex((choice) => choice.letter === selected),
+  );
 
   const choose = (letter: string): void => {
     updateSession(select(session, current, letter));
@@ -213,9 +235,14 @@ export function Quiz({
       const marks = new Set(currentState.data.bookmarks);
       if (next) marks.add(current.number);
       else marks.delete(current.number);
-      return { ...currentState, data: { ...currentState.data, bookmarks: marks } };
+      return {
+        ...currentState,
+        data: { ...currentState.data, bookmarks: marks },
+      };
     });
-    setBookmark(exam.examId, current.number, next).catch(() => setStorageError(true));
+    setBookmark(exam.examId, current.number, next).catch(() =>
+      setStorageError(true),
+    );
   };
 
   const finish = async (): Promise<void> => {
@@ -242,249 +269,405 @@ export function Quiz({
     }
   };
 
-  const unanswered = exam.questions.filter((q) => !session.answers[q.id]).length;
+  const unanswered = exam.questions.filter(
+    (question) => !session.answers[question.id],
+  ).length;
+
+  const requestSubmit = (): void => {
+    if (unanswered > 0) setConfirmSubmit(true);
+    else void finish();
+  };
+
+  const requestQuit = (): void => {
+    if (answered > 0 && !submitting) {
+      setConfirmQuit(true);
+      return;
+    }
+    navigate(`/course/${exam.courseId}`);
+  };
+
+  const onChoicesKeyDown = (event: KeyboardEvent): void => {
+    const target = event.target as HTMLElement | null;
+    const button = target?.closest?.("button.choice") as HTMLButtonElement | null;
+    if (!button) return;
+    const container = event.currentTarget as HTMLElement;
+    const list = Array.from(
+      container.querySelectorAll<HTMLButtonElement>(
+        ".choice:not([aria-disabled='true'])",
+      ),
+    );
+    if (list.length < 2) return;
+    const index = list.indexOf(button);
+    if (index < 0) return;
+    let next = -1;
+    if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+      next = (index + 1) % list.length;
+    } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
+      next = (index - 1 + list.length) % list.length;
+    } else if (event.key === "Home") {
+      next = 0;
+    } else if (event.key === "End") {
+      next = list.length - 1;
+    }
+    if (next < 0) return;
+    event.preventDefault();
+    list.forEach((item, itemIndex) =>
+      item.setAttribute("tabindex", itemIndex === next ? "0" : "-1"),
+    );
+    list[next].focus();
+  };
+
   const title = exam.scope
-    ? scopeTitle(prefs.lang, parseScope(exam.scope))
+    ? scopeTitle(lang, parseScope(exam.scope))
     : exam.exam;
 
   return (
-    <div class="quiz">
-      <div class="quiz-head">
-        <button
-          type="button"
-          class="ghost"
-          onClick={() => navigate(`/course/${exam.courseId}`)}
-          aria-label={t(prefs.lang, "back")}
-        >
-          {backArrow(prefs.lang)}
-        </button>
-        <div class="quiz-title">
-          <h1 class="quiz-title-main">
+    <>
+      <header class="quiz-topbar">
+        <div class="quiz-topbar-inner">
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon"
+            aria-label={t(lang, "back")}
+            title={t(lang, "back")}
+            onClick={requestQuit}
+          >
+            <Icon name={lang === "ar" ? "arrow-right" : "arrow-left"} />
+          </button>
+          <h1 class="title">
             <bdi lang={exam.scope ? undefined : "tr"}>{title}</bdi>
           </h1>
-          <span class="muted"><bdi lang="tr">{exam.course}</bdi></span>
-        </div>
-        {exam.sourceUrl ? (
-          <a
-            class="icon-button"
-            href={exam.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={t(prefs.lang, "openSource")}
-            title={t(prefs.lang, "openSource")}
-          >
-            ↗
-          </a>
-        ) : null}
-        <button
-          type="button"
-          class="icon-button"
-          aria-pressed={isBookmarked}
-          aria-label={t(prefs.lang, isBookmarked ? "unbookmark" : "bookmark")}
-          onClick={toggleBookmark}
-        >
-          {isBookmarked ? "★" : "☆"}
-        </button>
-        <button
-          type="button"
-          class="icon-button"
-          aria-label={t(prefs.lang, "questionNavigator")}
-          onClick={() => setShowNavigator(true)}
-        >
-          ▦
-        </button>
-      </div>
-
-      <div class="quiz-progress" aria-hidden="true">
-        <span style={{ inlineSize: `${((session.index + 1) / total) * 100}%` }} />
-      </div>
-      <div class="quiz-meta">
-        <span>
-          {session.index + 1} {t(prefs.lang, "of")} {total}
-        </span>
-        <span class="muted">
-          {t(prefs.lang, "answeredCount", { a: answered, n: total })}
-        </span>
-        <button
-          type="button"
-          class="ghost small"
-          onClick={() => updatePref("showArabic", !prefs.showArabic)}
-        >
-          {t(prefs.lang, prefs.showArabic ? "hideArabic" : "showArabic")}
-        </button>
-      </div>
-
-      {exam.scope && exam.sourceExams && (
-        <details class="combined-source">
-          <summary>
-            {t(prefs.lang, "combinedFrom", { n: exam.sourceExams.length })}
-          </summary>
-          <ul>
-            {exam.sourceExams.map((name) => (
-              <li key={name}><bdi lang="tr">{name}</bdi></li>
-            ))}
-          </ul>
-        </details>
-      )}
-
-      {changed.has(current.id) && (
-        <p class="notice notice-warn">
-          <Badge tone="warn">{t(prefs.lang, "changed")}</Badge>{" "}
-          {t(prefs.lang, "contentUpdated")}
-        </p>
-      )}
-
-      {exam.scope && current.sourceExam && (
-        <p class="muted small">
-          <DataValue
-            template={t(prefs.lang, "fromExam", { name: "\u0000" })}
-            value={current.sourceExam}
-            lang="tr"
-          />
-        </p>
-      )}
-
-      <article class="question" aria-labelledby="question-text">
-        <div class="question-flags">
-          {current.review.length > 0 && (
-            <Badge tone="warn">{t(prefs.lang, "translationReview")}</Badge>
-          )}
-          {current.answerUnknown && (
-            <Badge tone="neutral">{t(prefs.lang, "unknownKey")}</Badge>
+          <div class="pos">
+            {t(lang, "questionOf", {
+              a: formatNumber(lang, session.index + 1),
+              n: formatNumber(lang, total),
+            })}
+          </div>
+          {session.mode === "exam" && (
+            <button
+              type="button"
+              class="btn btn-primary btn-small"
+              onClick={requestSubmit}
+            >
+              {t(lang, "submit")}
+            </button>
           )}
         </div>
-        <RichTextView
-          className="question-tr"
-          id="question-text"
-          content={current.turkish}
-          lang="tr"
-          dir="ltr"
-        />
-        {prefs.showArabic && current.arabic && (
-          <RichTextView
-            className="question-ar"
-            content={current.arabic}
-            lang="ar"
-            dir="rtl"
+        <div class="progress-track" aria-hidden="true">
+          <div
+            class="progress-fill"
+            style={{
+              width: `${Math.round(((session.index + 1) / total) * 100)}%`,
+            }}
           />
-        )}
-        {current.tables.map((rows, index) => (
-          <TableView key={index} rows={rows} />
-        ))}
-      </article>
+        </div>
+      </header>
 
-      <ul class="choices" aria-labelledby="question-text">
-        {current.choices.map((choice) => {
-          const isSelected = selected === choice.letter;
-          const isCorrect = revealed && correctLetter === choice.letter;
-          const isWrong = revealed && isSelected && correctLetter !== choice.letter;
-          const locked = isLocked(session, current.id);
-          const classes = [
-            "choice",
-            isSelected ? "selected" : "",
-            isCorrect ? "correct" : "",
-            isWrong ? "wrong" : "",
-            locked ? "locked" : "",
-          ]
-            .filter(Boolean)
-            .join(" ");
-          return (
-            <li key={choice.letter}>
-              <button
-                type="button"
-                class={classes}
-                aria-pressed={isSelected}
-                aria-disabled={locked}
-                onClick={() => {
-                  if (!locked) choose(choice.letter);
-                }}
-              >
-                <span class="choice-letter">{choice.letter}</span>
-                <ChoiceContent choice={choice} showArabic={prefs.showArabic} />
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-
-      <div class="feedback" role="status" aria-live="polite">
-        {revealed && current.answerUnknown && (
-          <p class="notice">{t(prefs.lang, "answerUnavailable")}</p>
+      <main class="quiz-main" id="main" tabIndex={-1}>
+        {exam.scope && exam.sourceExams && (
+          <details class="combined-source">
+            <summary>
+              {t(lang, "combinedFrom", {
+                n: formatNumber(lang, exam.sourceExams.length),
+              })}
+            </summary>
+            <ul>
+              {exam.sourceExams.map((name) => (
+                <li key={name}>
+                  <bdi lang="tr">{name}</bdi>
+                </li>
+              ))}
+            </ul>
+          </details>
         )}
-        {revealed && !current.answerUnknown && selected && (
-          <p class={selected === correctLetter ? "feedback-ok" : "feedback-bad"}>
-            {selected === correctLetter
-              ? t(prefs.lang, "correct")
-              : (
-                  <>
-                    {t(prefs.lang, "incorrect")} —{" "}
-                    <bdi dir="ltr">
-                      {correctLetter}){" "}
-                      {current.choices.find((c) => c.letter === correctLetter)?.turkish.text ?? ""}
-                    </bdi>
-                  </>
-                )}
+
+        {changed.has(current.id) && (
+          <p class="notice notice-warn">
+            <span class="pill pill-partial">{t(lang, "changed")}</span>{" "}
+            {t(lang, "contentUpdated")}
           </p>
         )}
-      </div>
 
-      {!revealed && (
-        <p class="muted small">
-          {t(prefs.lang, session.mode === "exam" ? "examHint" : "practiceHint")}
-        </p>
-      )}
-
-      <div class="quiz-actions">
-        <button
-          type="button"
-          class="secondary"
-          disabled={session.index === 0}
-          onClick={() => updateSession(goTo(session, session.index - 1, total))}
-        >
-          {t(prefs.lang, "previous")}
-        </button>
-        {session.index < total - 1 ? (
-          <button
-            type="button"
-            class="primary"
-            onClick={() => updateSession(goTo(session, session.index + 1, total))}
-          >
-            {t(prefs.lang, "next")}
-          </button>
-        ) : session.mode === "exam" ? (
-          <button type="button" class="primary" onClick={() => setConfirmSubmit(true)}>
-            {t(prefs.lang, "submit")}
-          </button>
-        ) : (
-          <button
-            type="button"
-            class="primary"
-            disabled={answered === 0 || submitting}
-            onClick={() => void finish()}
-          >
-            {t(prefs.lang, "finish")}
-          </button>
+        {exam.scope && current.sourceExam && (
+          <p class="muted small">
+            <DataValue
+              template={t(lang, "fromExam", { name: "\u0000" })}
+              value={current.sourceExam}
+              lang="tr"
+            />
+          </p>
         )}
-      </div>
-      {session.mode === "exam" && session.index < total - 1 && (
-        <button type="button" class="ghost" onClick={() => setConfirmSubmit(true)}>
-          {t(prefs.lang, "submit")}
-        </button>
-      )}
-      {session.mode === "practice" && session.index < total - 1 && answered > 0 && (
-        <button
-          type="button"
-          class="ghost"
-          disabled={submitting}
-          onClick={() => void finish()}
-        >
-          {t(prefs.lang, "finish")}
-        </button>
-      )}
+
+        <article class="qcard" aria-labelledby="q-stem">
+          <div class="qhead">
+            <span class="qnum" aria-hidden="true">
+              {formatNumber(lang, current.number)}
+            </span>
+            <span class="visually-hidden">
+              {t(lang, "question")} {formatNumber(lang, current.number)}{" "}
+              {t(lang, "of")} {formatNumber(lang, total)}
+            </span>
+            <span class="spacer" />
+            <div class="qtools">
+              {exam.sourceUrl ? (
+                <a
+                  class="tool-btn"
+                  href={exam.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t(lang, "openSource")}
+                  title={t(lang, "openSource")}
+                >
+                  <Icon name="external" className="icon-sm" />
+                </a>
+              ) : null}
+              <button
+                type="button"
+                class="tool-btn"
+                aria-pressed={isBookmarked}
+                aria-label={t(
+                  lang,
+                  isBookmarked ? "unbookmark" : "bookmark",
+                )}
+                title={t(lang, isBookmarked ? "unbookmark" : "bookmark")}
+                onClick={toggleBookmark}
+              >
+                <Icon
+                  name={isBookmarked ? "star-filled" : "star"}
+                  className="icon-sm"
+                />
+              </button>
+              <button
+                type="button"
+                class="tool-btn"
+                aria-pressed={prefs.showArabic}
+                aria-label={t(
+                  lang,
+                  prefs.showArabic ? "hideArabic" : "showArabic",
+                )}
+                title={t(
+                  lang,
+                  prefs.showArabic ? "hideArabic" : "showArabic",
+                )}
+                onClick={() => updatePref("showArabic", !prefs.showArabic)}
+              >
+                <span class="ar-glyph" aria-hidden="true">
+                  {t(lang, "arScriptGlyph")}
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <RichTextView
+            className="stem"
+            id="q-stem"
+            content={current.turkish}
+            lang="tr"
+            dir="ltr"
+          />
+
+          {prefs.showArabic &&
+            (current.arabic &&
+            (current.arabic.text || current.arabic.images.length > 0) ? (
+              <div class="ar-block" dir="rtl" lang="ar">
+                <div class="ar-label">{t(lang, "arabicLabel")}</div>
+                <RichTextView
+                  className="stem"
+                  content={current.arabic}
+                  lang="ar"
+                  dir="rtl"
+                />
+              </div>
+            ) : (
+              <div class="ar-missing" dir="rtl" lang="ar">
+                {t(lang, "arMissing")}
+              </div>
+            ))}
+
+          {current.tables.map((rows, index) => (
+            <TableView key={index} rows={rows} />
+          ))}
+
+          <ul
+            class="choices"
+            aria-labelledby="q-stem"
+            onKeyDown={onChoicesKeyDown}
+          >
+            {current.choices.map((choice, index) => {
+              const isSelected = selected === choice.letter;
+              const isCorrect = revealed && correctLetter === choice.letter;
+              const isWrong =
+                revealed && isSelected && correctLetter !== choice.letter;
+              const classes = [
+                "choice",
+                isSelected ? "selected" : "",
+                isCorrect ? "correct" : "",
+                isWrong ? "wrong" : "",
+                locked ? "locked" : "",
+              ]
+                .filter(Boolean)
+                .join(" ");
+              return (
+                <li key={choice.letter}>
+                  <button
+                    type="button"
+                    class={classes}
+                    aria-pressed={isSelected}
+                    aria-disabled={locked}
+                    tabIndex={locked ? -1 : index === activeChoiceIndex ? 0 : -1}
+                    data-letter={choice.letter}
+                    onClick={() => {
+                      if (!locked) choose(choice.letter);
+                    }}
+                  >
+                    <span class="choice-letter letter" aria-hidden="true">
+                      {choice.letter}
+                    </span>
+                    <ChoiceContent
+                      choice={choice}
+                      showArabic={prefs.showArabic}
+                    />
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+
+          {revealed && current.answerUnknown && (
+            <div class="feedback unk" role="status" aria-live="polite">
+              <span class="mark" aria-hidden="true">
+                <Icon name="help" className="icon-lg" />
+              </span>
+              <div>
+                <div class="verdict">{t(lang, "unknownKey")}</div>
+                <div class="detail">{t(lang, "answerUnavailable")}</div>
+              </div>
+            </div>
+          )}
+          {revealed && !current.answerUnknown && selected && (
+            <div
+              class={`feedback ${
+                selected === correctLetter ? "ok" : "bad"
+              }`}
+              role="status"
+              aria-live="polite"
+            >
+              <span class="mark" aria-hidden="true">
+                <Icon
+                  name={selected === correctLetter ? "check" : "x"}
+                  className="icon-lg"
+                />
+              </span>
+              <div>
+                <div class="verdict">
+                  {selected === correctLetter
+                    ? t(lang, "correct")
+                    : t(lang, "incorrect")}
+                </div>
+                {selected !== correctLetter && correctLetter && (
+                  <div class="detail">
+                    {t(lang, "correctAnswer")}:{" "}
+                    <bdi dir="ltr">
+                      {correctLetter}){" "}
+                      {current.choices.find(
+                        (choice) => choice.letter === correctLetter,
+                      )?.turkish.text ?? ""}
+                    </bdi>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {current.review.length > 0 && (
+            <div class="review-note">
+              <span class="rn-label">{t(lang, "translationReview")}:</span>{" "}
+              {current.review.join(" · ")}
+            </div>
+          )}
+
+          <p class="detail hint">
+            {t(lang, session.mode === "exam" ? "examHint" : "practiceHint")}
+          </p>
+        </article>
+
+        {session.mode === "practice" &&
+          session.index < total - 1 &&
+          answered > 0 && (
+            <div class="quiz-finish-row">
+              <button
+                type="button"
+                class="btn btn-ghost btn-small"
+                disabled={submitting}
+                onClick={() => void finish()}
+              >
+                {t(lang, "finish")}
+              </button>
+            </div>
+          )}
+
+        {storageError && (
+          <p class="notice notice-bad" role="alert">
+            {t(lang, "storageError")}
+          </p>
+        )}
+      </main>
+
+      <nav class="quiz-nav quiz-actions" aria-label={t(lang, "questionNavigator")}>
+        <div class="quiz-nav-inner">
+          <button
+            type="button"
+            class="btn"
+            disabled={session.index === 0}
+            onClick={() =>
+              updateSession(goTo(session, session.index - 1, total))
+            }
+          >
+            {t(lang, "previous")}
+          </button>
+          <button
+            type="button"
+            class="btn btn-map"
+            aria-label={t(lang, "questionNavigator")}
+            title={t(lang, "questionNavigator")}
+            onClick={() => setShowNavigator(true)}
+          >
+            <Icon name="grid" />
+          </button>
+          {session.index < total - 1 ? (
+            <button
+              type="button"
+              class="btn btn-primary primary"
+              onClick={() =>
+                updateSession(goTo(session, session.index + 1, total))
+              }
+            >
+              {t(lang, "next")}
+            </button>
+          ) : session.mode === "exam" ? (
+            <button
+              type="button"
+              class="btn btn-primary primary"
+              onClick={requestSubmit}
+            >
+              {t(lang, "submit")}
+            </button>
+          ) : (
+            <button
+              type="button"
+              class="btn btn-primary primary"
+              disabled={answered === 0 || submitting}
+              onClick={() => void finish()}
+            >
+              {t(lang, "finish")}
+            </button>
+          )}
+        </div>
+      </nav>
 
       {showNavigator && (
         <QuizNavigator
-          lang={prefs.lang}
+          lang={lang}
           exam={exam}
           session={session}
           bookmarks={bookmarks}
@@ -496,10 +679,12 @@ export function Quiz({
       {confirmSubmit && (
         <ConfirmDialog
           titleId="submit-title"
-          title={t(prefs.lang, "submitTitle")}
-          body={t(prefs.lang, "submitBody", { n: unanswered })}
-          cancelLabel={t(prefs.lang, "cancel")}
-          confirmLabel={t(prefs.lang, "confirm")}
+          title={t(lang, "submitTitle")}
+          body={t(lang, "submitBody", {
+            n: formatNumber(lang, unanswered),
+          })}
+          cancelLabel={t(lang, "cancel")}
+          confirmLabel={t(lang, "submit")}
           tone="primary"
           busy={submitting}
           onClose={() => setConfirmSubmit(false)}
@@ -507,11 +692,21 @@ export function Quiz({
         />
       )}
 
-      {storageError && (
-        <p class="notice notice-bad" role="alert">
-          {t(prefs.lang, "storageError")}
-        </p>
+      {confirmQuit && (
+        <ConfirmDialog
+          titleId="quit-title"
+          title={t(lang, "quitTitle")}
+          body={t(lang, "quitBody")}
+          cancelLabel={t(lang, "quitKeep")}
+          confirmLabel={t(lang, "quitLeave")}
+          tone="primary"
+          onClose={() => setConfirmQuit(false)}
+          onConfirm={() => {
+            setConfirmQuit(false);
+            navigate(`/course/${exam.courseId}`);
+          }}
+        />
       )}
-    </div>
+    </>
   );
 }

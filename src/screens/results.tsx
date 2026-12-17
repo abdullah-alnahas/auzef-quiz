@@ -1,9 +1,15 @@
 import { useEffect, useState } from "preact/hooks";
-import { Badge, ChoiceContent, RichTextView } from "../components.tsx";
+import {
+  ChoiceContent,
+  DataValue,
+  RichTextView,
+  TableView,
+} from "../components.tsx";
 import { parseScope, scopeCode } from "../combine.ts";
 import { loadCombinedExam, loadExam } from "../data.ts";
 import { percent, score } from "../engine.ts";
-import { backArrow, scopeTitle, t } from "../i18n.ts";
+import { Icon } from "../icons.tsx";
+import { scopeTitle, t } from "../i18n.ts";
 import type { ScreenProps } from "../props.ts";
 import {
   deleteSession,
@@ -12,6 +18,7 @@ import {
   sessionKey,
   type Attempt,
 } from "../storage.ts";
+import { formatNumber, properCase } from "../text.ts";
 import type { Exam } from "../types.ts";
 
 type Filter = "all" | "incorrect" | "unanswered" | "bookmarked";
@@ -27,6 +34,8 @@ type LoadState =
       bookmarks: Set<number>;
     };
 
+const RING_CIRCUMFERENCE = 2 * Math.PI * 52;
+
 export function Results({
   attemptId,
   prefs,
@@ -34,6 +43,7 @@ export function Results({
   navigate,
   manifest,
 }: ScreenProps & { attemptId: number }) {
+  const { lang } = prefs;
   const [state, setState] = useState<LoadState>({ kind: "loading" });
   const [filter, setFilter] = useState<Filter>("all");
 
@@ -79,216 +89,350 @@ export function Results({
   }, [attemptId, manifest]);
 
   if (state.kind === "failed") {
-    return <p class="notice">{t(prefs.lang, "error")}</p>;
+    return (
+      <main class="shell" id="main" tabIndex={-1}>
+        <p class="notice">{t(lang, "error")}</p>
+      </main>
+    );
   }
   if (state.kind === "loading") {
-    return <p class="muted">{t(prefs.lang, "loading")}</p>;
+    return (
+      <main class="shell" id="main" tabIndex={-1}>
+        <p class="muted">{t(lang, "loading")}</p>
+      </main>
+    );
   }
   const { attempt, exam, bookmarks } = state;
 
   const result = score(exam, attempt.answers);
+  const pct = percent(result);
+  const ringOffset = RING_CIRCUMFERENCE * (1 - pct / 100);
   const shown = exam.questions.filter((question) => {
     const chosen = attempt.answers[question.id];
     if (filter === "incorrect") {
-      return Boolean(chosen) && question.answer !== null && chosen !== question.answer;
+      return (
+        Boolean(chosen) &&
+        question.answer !== null &&
+        chosen !== question.answer
+      );
     }
     if (filter === "unanswered") return !chosen;
     if (filter === "bookmarked") return bookmarks.has(question.number);
     return true;
   });
 
-  // Build summary badge for a review item
-  const summaryBadge = (question: Exam["questions"][number], chosen: string | undefined) => {
-    if (question.answer === null) {
-      return <Badge tone="neutral">{t(prefs.lang, "unknownKey")}</Badge>;
-    }
-    if (chosen === question.answer) {
-      return <Badge tone="ok">{t(prefs.lang, "correct")}</Badge>;
-    }
-    if (chosen) {
-      return <Badge tone="bad">{t(prefs.lang, "incorrect")}</Badge>;
-    }
-    return <Badge tone="warn">{t(prefs.lang, "unanswered")}</Badge>;
-  };
+  const course = manifest.courses.find(
+    (entry) => entry.courseId === exam.courseId,
+  );
+  const backLabel = course
+    ? properCase(course.course)
+    : t(lang, "backToCourses");
+
+  const context = exam.scope
+    ? `${properCase(exam.course)} — ${scopeTitle(lang, parseScope(exam.scope))}`
+    : exam.exam;
 
   return (
-    <div class="stack">
-      <button
-        type="button"
-        class="ghost back"
-        onClick={() => navigate(`/course/${exam.courseId}`)}
-      >
-        {backArrow(prefs.lang)} {t(prefs.lang, "back")}
-      </button>
-      <h1>{t(prefs.lang, "results")}</h1>
-      <button
-        type="button"
-        class="ghost small"
-        onClick={() => updatePref("showArabic", !prefs.showArabic)}
-      >
-        {t(prefs.lang, prefs.showArabic ? "hideArabic" : "showArabic")}
-      </button>
-      <p class="muted">
-        {exam.scope ? (
-          <>
-            <bdi lang="tr">{exam.course}</bdi> —{" "}
-            {scopeTitle(prefs.lang, parseScope(exam.scope))}
-          </>
-        ) : (
-          <bdi lang="tr">{exam.exam}</bdi>
-        )}
-      </p>
-
-      <section class="score-card" aria-label={t(prefs.lang, "score")}>
-        <div class="score-main">
-          <strong>{percent(result)}%</strong>
-          <span class="muted">{t(prefs.lang, "scoreNote")}</span>
-        </div>
-        <ul class="score-grid">
-          <li>
-            <span class="score-num">{result.correct}</span>
-            <span>{t(prefs.lang, "correct")}</span>
-          </li>
-          <li>
-            <span class="score-num">{result.incorrect}</span>
-            <span>{t(prefs.lang, "incorrect")}</span>
-          </li>
-          <li>
-            <span class="score-num">{result.unanswered}</span>
-            <span>{t(prefs.lang, "unanswered")}</span>
-          </li>
-          <li>
-            <span class="score-num">{result.unknown}</span>
-            <span>{t(prefs.lang, "unknownKey")}</span>
-          </li>
-        </ul>
-      </section>
-
-      <div class="filters" role="group" aria-label={t(prefs.lang, "results")}>
-        {(["all", "incorrect", "unanswered", "bookmarked"] as Filter[]).map((value) => (
+    <>
+      <nav class="crumbs shell" aria-label={t(lang, "backToCourses")}>
+        <a class="crumb" href={`#/course/${exam.courseId}`}>
+          <Icon
+            name={lang === "ar" ? "arrow-right" : "arrow-left"}
+            className="icon-sm"
+          />
+          <bdi lang="tr">{backLabel}</bdi>
+        </a>
+      </nav>
+      <main class="shell" id="main" tabIndex={-1}>
+        <div class="results-head">
+          <div>
+            <h1>{t(lang, "results")}</h1>
+            <div class="result-context">
+              <bdi lang="tr">{context}</bdi>
+            </div>
+          </div>
           <button
-            key={value}
             type="button"
-            class={filter === value ? "primary" : "secondary"}
-            aria-pressed={filter === value}
-            onClick={() => setFilter(value)}
-          >
-            {t(
-              prefs.lang,
-              value === "all"
-                ? "reviewAll"
-                : value === "incorrect"
-                  ? "reviewIncorrect"
-                  : value === "unanswered"
-                    ? "reviewUnanswered"
-                    : "reviewBookmarked",
+            class="tool-btn"
+            aria-pressed={prefs.showArabic}
+            aria-label={t(
+              lang,
+              prefs.showArabic ? "hideArabic" : "showArabic",
             )}
-          </button>
-        ))}
-      </div>
-
-      {shown.length === 0 && (
-        <div class="empty-state">
-          <p class="muted">{t(prefs.lang, "noReviewItems")}</p>
-          <button type="button" class="secondary" onClick={() => setFilter("all")}>
-            {t(prefs.lang, "showAllQuestions")}
+            title={t(lang, prefs.showArabic ? "hideArabic" : "showArabic")}
+            onClick={() => updatePref("showArabic", !prefs.showArabic)}
+          >
+            <span class="ar-glyph" aria-hidden="true">
+              {t(lang, "arScriptGlyph")}
+            </span>
           </button>
         </div>
-      )}
 
-      <button
-        type="button"
-        class="primary"
-        onClick={() => {
-          void deleteSession(sessionKey(exam.examId, attempt.mode)).finally(() =>
-            navigate(
-              exam.scope
-                ? `/combined/${exam.courseId}/${scopeCode(parseScope(exam.scope))}/${attempt.mode}`
-                : `/quiz/${exam.examId}/${attempt.mode}`,
-            ),
-          );
-        }}
-      >
-        {t(prefs.lang, "tryAgain")}
-      </button>
+        <section class="score-card" aria-label={t(lang, "score")}>
+          <svg
+            class="ring"
+            viewBox="0 0 120 120"
+            role="img"
+            aria-label={`${t(lang, "score")}: ${pct}%`}
+          >
+            <circle class="ring-bg" cx="60" cy="60" r="52" />
+            <circle
+              class="ring-val"
+              cx="60"
+              cy="60"
+              r="52"
+              stroke-dasharray={RING_CIRCUMFERENCE}
+              stroke-dashoffset={ringOffset}
+            />
+            <text
+              class="ring-text"
+              x="60"
+              y="60"
+              text-anchor="middle"
+              dominant-baseline="central"
+            >
+              {pct}%
+            </text>
+          </svg>
+          <div class="score-info score-main">
+            <div class="big">
+              <strong>{pct}%</strong>
+            </div>
+            <div class="score-detail">
+              {formatNumber(lang, result.correct)} /{" "}
+              {formatNumber(lang, result.known)} {t(lang, "correct")}
+            </div>
+            <div class="note">{t(lang, "scoreNote")}</div>
+            <div class="score-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                onClick={() => {
+                  void deleteSession(
+                    sessionKey(exam.examId, attempt.mode),
+                  ).finally(() =>
+                    navigate(
+                      exam.scope
+                        ? `/combined/${exam.courseId}/${scopeCode(
+                            parseScope(exam.scope),
+                          )}/${attempt.mode}`
+                        : `/quiz/${exam.examId}/${attempt.mode}`,
+                    ),
+                  );
+                }}
+              >
+                {t(lang, "tryAgain")}
+              </button>
+              <a class="btn" href={`#/course/${exam.courseId}`}>
+                {t(lang, "backToCourses")}
+              </a>
+            </div>
+          </div>
+        </section>
 
-      <ol class="review-list">
-        {shown.map((question) => {
-          const chosen = attempt.answers[question.id];
-          return (
-            <details key={question.id} class="review-item" open>
-              <summary>
-                <span class="rnum">{t(prefs.lang, "question")} {question.number}</span>
-                {summaryBadge(question, chosen)}
-              </summary>
-              <div class="rbody">
-                {question.sourceExam && (
-                  <p class="muted small"><bdi lang="tr">{question.sourceExam}</bdi></p>
-                )}
-                <RichTextView
-                  className="review-tr"
-                  content={question.turkish}
-                  lang="tr"
-                  dir="ltr"
-                />
-                {prefs.showArabic && question.arabic && (
-                  <RichTextView
-                    className="review-ar"
-                    content={question.arabic}
-                    lang="ar"
-                    dir="rtl"
-                  />
-                )}
-                <ol class="review-choices">
-                  {question.choices.map((choice) => {
-                    const isChosen = chosen === choice.letter;
-                    const isCorrect = question.answer === choice.letter;
-                    const isWrong = isChosen && question.answer !== null && chosen !== question.answer;
-                    return (
-                      <li
-                        key={choice.letter}
-                        class={[
-                          "review-choice",
-                          isChosen ? "chosen" : "",
-                          isCorrect ? "correct" : "",
-                          isWrong ? "wrong" : "",
-                        ]
-                        .filter(Boolean)
-                        .join(" ")}
-                      >
-                        <span class="choice-letter">{choice.letter}</span>
-                        <ChoiceContent choice={choice} showArabic={prefs.showArabic} />
-                        {isChosen && (
-                          <span class="review-tag">{t(prefs.lang, "yourAnswer")}</span>
-                        )}
-                        {isCorrect && (
-                          <span class="review-tag review-tag-ok">
-                            {t(prefs.lang, "correctAnswer")}
-                          </span>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ol>
-              </div>
-            </details>
-          );
-        })}
-      </ol>
-      <footer class="footer shell">
-        <div class="footer-row">
-          <span>{t(prefs.lang, "conceptNote")}</span>
-          <div class="footer-stats">
-            <span><b>{manifest.courses.length}</b> {t(prefs.lang, "courses")}</span>
-            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.length, 0)}</b> {t(prefs.lang, "unitExam")}</span>
-            <span><b>{manifest.courses.reduce((a, c) => a + c.exams.reduce((x, e) => x + e.questionCount, 0), 0)}</b> {t(prefs.lang, "unitQuestion")}</span>
+        <div class="stat-grid">
+          <div class="stat ok">
+            <div class="n">{formatNumber(lang, result.correct)}</div>
+            <div class="l">{t(lang, "correct")}</div>
+          </div>
+          <div class="stat bad">
+            <div class="n">{formatNumber(lang, result.incorrect)}</div>
+            <div class="l">{t(lang, "incorrect")}</div>
+          </div>
+          <div class="stat">
+            <div class="n">{formatNumber(lang, result.unanswered)}</div>
+            <div class="l">{t(lang, "unanswered")}</div>
+          </div>
+          <div class="stat muted">
+            <div class="n">{formatNumber(lang, result.unknown)}</div>
+            <div class="l">{t(lang, "unknownKey")}</div>
           </div>
         </div>
-        <div class="footer-row footer-privacy">
-          <span>{t(prefs.lang, "privacyNote")}</span>
-          <a href="https://github.com/abdullah-alnahas/auzef-quiz" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+        <div
+          class="filter-tabs"
+          role="group"
+          aria-label={t(lang, "results")}
+        >
+          {(["all", "incorrect", "unanswered", "bookmarked"] as Filter[]).map(
+            (value) => (
+              <button
+                key={value}
+                type="button"
+                class="filter-tab"
+                aria-pressed={filter === value}
+                onClick={() => setFilter(value)}
+              >
+                {t(
+                  lang,
+                  value === "all"
+                    ? "reviewAll"
+                    : value === "incorrect"
+                      ? "reviewIncorrect"
+                      : value === "unanswered"
+                        ? "reviewUnanswered"
+                        : "reviewBookmarked",
+                )}
+              </button>
+            ),
+          )}
         </div>
-      </footer>
-    </div>
+
+        {shown.length === 0 ? (
+          <div class="empty-note">
+            <p>{t(lang, "noReviewItems")}</p>
+            <button
+              type="button"
+              class="btn btn-small"
+              onClick={() => setFilter("all")}
+            >
+              {t(lang, "showAllQuestions")}
+            </button>
+          </div>
+        ) : (
+          <ol class="review-list">
+            {shown.map((question) => {
+              const chosen = attempt.answers[question.id];
+              const stem = question.turkish.text;
+              const isMarked = bookmarks.has(question.number);
+              return (
+                <li key={question.id}>
+                  <details class="review-item" open>
+                    <summary>
+                      <span class="rnum">
+                        {formatNumber(lang, question.number)}
+                      </span>
+                      <span class="rtext" dir="ltr" lang="tr">
+                        {stem.slice(0, 90)}
+                        {stem.length > 90 ? "…" : ""}
+                      </span>
+                      {question.answer === null && (
+                        <span class="pill rtag pill-mock">
+                          {t(lang, "unknownKey")}
+                        </span>
+                      )}
+                      {isMarked && (
+                        <span class="rtag summary-star" title={t(lang, "bookmark")}>
+                          <Icon name="star-filled" className="icon-sm" />
+                        </span>
+                      )}
+                    </summary>
+                    <div class="rbody">
+                      <RichTextView
+                        className="stem review-tr"
+                        content={question.turkish}
+                        lang="tr"
+                        dir="ltr"
+                      />
+                      {prefs.showArabic &&
+                        question.arabic &&
+                        (question.arabic.text ||
+                          question.arabic.images.length > 0) && (
+                          <div class="ar-block" dir="rtl" lang="ar">
+                            <div class="ar-label">
+                              {t(lang, "arabicLabel")}
+                            </div>
+                            <RichTextView
+                              className="stem review-ar"
+                              content={question.arabic}
+                              lang="ar"
+                              dir="rtl"
+                            />
+                          </div>
+                        )}
+                      {question.tables.map((rows, index) => (
+                        <TableView key={index} rows={rows} />
+                      ))}
+                      <ol class="choices review-choices">
+                        {question.choices.map((choice) => {
+                          const isChosen = chosen === choice.letter;
+                          const isCorrect = question.answer === choice.letter;
+                          const isWrong =
+                            isChosen &&
+                            question.answer !== null &&
+                            chosen !== question.answer;
+                          const neutralChosen =
+                            isChosen && question.answer === null;
+                          return (
+                            <li key={choice.letter}>
+                              <div
+                                class={[
+                                  "choice",
+                                  "review-choice",
+                                  isChosen ? "chosen" : "",
+                                  isCorrect ? "correct" : "",
+                                  isWrong ? "wrong" : "",
+                                ]
+                                  .filter(Boolean)
+                                  .join(" ")}
+                              >
+                                <span
+                                  class="choice-letter letter"
+                                  aria-hidden="true"
+                                >
+                                  {choice.letter}
+                                </span>
+                                <ChoiceContent
+                                  choice={choice}
+                                  showArabic={prefs.showArabic}
+                                />
+                                {isCorrect && (
+                                  <span class="review-tag review-tag-ok">
+                                    <Icon
+                                      name="check"
+                                      className="icon-sm"
+                                    />
+                                    {t(
+                                      lang,
+                                      isChosen
+                                        ? "yourAnswer"
+                                        : "correctAnswer",
+                                    )}
+                                  </span>
+                                )}
+                                {isWrong && (
+                                  <span class="review-tag review-tag-bad">
+                                    <Icon name="x" className="icon-sm" />
+                                    {t(lang, "yourAnswer")}
+                                  </span>
+                                )}
+                                {neutralChosen && (
+                                  <span class="review-tag">
+                                    {t(lang, "yourAnswer")}
+                                  </span>
+                                )}
+                              </div>
+                            </li>
+                          );
+                        })}
+                      </ol>
+                      {question.review.length > 0 && (
+                        <div class="review-note">
+                          <span class="rn-label">
+                            {t(lang, "translationReview")}:
+                          </span>{" "}
+                          {question.review.join(" · ")}
+                        </div>
+                      )}
+                      {question.sourceExam && (
+                        <div class="from-exam">
+                          <DataValue
+                            template={t(lang, "fromExam", {
+                              name: "\u0000",
+                            })}
+                            value={question.sourceExam}
+                            lang="tr"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  </details>
+                </li>
+              );
+            })}
+          </ol>
+        )}
+      </main>
+    </>
   );
 }

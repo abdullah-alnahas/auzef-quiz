@@ -71,12 +71,12 @@ export function ChoiceContent({
   showArabic: boolean;
 }) {
   return (
-    <span class="choice-body">
-      <span class="choice-tr" lang="tr" dir="ltr">
+    <span class="choice-body body">
+      <span class="choice-tr tr" lang="tr" dir="ltr">
         {choice.turkish.text}
       </span>
       {showArabic && choice.arabic && (
-        <span class="choice-ar" lang="ar" dir="rtl">
+        <span class="choice-ar ar" lang="ar" dir="rtl">
           {choice.arabic.text}
         </span>
       )}
@@ -193,7 +193,7 @@ export function Dialog({
         onClose();
       }}
     >
-      {children}
+      <div class="dialog-inner">{children}</div>
     </dialog>
   );
 }
@@ -223,12 +223,17 @@ export function ConfirmDialog({
   return (
     <Dialog titleId={titleId} onClose={onClose}>
       <h2 id={titleId}>{title}</h2>
-      <p>{body}</p>
+      <p class="body">{body}</p>
       <div class="dialog-actions">
-        <button type="button" class="ghost" onClick={onClose}>
+        <button type="button" class="btn ghost" onClick={onClose}>
           {cancelLabel}
         </button>
-        <button type="button" class={tone} disabled={busy} onClick={onConfirm}>
+        <button
+          type="button"
+          class={tone === "primary" ? "btn btn-primary primary" : "btn danger"}
+          disabled={busy}
+          onClick={onConfirm}
+        >
           {confirmLabel}
         </button>
       </div>
