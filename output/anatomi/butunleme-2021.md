@@ -353,6 +353,5 @@ scraped_at: 2026-11-12T16:21:50+03:00
 - B) Toplayıcı kanallar — القنوات الجامعة
 - C) Glomerul — الكبيبة
 - D) Distal tüp — الأنبوب البعيد
-- E) Henle kulpu Cevap : Glomerul Anatomi 2021 Bütünleme — عروة هنلي. الإجابة: الكبيبة. تشريح 2021 التكميلي
-<!-- REVIEW: q35.E: يتضمن نص الخيار بقايا من مفتاح الإجابة في المصدر -->
-**Answer:** UNKNOWN
+- E) Henle kulpu — عروة هنلي
+**Answer:** C

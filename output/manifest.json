@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:46:22+03:00",
+  "generated_at": "2026-12-17T14:03:55+03:00",
   "count": 778,
   "exams": [
     {
@@ -582,14 +582,14 @@
       "source_url": "https://lolonolo.com/2021/02/12/anatomi-2021-butunleme/",
       "file": "anatomi/butunleme-2021.md",
       "question_count": 35,
-      "answered_count": 34,
-      "unknown_count": 1,
-      "review_flags": 1,
+      "answered_count": 35,
+      "unknown_count": 0,
+      "review_flags": 0,
       "answer_source": "inline",
       "status": "done",
       "scraped_at": "2026-11-12T16:21:50+03:00",
-      "content_hash": "4257db2fa50565754bd5437b7e839acf840d862a4ac02cf4076cf22cb50ac3a0",
-      "file_hash": "sha256:c2c997d5bfa9d47891d0aab3ca3a8951d138473d23579061828d269e0dc329b3",
+      "content_hash": "f7822b332a4c1ef888dd20da1364df37335db141912fb782bfea8b605f947f1f",
+      "file_hash": "sha256:ffc12b50fb2db6820e8b6fb023e8ff67c779b2daefd02e9bcc126fbc7e639060",
       "translated": true,
       "omitted_questions": [],
       "state": "rendered",
@@ -1889,9 +1889,9 @@
           "stem": "Üst solunum yollarında çocuklarda en sık görülen komplikasyon?"
         }
       ],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Anne Çocuk Sağlığı",
@@ -2093,9 +2093,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Anne Çocuk Sağlığı",
@@ -2723,9 +2723,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Atatürk İlkeleri ve İnkılap Tarihi 2",
@@ -3311,9 +3311,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Çocuk Edebiyatı",
@@ -3335,9 +3335,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Çocuk Edebiyatı",
@@ -6511,9 +6511,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Çocukluk Döneminde Sanat Ve Yaratıcılık",
@@ -7973,9 +7973,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Erken Çocukluk Eğitiminde Yaklaşımlar Ve Prog.",
@@ -8963,9 +8963,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Fiziksel Büyüme ve Motor Gelişim",
@@ -9089,9 +9089,9 @@
           "stem": "Aşağıdakilerden hangisi orta çocukluk döneminin bilişsel gelişim özelliklerinden biri\ndeğildir?A- mantıksal bir soru ile karşı karşıya kaldıklarında zihinlerinden genellikle problemleri\nçözebilmektedirler"
         }
       ],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Gelişim Psikolojisi",
@@ -9233,9 +9233,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Gelişim Psikolojisi",
@@ -11260,9 +11260,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "İstatistik",
@@ -11452,9 +11452,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Koruyucu Ruh Sağlığı ve Dayanıklılık",
@@ -12454,9 +12454,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Okul Öncesi Eğitim Programları 2",
@@ -12502,9 +12502,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Okul Öncesi Eğitim Programları 2",
@@ -13906,9 +13906,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Özel Eğitime Giriş",
@@ -16881,9 +16881,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Sosyal Psikoloji ( Ve Giriş-1 )",
@@ -17145,9 +17145,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Sosyolojiye Giriş",
@@ -18044,9 +18044,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Üstün Zekâlı Ve Yetenekli Çocuklar Ve Eğitimleri",
@@ -18638,9 +18638,9 @@
       "file_hash": null,
       "translated": false,
       "omitted_questions": [],
-      "state": "queued",
-      "translation_state": "queued",
-      "next_action": "translate"
+      "state": "translated",
+      "translation_state": "complete",
+      "next_action": "merge"
     },
     {
       "course": "Yaşam Becerileri",
@@ -33508,12 +33508,12 @@
     "out_of_scope": 998,
     "saved_exams": 778,
     "questions": 16410,
-    "unknown": 23,
-    "review": 217,
+    "unknown": 22,
+    "review": 216,
     "rendered": 356,
     "courses": 54,
     "courses_complete": 2,
     "errors": 0,
-    "warnings": 6
+    "warnings": 1
   }
 }

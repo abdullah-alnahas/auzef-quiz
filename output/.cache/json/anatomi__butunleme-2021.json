@@ -1436,20 +1436,17 @@
         },
         {
           "letter": "E",
-          "text": "Henle kulpu Cevap : Glomerul Anatomi 2021 Bütünleme",
+          "text": "Henle kulpu",
           "images": [],
-          "text_ar": "عروة هنلي. الإجابة: الكبيبة. تشريح 2021 التكميلي"
+          "text_ar": "عروة هنلي"
         }
       ],
-      "answer": "UNKNOWN",
-      "stem_ar": "في أي وحدة يحدث الترشيح، وهو الخطوة الأولى في تكوّن البول؟",
-      "review": [
-        "q35.E: يتضمن نص الخيار بقايا من مفتاح الإجابة في المصدر"
-      ]
+      "answer": "C",
+      "stem_ar": "في أي وحدة يحدث الترشيح، وهو الخطوة الأولى في تكوّن البول؟"
     }
   ],
   "_debug": {
     "format": "legacy"
   },
-  "content_hash": "4257db2fa50565754bd5437b7e839acf840d862a4ac02cf4076cf22cb50ac3a0"
+  "content_hash": "f7822b332a4c1ef888dd20da1364df37335db141912fb782bfea8b605f947f1f"
 }

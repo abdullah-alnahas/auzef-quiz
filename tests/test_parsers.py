@@ -117,6 +117,37 @@ Cevap : C) üç
     assert qs[1]["stem"] == "İkinci soru?"
 
 
+
+def test_text_only_answer_matching_an_option():
+    html = page("""
+1- İdrar oluşumunda ilk basamak olan Filtrasyon hangi birimde gerçekleşir?
+A) Proksimal tüp
+B) Toplayıcı kanallar
+C) Glomerul
+D) Distal tüp
+E) Henle kulpu
+Cevap : Glomerul
+Anatomi 2021 Bütünleme
+""")
+    q = extract(html)[0]
+    assert q["answer"] == "C"
+    assert q["choices"][-1]["text"] == "Henle kulpu"
+
+
+def test_text_only_answer_that_matches_no_option_is_not_guessed():
+    html = page("""
+1- Bir soru nedir?
+A) bir
+B) iki
+C) üç
+D) dört
+E) beş
+Cevap : bilinmeyen
+""")
+    q = extract(html)[0]
+    assert q["answer"] == "UNKNOWN"
+    assert q["choices"][-1]["text"] == "beş"
+
 def test_collapsed_b_option_is_split_back_out():
     html = page("""
 1- Hangisi?

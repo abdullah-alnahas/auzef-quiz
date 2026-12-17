@@ -11,6 +11,8 @@ import re
 
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+from common import fold
+
 
 def _lines(node: Tag):
     """Text split into logical lines, <br> and block tags becoming newlines."""
@@ -52,6 +54,21 @@ def _lines(node: Tag):
 Q_RE = re.compile(r"^(\d{1,3})\s*[\.\)\-]\s*(.+)$")
 C_RE = re.compile(r"^([A-E])\s*[\)\.\-]\s*(.+)$")
 ANS_RE = re.compile(r"^(?:Cevap|CEVAP|Doğru Cevap|Doğru Yanıt)\s*[:\-]\s*([A-E])\s*[\)\.\-]?\s*(.*)$")
+ANS_TEXT_RE = re.compile(r"^(?:Cevap|CEVAP|Doğru Cevap|Doğru Yanıt)\s*[:\-]\s*(.+)$")
+
+
+def _option_letter(choices: list, text: str) -> str | None:
+    """Letter of the option whose text matches an answer given by text only.
+
+    Some legacy pages write "Cevap : Glomerul" instead of the option letter.
+    Accept it only when the text equals exactly one listed option, so nothing
+    is ever guessed.
+    """
+    want = fold(text)
+    if not want:
+        return None
+    matches = [c["letter"] for c in choices if fold(c["text"]) == want]
+    return matches[0] if len(matches) == 1 else None
 
 STOP = re.compile(r"^(İlgili|Benzer|Önerilen|Yorumlar|Paylaş|Etiketler|Bu yazı|Sonraki|Önceki)\b", re.I)
 
@@ -79,7 +96,7 @@ def parse_legacy(article: Tag, ) -> list:
                 return False
             if C_RE.match(lines[j]):
                 return True
-            if Q_RE.match(lines[j]) or ANS_RE.match(lines[j]):
+            if Q_RE.match(lines[j]) or ANS_RE.match(lines[j]) or ANS_TEXT_RE.match(lines[j]):
                 return False
             j += 1
         return False
@@ -108,6 +125,13 @@ def parse_legacy(article: Tag, ) -> list:
                 cur["answer"] = am.group(1)
                 i += 1
                 continue
+            tm = ANS_TEXT_RE.match(ln)
+            if tm:
+                letter = _option_letter(cur["choices"], tm.group(1))
+                if letter:
+                    cur["answer"] = letter
+                i += 1
+                continue
             cm = C_RE.match(ln)
             # Some pages state the answer by repeating the correct option
             # instead of writing "Cevap :". Accept it only on an exact match
@@ -126,6 +150,7 @@ def parse_legacy(article: Tag, ) -> list:
                 # continuation lines of a choice until the next marker
                 while i < len(lines) and not C_RE.match(lines[i]) \
                         and not Q_RE.match(lines[i]) and not ANS_RE.match(lines[i]) \
+                        and not ANS_TEXT_RE.match(lines[i]) \
                         and not STOP.match(lines[i]):
                     cur["choices"][-1]["text"] += " " + lines[i]
                     i += 1
@@ -179,6 +204,15 @@ def parse_bare(article: Tag, titles=()) -> list:
         if am:
             if cur and 4 <= len(cur["choices"]) <= 5 and cur["stem"].strip():
                 cur["answer"] = am.group(1)
+                questions.append(cur)
+            cur = None
+            continue
+        tm = ANS_TEXT_RE.match(ln)
+        if tm:
+            if cur and 4 <= len(cur["choices"]) <= 5 and cur["stem"].strip():
+                letter = _option_letter(cur["choices"], tm.group(1))
+                if letter:
+                    cur["answer"] = letter
                 questions.append(cur)
             cur = None
             continue

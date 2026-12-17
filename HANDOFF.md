@@ -7,7 +7,7 @@ _Last updated: 2026-12-17_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo
 | Item | Current state |
 | --- | --- |
 | Live app | https://abdullah-alnahas.github.io/auzef-quiz/ |
-| Latest deploy | **success** — workflow `50027965765` on `f93c152` |
+| Latest deploy | **success** on `main` (run `gh run list` for the current run) |
 | Branch | `main` (clean except the untracked `.ogg` file); `feat/concept-parity` merged |
 | App manifest | 10 courses · 356 exams · 6,866 questions (all translated) |
 | Config corpus | 1,109 entries: 778 parsed, 226 fetch_missing, 101 skipped_quality, 4 duplicate_content |
@@ -15,8 +15,7 @@ _Last updated: 2026-12-17_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo
 | Remaining parsed exams | **403 exams / 56,109 items** across 43 wider-corpus courses |
 | Pending merge | **19 wider-corpus translations are done files only — not rendered/ingested** (per user request, do not run the pipeline until asked) |
 
-- The "Reading Room" concept is **ported into the Preact PWA and deployed**.
-  `concept.html` remains the standalone design prototype/reference.
+- The "Reading Room" design is **ported into the Preact PWA and deployed**.
 - The app is offline-first, static GitHub Pages, Arabic UI by default with a Turkish toggle,
   hash routing, no backend/accounts.
 - Current working tree should only show the untracked
@@ -84,9 +83,8 @@ npm test                                  # vitest: 8 files, 73 tests passed
 ./node_modules/.bin/tsc --noEmit          # clean (npm run lint wrapper unreliable)
 npm run build                             # Ok; JS 69.23 kB (23.31 gzip), CSS 32.97 kB (6.77 gzip)
 npx playwright test                       # 21 passed (webServer builds + previews)
-/usr/bin/python3 -m pytest tests -q       # 52 passed
+/usr/bin/python3 -m pytest tests -q       # 54 passed
 /usr/bin/python3 scripts/check_batch.py <exam_id> ...   # must print OK
-node scripts/audit-concept.mjs            # concept audit; needs static server on :8124
 ```
 
 - Playwright covers home/course/quiz/results, theme/lang, bookmarks, offline downloads,
@@ -104,7 +102,9 @@ node scripts/audit-concept.mjs            # concept audit; needs static server o
   arabic{text,images}, choices[]{letter,turkish,arabic}, answer ("A"–"E" | null),
   answerUnknown, review[], tables[] }`.
 - 0 tables, 0 images in shipped corpus (render paths exist but unexercised).
-- 217 questions carry review translation notes; exactly 1 question has `answer: null`.
+- 206 questions carry 216 review translation notes; 0 questions have `answer: null`
+  (legacy text answers like `Cevap : Glomerul` are matched to an option exactly;
+  `anatomi__butunleme-2021` Q35 was repaired this way).
 - Longest stems: 994 chars TR / 847 chars AR.
 - Scope mapping: ünite→unit, mock vize→vize-deneme, mock other→final-deneme, rest
   vize/final (bütünleme folds into final).
@@ -180,32 +180,5 @@ node scripts/audit-concept.mjs            # concept audit; needs static server o
 - `scripts/sync_course_listings.py` — adds newly listed real sittings to config and
   emits a fetch list.
 - `config/fetch_courses.txt`, `config/fetch_new.txt` — URL lists for last refresh.
-- `scripts/audit-concept.mjs` — re-runnable concept audit harness.
 - `scripts/check_batch.py`, `scripts/render_all.py`, `tools/ingest/cli.ts` — translation
   validation, rendering and ingestion pipeline.
-
-## Concept prototype (historical reference)
-
-`concept.html` is the original single-file, dependency-free vanilla JS/CSS prototype that
-reads `./public/data/manifest.json` and `./public/data/exams/{examId}.json` at runtime
-(`DATA_BASE = "./public/data/"`). It is **592,803 bytes (~579 KiB)** including embedded
-fonts, current sha256 `d58a33b95dd602c01a8800299b4fce192e317ddc4b59f14df1acffb42374720a`.
-
-Run it from repo root so `./public/data` resolves:
-
-```bash
-cd /home/abdullah/Documents/hdd/auzef-lolonolo
-python3 -m http.server 8123   # open http://localhost:8123/concept.html
-```
-
-- The production implementation is the Preact PWA in `src/`; do not edit `concept.html`
-  as part of app work unless intentionally updating the prototype.
-- `CONCEPT_AUDIT.md` records a ux-audit-framework-v2 gate PASS with 0 axe violations
-  across 16 runs, but that run was against an earlier concept revision
-  (`concept.html` sha `ddd33e9b…`, 582,388 bytes). Re-run `node scripts/audit-concept.mjs`
-  if auditing the current prototype; app accessibility is covered by Playwright axe tests.
-- Items that were open for the concept prototype (optional roving tabindex for choices,
-  print stylesheet exercise, resume card finished sessions, concept-local quota handling,
-  concept-local session href fragility, concept lacked service worker) are **not app
-  blockers**: the PWA has print/reduced-motion CSS, inline SVG icons, footer privacy
-  note, per-course exam search, storage error handling, and a service worker.
