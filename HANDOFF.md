@@ -1,6 +1,6 @@
 # Handoff — `concept.html` redesign ("The Reading Room")
 
-Date: 2026-12-16 · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo` · Status: **design complete, verified and audited**
+Date: 2026-12-16 · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo` · Status: **design complete, ported to the PWA, verified and audited**
 Full audit: `CONCEPT_AUDIT.md` (ux-audit-framework-v2, gate PASS, 0 axe violations across 16 runs).
 Re-run with `node scripts/audit-concept.mjs` (needs the static server on :8124).
 
@@ -225,8 +225,12 @@ to its original Lolonolo page**.
   of rewriting every canonical JSON file.
 - Hardened the bookmark e2e test to wait for the IndexedDB write before
   reloading (removed a pre-existing flake).
-- Verified: vitest 73, TypeScript clean, build 19.58 kB gzip JS, Playwright 21,
-  pytest 52, all translation batches `OK`.
+- **Ported "The Reading Room" concept into the Preact PWA** (`feat/concept-parity`):
+  concept palette + embedded offline webfonts (`src/fonts`), shared masthead/
+  footer with theme and language toggles, inline SVG icons, concept markup for
+  home/course/quiz/navigator/results, print and reduced-motion CSS.
+- Verified: vitest 73, TypeScript clean, build 23.30 kB gzip JS + 6.69 kB gzip
+  CSS with fonts precached, Playwright 21, pytest 52, all translation batches `OK`.
 
 Key commits: `d3bc213` (tooling + 16 sittings), `98995ce` (source link),
 `a0d655c` (Anatomi translations), `ddc952c`/`c3dbf56`/`1a74d31`/`733b709`
