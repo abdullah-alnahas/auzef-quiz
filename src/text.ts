@@ -5,7 +5,7 @@ const CASE_STOPWORDS = new Set(["ve", "ile", "için", "veya", "ya", "ki", "de", 
 /**
  * Data ships course names in mixed casing (ALL CAPS or title). Normalize for
  * display with Turkish casing rules: tr-TR keeps i↔İ and ı↔I correct.
- * Mirrors concept.html properCase().
+ * Matches the Reading Room properCase() display helper.
  */
 export function properCase(name: string): string {
   return String(name)
