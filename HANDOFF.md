@@ -1,244 +1,117 @@
-# Handoff — `concept.html` redesign ("The Reading Room")
+# Handoff — AUZEF Quiz PWA ("The Reading Room") + translation corpus
 
-Date: 2026-12-16 · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo` · Status: **design complete, ported to the PWA, verified and audited**
-Full audit: `CONCEPT_AUDIT.md` (ux-audit-framework-v2, gate PASS, 0 axe violations across 16 runs).
-Re-run with `node scripts/audit-concept.mjs` (needs the static server on :8124).
-
-## Mission (user request)
-
-Re-imagine the website design from scratch; the current app UI is "ugly, non-friendly,
-not suitable for reading/studying". Deliverable: **one single-file HTML** expressing the
-new concept. It must read the *real* exam data so it is a working concept, not a mockup.
-
-Context: repo is an offline-first AUZEF past-exam study PWA (Preact+TS in `src/`,
-deployed to GitHub Pages). Bilingual: Turkish (LTR) originals + Arabic (RTL) translations;
-Arabic-first UI by default. Modes: Practice (instant feedback) and Exam simulation
-(feedback only after submit). No accounts/backend.
-
-## Deliverable
-
-`concept.html` (repo root, ~69 KB, zero dependencies, no build step). Vanilla JS + CSS in
-one file. Reads `./public/data/manifest.json` and `./public/data/exams/{examId}.json` at
-runtime (`DATA_BASE = "./public/data/"`, overridable by editing that constant).
-
-### Run / verify
-
-```bash
-cd /home/abdullah/Documents/hdd/auzef-lolonolo
-python3 -m http.server 8123        # must serve from repo root so ./public/data resolves
-# open http://localhost:8123/concept.html
-```
-
-A server was left running on port **8123** (background job `proc://python3-http-2`,
-pid 2530568). If dead, restart as above. Browser checks were done through the eval
-`browser` namespace (tab name `"concept"`); the eval kernel was reset between turns, so
-re-open the tab (`await browser.open({ name: "concept", url: … })`) before driving it.
-Opening via `file://` intentionally shows the error view (fetch blocked) — that is the
-designed fallback, not a bug.
-
-## What was built (all inside concept.html)
-
-CSS banner sections: 1 tokens · 2 base · 3 masthead/footer · 4 controls · 5 home ·
-6 course · 7 quiz · 8 results · 9 dialogs/error · 10 motion/print.
-JS banner sections: 1 i18n · 2 state · 3 data · 4 session engine · 5 router ·
-6 shared fragments · 7 home · 8 course · 9 quiz · 10 results · 11 error · 12 dialogs ·
-13 event delegation · 14 boot.
-
-- **Design language**: warm-paper light theme (`--bg #f6f3ec`, `--surface #fffdf8`,
-  `--ink #221e17`, accent forest green `#1f6b4d`) and warm-dark theme (`#171512`,
-  accent `#7cc7a1`). Serif display + serif question stems (`Iowan Old Style/Palatino/Georgia`;
-  Arabic stems `Amiri/Noto Naskh Arabic`), system sans for UI. Hairline borders, soft
-  shadows, pill buttons, 44 px targets, `--measure: 66ch` reading column. Logical CSS
-  properties everywhere so RTL mirrors automatically.
-- **Views / routes** (hash router): `#/` home (search, indexed course list, resume card,
-  corpus stats footer) · `#/course/{courseId}` (scope sections النصفي / النصفي التجريبي /
-  النهائي+التكميلي / النهائي التجريبي / الوحدات; exam cards; dashed "combined scope"
-  start card per section) · `#/quiz/{practice|exam}/{examId}` and
-  `#/quiz/{mode}/scope/{courseId}/{g1,g2}` · `#/results/{sessionKey}`.
-- **Quiz**: sticky top bar (title, position, progress bar), question card (number medallion,
-  bookmark ☆/★, Arabic show/hide "ع" toggle), TR stem block (`dir=ltr`), AR block in tinted
-  panel (`dir=rtl`), stacked TR-over-AR choice rows with letter medallions, practice mode
-  locks + reveals correct/wrong immediately, exam mode records silently with toggle-off,
-  fixed bottom nav (prev / map ▦ / next|submit|finish), submission confirm dialog quoting
-  unanswered count, quit dialog when answers exist.
-- **Question map dialog**: grid of numbered cells colored answered/correct/wrong/current,
-  ★ for bookmarks, legend; click jumps.
-- **Results**: SVG score ring (percent over scored keys only), stat grid
-  (correct/incorrect/unanswered/unknown-key), filter tabs (all/incorrect/unanswered/bookmarked),
-  `<details>` review list with marked chosen vs correct choices, translation-review notes,
-  source-exam label, retry button.
-- **i18n**: full AR + TR catalogs mirroring `src/i18n.ts` plus new keys
-  (`unitExam`, `unitQuestion`, `quitTitle/Body/Keep/Leave`, `arMissing`, `resumeWhat`,
-  `conceptNote`, …). Language toggle flips `html lang/dir` and re-renders. Turkish names
-  wrapped in `<bdi lang="tr">` (fixes the year-reorder bidi class of bugs).
-- **State** (localStorage, concept-grade): prefs (`auzef-concept:prefs` = lang/theme/showArabic),
-  bookmarks set, per-session answers under `auzef-concept:s:{mode}|{examIds,…}`, and a
-  last-session pointer for the home resume card. Reload/resume works.
-- **Theming**: light/dark toggle in header; `prefs.theme === "system"` follows
-  `prefers-color-scheme` with a live listener. Pre-paint script avoids theme flash.
-- **Error view**: friendly panel with `python3 -m http.server` hint + retry when fetch fails.
-
-## Data facts (corpus, verified)
-
-- `public/data/manifest.json`: 10 courses, 356 exams, 6,866 questions.
-  Exam types: final 127, vize 99, bütünleme 44, ünite 86; `mock: true` on 110.
-- Exam JSON shape: `questions[] { id, number, turkish{text,images}, arabic{text,images},
-  choices[]{letter,turkish,arabic}, answer ("A"–"E" | null), answerUnknown, review[], tables[] }`.
-- 0 tables, 0 images in shipped corpus (render paths exist but unexercised); 207 questions
-  carry `review` translation notes; exactly 1 question has `answer: null`; longest stems
-  ≈ 721 chars TR / ≈ 1000 chars AR. Scope mapping used by the concept: ünite→unit,
-  mock vize→vize-deneme, mock other→final-deneme, rest vize/final (bütünleme folds into final).
-
-## Verified in headless Chromium (evidence)
-
-Second sweep (2026-12-16, port **8124**, supervised service `concept-http`; the old 8123
-server had hung accepting-but-not-answering — kill stragglers with
-`pkill -f "http.server 8123"` if it reappears):
-
-- Dark theme: home + quiz screenshots `/tmp/c-home-dark2.png`, `/tmp/c-quiz-dark.png`;
-  letter medallions and feedback tints keep contrast in both themes.
-- Turkish UI: `html lang=tr dir=ltr`, brand left, arrows mirrored, "Dersler / 16 sınav ·
-  366 soru" (`/tmp/c-home-tr-dark.png`).
-- Mobile 390 px: zero horizontal overflow (`scrollWidth === clientWidth`); quiz nav fits;
-  course rows place name+arrow on one row with meta beneath (`/tmp/c-home-mobile2.png`).
-- Combined scope start from course page: title "مُجمّع من 5 امتحانات", 117 questions
-  (5 vize exams summed correctly).
-- Question map: after answering 2 exam-mode questions, `.map-cell.answered === 2`
-  (earlier "answered: 1" reading was an automation race, not a product bug).
-- No-key question (`anatomi__butunleme-2021` q35): neutral `.feedback.unk` panel reading
-  "مفتاح الإجابة غير متوفر", no correct/wrong choice marking, map cell stays "answered".
-- Translation-review note renders on flagged question
-  (`sosyal-duygusal-gelisim__…-final-deneme-sinavi-11` q2).
-- Bookmark star persists into results; filter "المحفوظة" shows exactly the 1 starred item.
-- Retry from a freshly loaded results URL returns to Q1 with answers cleared
-  (requires `current = session` inside `resultsView` — now in place).
-- Error view on `#/course/nope` (title + retry button + `python3 -m http.server` hint);
-  unknown routes fall back to home instead of erroring.
-
-First sweep (earlier session, port 8123):
-
-- Home: 10 course rows render with real counts; search input present; footer corpus stats.
-- Course (`#/course/anatomi`): scopes "النصفي" (5 exams) + "النهائي + التكميلي" (11), 18 cards.
-- Practice (`#/quiz/practice/anatomi__final-2019`): 5 choices, AR block present; picking B
-  on a A-answer question renders feedback "خطأ" + correct-answer detail; correct/wrong
-  classes applied; revealed choices disabled; state survives reload (resume works).
-- Exam flow: answered 2, map dialog showed 20 cells, jumped to last cell, submit raised
-  confirm "لديك 19 سؤالًا بلا إجابة…", confirming produced results: score "1 / 20 صحيح",
-  ring 5٪, stats [1, 0, 19, 0], 20 review items, 4 filter tabs.
-- Measured fixes landed: TR/AR choice texts stack vertically (`stacked: true`); at full
-  scroll the last card line clears the fixed nav (`clears: true`).
-- Screenshots on disk: `/tmp/concept-course.png`, `/tmp/concept-quiz2.png`,
-  `/tmp/concept-results.png` (older `/tmp/concept-quiz.png` predates the choice-stacking fix).
-- JS syntax validated by extracting the inline script and `new Function(...)` — OK.
-
-## Fixed during verification
-
-First pass:
-
-1. Footer/stat labels printed a stray "0" (`t("examsCount",{n:0})` interpolated the count
-   twice) → added unit-only keys `unitExam`/`unitQuestion` and switched all six call sites.
-2. Choice TR/AR spans were inline (one cramped line) → `.choice .body` is a flex column,
-   `.tr`/`.ar` are blocks.
-3. Bottom-nav clearance increased (`quiz-main` padding-bottom 120→140px) + safe-area inset.
-
-Second pass:
-
-4. No-key questions were marked "wrong" in practice feedback, in the map, and in review
-   even though no key exists → neutral `.feedback.unk` panel, unmarked choices, map cell
-   stays "answered", review tags suppressed (`q.data.answer &&` guard).
-5. Retry on a freshly loaded results URL did nothing (`current` was null) → `resultsView`
-   now assigns `current = session`.
-6. Mobile course rows put the arrow on its own line → explicit grid-row/column placement
-   under the 560px media query (verified: name+arrow same row, meta beneath).
-7. Removed dead `const revealed` in `reviewItem()` and the superseded `examsCount` /
-   `questionsCount` i18n keys from both catalogs.
-
-## Open work (next agent)
-
-Everything below is untouched by both sweeps — the design itself is verified end to end;
-what remains is hardening:
-
-1. Keyboard story for choices: audit passed with plain buttons + `aria-pressed` (Tab reaches
-   every choice with a visible ring; dialogs trap and return focus). Roving tabindex /
-   arrow-key navigation inside the choice group is an optional upgrade.
-2. Print stylesheet never exercised (reduced-motion verified: 0s transitions).
-3. Home resume card also offers already-finished sessions (reopens at the last question);
-   minor UX polish, deliberate for now.
-4. Tracked Minor FAILs with dispositions in `CONCEPT_AUDIT.md` §2: VIS-04 iconography
-   (mixed glyphs), TRU-02 (no privacy/contact note), IA-03 (no per-course exam filter).
-5. `saveSessionState` swallows quota errors silently; combined scopes store full question
-   objects (hundreds of KB worst case) — acceptable for a concept, flag before
-   productizing.
-6. Results "back to courses" href derives courseId via `examId.split("__")[0]` — works for
-   current slugs, fragile by construction; passing courseId through the route would be
-   sturdier.
-7. No service worker / download-states by design in the concept (plumbing, not design).
-
-## Non-goals / constraints carried forward
-
-- Do not touch `src/`, `public/data/`, or the PWA pipeline; the concept is additive.
-- Keep it single-file and dependency-free; system font stacks only (offline-first ethos).
-- Arabic remains the default locale; respect `dir`/`lang` and `<bdi>` isolation rules.
-
----
-
-# Translation Handoff (previous session)
-
-# HANDOFF
-
-_Last updated: 2026-12-16_
-
-## Goal
-
-Bilingual Turkish → Arabic AUZEF exam corpus and the offline PWA in this repo.
-The current request: **translate every exam**, and add **a link from each exam
-to its original Lolonolo page**.
+_Last updated: 2026-12-17_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo`
 
 ## Status at a glance
 
-| Metric | Value |
+| Item | Current state |
 | --- | --- |
-| App courses | 10 |
-| App exams shipped | 356 (all translated) |
-| Parsed exams in corpus | 778 |
-| Translation done files | 374 |
-| Remaining parsed exams | 408 (~56,570 items) |
+| Live app | https://abdullah-alnahas.github.io/auzef-quiz/ |
+| Latest deploy | **success** — workflow `50027965765` on `f93c152` |
+| Branch | `main` (clean except the untracked `.ogg` file); `feat/concept-parity` merged |
+| App manifest | 10 courses · 356 exams · 6,866 questions (all translated) |
+| Config corpus | 1,109 entries: 778 parsed, 226 fetch_missing, 101 skipped_quality, 4 duplicate_content |
+| Translation done files | 379 total: 356 app + 19 wider-corpus parsed + 4 orphan |
+| Remaining parsed exams | **403 exams / 56,109 items** across 43 wider-corpus courses |
+| Pending merge | **19 wider-corpus translations are done files only — not rendered/ingested** (per user request, do not run the pipeline until asked) |
 
-- **All exams of the 10 app courses are translated** (356/356). There is no
-  untranslated parsed exam left in the app's courses.
-- The wider corpus (43 other courses) is in progress: 8 exams translated so
-  far, 408 remaining.
-- The app is live at https://abdullah-alnahas.github.io/auzef-quiz/ and the
-  latest deploy workflow run succeeded.
+- The "Reading Room" concept is **ported into the Preact PWA and deployed**.
+  `concept.html` remains the standalone design prototype/reference.
+- The app is offline-first, static GitHub Pages, Arabic UI by default with a Turkish toggle,
+  hash routing, no backend/accounts.
+- Current working tree should only show the untracked
+  `WhatsApp Ptt 2026-12-14 at 18.46.50.ogg` — leave it untouched.
 
-## Delivered in this session
+## Mission / current request
 
-- Refreshed the 10 course index pages and added 16 newly listed sittings
-  (9 × 2026-2027 Vize, 7 × 2025-2026 Bütünleme); app went 337 → 351 → 356.
-- Translated the 5 remaining Anatomi exams (2019–2021), so every app-course
-  exam is translated.
-- Added an **external-link button (↗)** in the quiz header that opens the
-  exam's `sourceUrl` on Lolonolo in a new tab (`noopener noreferrer`). Hidden
-  for combined sessions, which have no single source URL.
-- New reusable tooling (see below) and `scripts/README.md`.
-- Fixed `parse_all.py` so a re-parse keeps the original `scraped_at` instead
-  of rewriting every canonical JSON file.
-- Hardened the bookmark e2e test to wait for the IndexedDB write before
-  reloading (removed a pre-existing flake).
-- **Ported "The Reading Room" concept into the Preact PWA** (`feat/concept-parity`):
-  concept palette + embedded offline webfonts (`src/fonts`), shared masthead/
-  footer with theme and language toggles, inline SVG icons, concept markup for
-  home/course/quiz/navigator/results, print and reduced-motion CSS.
-- Verified: vitest 73, TypeScript clean, build 23.30 kB gzip JS + 6.69 kB gzip
-  CSS with fonts precached, Playwright 21, pytest 52, all translation batches `OK`.
+- Translate every exam in the corpus to Arabic MSA (Turkish source verbatim; never alter
+  answers/choices or drop questions; flag uncertainty with `review` notes).
+- Add a link from each exam to its original Lolonolo page.
+- Re-imagine the app UI as "The Reading Room" (warm-paper reading room, calm typography),
+  reading real exam data. This design is now shipped in the PWA.
 
-Key commits: `d3bc213` (tooling + 16 sittings), `98995ce` (source link),
-`a0d655c` (Anatomi translations), `ddc952c`/`c3dbf56`/`1a74d31`/`733b709`
-(wider-corpus translations).
+## What is shipped
 
-## How to resume the translation work
+### Reading Room parity in the PWA
 
-1. List the remaining exams (always derive from disk, never from memory):
+- Concept palette (warm-paper light + warm-dark themes), embedded offline webfonts
+  (`src/fonts/`, 8 WOFF2 files ~379 KB, precached by the service worker), shared
+  masthead/footer with theme + language toggles, inline SVG icons, print and
+  reduced-motion CSS.
+- Concept markup across all screens: home (search, course list, footer stats, resume
+  card), course (scope sections, combined-scope cards, exam search, downloads),
+  quiz (sticky topbar, question card, Arabic show/hide, bottom nav, bookmark, source
+  link), question-map dialog, and results (score ring, stats, filter tabs, review
+  details).
+- Arabic-first default; Turkish toggle flips `html lang/dir` and strings; both theme
+  and language persist and are applied pre-paint by `index.html`.
+- Fixed during parity work: results-page mobile horizontal overflow, light-theme warn
+  contrast (`.rn-label`), and e2e selectors for the two-button masthead / combined
+  cards.
+- Recent commits: `d802e3e` (UI port), `16d3250` (e2e selectors), `5b4915f` (handoff).
+
+### PWA capabilities
+
+- Five scope toggles: `vize`, `vize-deneme`, `final`, `final-deneme`, `unit`.
+  `butunleme` folds into `final`; mock final/bütünleme into `final-deneme`; mock/unit
+  excluded from real-exam groups.
+- Practice (instant feedback, locks after one answer) and Exam simulation (correctness
+  revealed on submit); combined scope sessions keep source question IDs and show the
+  source exam.
+- Offline service worker, per-exam/course downloads, bookmarks, session/attempt
+  persistence in IndexedDB, storage-failure banner, source-exam external link.
+- `public/data` is generated and committed; raw cache/queues/logs are untracked.
+
+### Translation work already delivered
+
+- All 356 app-course exams translated.
+- 19 wider-corpus exams translated as done files (including the 5 added on 2026-12-17:
+  `ustun-zekali-ve-yetenekli-cocuklar-ve-egitimleri__vize-2021-2022`,
+  `gelisim-psikolojisi__final-2020`, `gelisim-psikolojisi__vize-2021`,
+  `cocuk-edebiyati__final-2021-2`,
+  `koruyucu-ruh-sagligi-ve-dayaniklilik__final-2021-2022`).
+- Commits: `964500a` (3 exams, 269 items), `f93c152` (2 exams, 192 items). Earlier
+  commits include `d3bc213` (tooling + 16 sittings), `98995ce` (source link),
+  `a0d655c` (Anatomi translations), `ddc952c`/`c3dbf56`/`1a74d31`/`733b709`
+  (wider-corpus translations).
+
+## Verification
+
+Current commands and last results:
+
+```bash
+npm test                                  # vitest: 8 files, 73 tests passed
+./node_modules/.bin/tsc --noEmit          # clean (npm run lint wrapper unreliable)
+npm run build                             # Ok; JS 69.23 kB (23.31 gzip), CSS 32.97 kB (6.77 gzip)
+npx playwright test                       # 21 passed (webServer builds + previews)
+/usr/bin/python3 -m pytest tests -q       # 52 passed
+/usr/bin/python3 scripts/check_batch.py <exam_id> ...   # must print OK
+node scripts/audit-concept.mjs            # concept audit; needs static server on :8124
+```
+
+- Playwright covers home/course/quiz/results, theme/lang, bookmarks, offline downloads,
+  combined scopes, source link, storage failures, axe accessibility on home/quiz/results,
+  and mobile/desktop overflow. The app has axe coverage via
+  `e2e/app.spec.ts` / `e2e/edge.spec.ts`.
+- `npm run build` runs `tsc --noEmit && vite build`; fonts are emitted and listed in the
+  generated service-worker precache.
+
+## Data facts (verified from `public/data`)
+
+- `manifest.json`: 10 courses, 356 exams, 6,866 questions.
+  Types: final 127, vize 99, bütünleme 44, ünite 86; `mock: true` on 110.
+- Exam JSON shape: `questions[] { id, number, turkish{text,images},
+  arabic{text,images}, choices[]{letter,turkish,arabic}, answer ("A"–"E" | null),
+  answerUnknown, review[], tables[] }`.
+- 0 tables, 0 images in shipped corpus (render paths exist but unexercised).
+- 217 questions carry review translation notes; exactly 1 question has `answer: null`.
+- Longest stems: 994 chars TR / 847 chars AR.
+- Scope mapping: ünite→unit, mock vize→vize-deneme, mock other→final-deneme, rest
+  vize/final (bütünleme folds into final).
+
+## Translation backlog — how to resume
+
+1. List remaining exams from disk (never from memory):
 
    ```bash
    /usr/bin/python3 - <<'EOF'
@@ -252,73 +125,87 @@ Key commits: `d3bc213` (tooling + 16 sittings), `98995ce` (source link),
    EOF
    ```
 
-2. Pick exams, read `output/.translate/queue/<course_slug>__<exam_slug>.json`,
-   translate every `tr` string to MSA following `config/translation_brief.md`
-   and `output/glossary.json`.
-3. Write `output/.translate/done/<same id>.json` echoing `source_hash`
-   verbatim, containing every id exactly once (optional `review` object for
-   ambiguous items).
-4. Validate: `/usr/bin/python3 scripts/check_batch.py <exam_id> ...` must print
-   `OK` for each. Common fix: pure-number options get an Arabic unit/word
-   (e.g. `8 نقاط`, `1962 م`) so the Arabic-ratio check passes; Latin terms get
-   short Arabic glosses or are dropped when an Arabic term exists.
-5. Commit the done files. When enough are ready:
-   `/usr/bin/python3 scripts/render_all.py` then
+   Current result: **403**.
+
+2. Pick exams (smallest remaining parsed, excluding English-medium `yabancidil`):
+   `sosyolojiye-giris__final-2021` (96 items),
+   `ustun-zekali-ve-yetenekli-cocuklar-ve-egitimleri__final-2021-2022` (96),
+   `cocuk-gelisimi-arastirmalari__vize-2022` (101), `bat__final-2021` (102).
+   Read `output/.translate/queue/<course_slug>__<exam_slug>.json` and translate every
+   `tr` string to MSA following `config/translation_brief.md` and `output/glossary.json`.
+
+3. Write `output/.translate/done/<same id>.json` echoing `source_hash` verbatim,
+   containing every id exactly once (optional `review` object for ambiguous items).
+   Preserve newline counts in stems as `\n`.
+
+4. Validate: `/usr/bin/python3 scripts/check_batch.py <exam_id> ...` must print `OK` for
+   each. Common fix: pure-number options get an Arabic unit/word (e.g. `8 نقاط`,
+   `1962 م`) so the Arabic-ratio check passes; Latin names get Arabic forms/glosses.
+
+5. Commit only the done files in small batches and push.
+
+6. **Pending render/ingest (19 wider done files):** when the user wants it:
+   `/usr/bin/python3 scripts/render_all.py`, then
    `node --experimental-strip-types tools/ingest/cli.ts`, then tests, commit
-   `output/` and `public/data`, push.
+   `output/` and `public/data`, push. The app still shows the 356 app-course exams
+   until this is run.
 
-**Pending merge:** the 8 wider-corpus translations are committed as done files
-but not yet merged/rendered/ingested. The app still shows the 356 app-course
-exams.
+## Known issues / open decisions
 
-## Environment notes
+- **English-medium exams** (`yabancidil`, `ingilizce`): source content is English, not
+  Turkish. No policy fixed yet; they were skipped. Suggest keeping the English stem and
+  giving Arabic instructions/glosses, or declaring them out of scope.
+- Some source queues are corrupted (e.g.
+  `ataturk-ilkeleri-ve-inkilap-tarihi-2__final-2020`,
+  `sosyolojiye-giris__final-2014-2017`) with concatenated questions/options. They were
+  translated verbatim with `review` notes; the source cannot be split without guessing.
+- **4 orphan done files** have no matching parsed exam/queue:
+  `anatomi__vize-2022-2023-2`, `anatomi__vize-2023-2024-2`,
+  `cocuk-gelisimi-uygulamalari-i__vize-2024-2025`,
+  `okul-oncesi-donemde-duyu-egitimi__2021-vize-deneme-sinavi`.
+  `translate_io.py --build` reports them and keeps them.
+- Sub-agents fail in this workspace with "Free usage limit reached"; translation runs in
+  the main agent, one exam at a time.
+- Python Playwright under system `/usr/bin/python3` (3.14) is broken; use Node Playwright
+  or `node scripts/fetch_cdp.mjs`.
+- Obscura CDP browser (if fetching): `/home/abdullah/Documents/hdd/notebook/obscura`,
+  start with `obscura serve --port 9222 --workers 1 --host 127.0.0.1 --stealth
+  --obey-robots --storage-dir output/.browser`; stopped at end of session. One
+  navigation at a time.
 
-- Use `/usr/bin/python3` (3.14 here) for bs4/lxml scripts.
-- Python Playwright is currently broken (system Python upgrade). For fetching,
-  use the Node/CDP path: `node scripts/fetch_cdp.mjs <url-list> [--force]`.
-  `scripts/fetch_batch.py` delegates to it automatically when Python
-  Playwright cannot import.
-- Obscura CDP browser: `/home/abdullah/Documents/hdd/notebook/obscura`, started
-  with `obscura serve --port 9222 --workers 1 --host 127.0.0.1 --stealth
-  --obey-robots --storage-dir output/.browser`. It was stopped at the end of
-  the session; start it before fetching. One navigation at a time.
-- Sub-agents currently fail with "Free usage limit reached" for this
-  workspace, so translation runs in the main agent, one exam at a time.
-- The untracked user file `WhatsApp Ptt 2026-12-14 at 18.46.50.ogg` in the repo
-  root must be left untouched.
-
-## Tooling added
+## Tooling added (see `scripts/README.md`)
 
 - `scripts/fetch_cdp.mjs` — Node/CDP fetcher sharing the HTML cache.
-- `scripts/audit_coverage.py` — compares course listings with the app/config;
-  `IN_APP_NOT_LISTED` gives provenance for shipped exams.
-- `scripts/sync_course_listings.py` — adds newly listed real sittings to the
-  config and emits a fetch list.
-- `scripts/README.md` — full workflow documentation.
-- `config/fetch_courses.txt`, `config/fetch_new.txt` — URL lists for the last
-  course refresh and new sittings.
+- `scripts/audit_coverage.py` — compares course listings with app/config.
+- `scripts/sync_course_listings.py` — adds newly listed real sittings to config and
+  emits a fetch list.
+- `config/fetch_courses.txt`, `config/fetch_new.txt` — URL lists for last refresh.
+- `scripts/audit-concept.mjs` — re-runnable concept audit harness.
+- `scripts/check_batch.py`, `scripts/render_all.py`, `tools/ingest/cli.ts` — translation
+  validation, rendering and ingestion pipeline.
 
-## Open decisions / known issues
+## Concept prototype (historical reference)
 
-- **English-medium exams** (`yabancidil`, `ingilizce`): the source content is
-  English, not Turkish. No policy has been fixed yet; they were skipped.
-  Suggest keeping the English stem and giving Arabic instructions/glosses, or
-  skipping them as out of scope.
-- Some source queues are corrupted (e.g. `ataturk-ilkeleri-ve-inkilap-tarihi-2__final-2020`,
-  `sosyolojiye-giris__final-2014-2017`) with concatenated questions/options.
-  They were translated verbatim with `review` notes; the source cannot be split
-  without guessing.
-- 4 done files are orphans (no matching parsed exam); `translate_io.py --build`
-  reports them and keeps them.
-- Two stale `public/data/exams` files were deleted during ingest cleanup.
+`concept.html` is the original single-file, dependency-free vanilla JS/CSS prototype that
+reads `./public/data/manifest.json` and `./public/data/exams/{examId}.json` at runtime
+(`DATA_BASE = "./public/data/"`). It is **592,803 bytes (~579 KiB)** including embedded
+fonts, current sha256 `d58a33b95dd602c01a8800299b4fce192e317ddc4b59f14df1acffb42374720a`.
 
-## Verification commands
+Run it from repo root so `./public/data` resolves:
 
 ```bash
-npm test
-./node_modules/.bin/tsc --noEmit        # npm run lint wrapper is unreliable here
-npm run build
-npx playwright test
-/usr/bin/python3 -m pytest tests -q
-/usr/bin/python3 scripts/check_batch.py <exam_id> ...
+cd /home/abdullah/Documents/hdd/auzef-lolonolo
+python3 -m http.server 8123   # open http://localhost:8123/concept.html
 ```
+
+- The production implementation is the Preact PWA in `src/`; do not edit `concept.html`
+  as part of app work unless intentionally updating the prototype.
+- `CONCEPT_AUDIT.md` records a ux-audit-framework-v2 gate PASS with 0 axe violations
+  across 16 runs, but that run was against an earlier concept revision
+  (`concept.html` sha `ddd33e9b…`, 582,388 bytes). Re-run `node scripts/audit-concept.mjs`
+  if auditing the current prototype; app accessibility is covered by Playwright axe tests.
+- Items that were open for the concept prototype (optional roving tabindex for choices,
+  print stylesheet exercise, resume card finished sessions, concept-local quota handling,
+  concept-local session href fragility, concept lacked service worker) are **not app
+  blockers**: the PWA has print/reduced-motion CSS, inline SVG icons, footer privacy
+  note, per-course exam search, storage error handling, and a service worker.
