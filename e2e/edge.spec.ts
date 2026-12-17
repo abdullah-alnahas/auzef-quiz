@@ -28,11 +28,12 @@ async function bookmarkCount(page: Page): Promise<number> {
 
 test("Turkish UI switches direction and strings", async ({ page }) => {
   await page.goto("/");
-  await page.locator(".app-header button").click();
+  const langButton = page.getByRole("button", { name: /Türkçe|العربية/ });
+  await langButton.click();
   await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
   await expect(page.locator("html")).toHaveAttribute("lang", "tr");
   await expect(page.locator("h1")).toHaveText("Müzakere");
-  await page.locator(".app-header button").click();
+  await langButton.click();
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
 });
 
@@ -125,7 +126,7 @@ test.describe("download failures", () => {
       await route.continue();
     });
 
-    const cards = page.locator(".exam-card");
+    const cards = page.locator(".exam-card[data-exam-id]");
     const total = await cards.count();
     expect(total).toBeGreaterThan(1);
 
