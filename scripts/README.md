@@ -9,7 +9,7 @@ Use `/usr/bin/python3` (has `bs4`/`lxml`); default `python3` may differ.
 
 ## Browser / fetching
 
-Start the Obscura CDP proxy (see `PLAN.md`):
+Start the Obscura CDP proxy:
 
 ```bash
 /home/abdullah/Documents/hdd/notebook/obscura serve \
