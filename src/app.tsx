@@ -150,7 +150,15 @@ export function App() {
   const [updateReady, setUpdateReady] = useState(false);
   const hash = useHash();
   const route = useMemo(() => parseRoute(hash), [hash]);
+  const isQuiz = route.kind === "quiz" || route.kind === "combined";
   const mainRef = useRef<HTMLElement>(null);
+
+  // The quiz is a fixed, one-question viewport on phones; lock the document
+  // scroll only on that route so other screens keep normal page scrolling.
+  useEffect(() => {
+    document.documentElement.classList.toggle("quiz-route", isQuiz);
+    return () => document.documentElement.classList.remove("quiz-route");
+  }, [isQuiz]);
 
   useEffect(() => {
     registerServiceWorker(() => setUpdateReady(true));
@@ -244,8 +252,6 @@ export function App() {
   const props: ScreenProps | null = manifest
     ? { manifest, prefs, updatePref, navigate }
     : null;
-
-  const isQuiz = route.kind === "quiz" || route.kind === "combined";
 
   return (
     <>

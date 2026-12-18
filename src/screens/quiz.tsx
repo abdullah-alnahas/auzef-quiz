@@ -1,9 +1,10 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { parseScope } from "../combine.ts";
 import {
   ChoiceContent,
   ConfirmDialog,
   DataValue,
+  Dialog,
   RichTextView,
   TableView,
 } from "../components.tsx";
@@ -62,6 +63,24 @@ type QuizProps = ScreenProps & {
   scopeGroups?: ScopeGroup[];
 };
 
+/** Matches the mobile quiz CSS breakpoint in `styles.css`. */
+function useMediaQuery(query: string): boolean {
+  const [matches, setMatches] = useState(() =>
+    typeof window !== "undefined" && typeof window.matchMedia === "function"
+      ? window.matchMedia(query).matches
+      : false,
+  );
+  useEffect(() => {
+    if (typeof window.matchMedia !== "function") return;
+    const list = window.matchMedia(query);
+    const onChange = (): void => setMatches(list.matches);
+    onChange();
+    list.addEventListener?.("change", onChange);
+    return () => list.removeEventListener?.("change", onChange);
+  }, [query]);
+  return matches;
+}
+
 export function Quiz({
   examId,
   courseId,
@@ -73,15 +92,25 @@ export function Quiz({
   manifest,
 }: QuizProps) {
   const { lang } = prefs;
+  const isMobile = useMediaQuery("(max-width: 640px)");
   const [state, setState] = useState<LoadState>({ kind: "loading" });
   const [showNavigator, setShowNavigator] = useState(false);
+  const [showInfo, setShowInfo] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [confirmQuit, setConfirmQuit] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
   const [submitting, setSubmitting] = useState(false);
+  // Phones open with only the Turkish source + choices visible; the Arabic
+  // translation is one tap away via the existing AR tool button.
+  const [mobileArabic, setMobileArabic] = useState(false);
+  const mainRef = useRef<HTMLElement>(null);
 
   const ready = state.kind === "ready" ? state.data : null;
+  const showArabic = isMobile ? mobileArabic : prefs.showArabic;
+  const questionKey = ready
+    ? `${ready.exam.examId}:${ready.session.index}`
+    : "";
 
   useEffect(() => {
     let alive = true;
@@ -150,6 +179,13 @@ export function Quiz({
     }).catch(() => setStorageError(true));
   }, [ready?.exam, ready?.session, updatePref]);
 
+  useEffect(() => {
+    mainRef.current?.scrollTo({ top: 0 });
+    mainRef.current
+      ?.querySelector<HTMLElement>(".qcard")
+      ?.scrollTo({ top: 0 });
+  }, [questionKey]);
+
   if (state.kind === "failed") {
     const { failure } = state;
     const separator = lang === "ar" ? "، " : ", ";
@@ -216,6 +252,9 @@ export function Quiz({
   const answered = Object.keys(session.answers).length;
   const revealed = isRevealed(session, current.id);
   const correctLetter = current.answer;
+  const correctChoice = current.choices.find(
+    (choice) => choice.letter === correctLetter,
+  );
   const selected = session.answers[current.id];
   const isBookmarked = bookmarks.has(current.number);
   const locked = isLocked(session, current.id);
@@ -317,6 +356,77 @@ export function Quiz({
     list[next].focus();
   };
 
+  const feedback = !revealed
+    ? null
+    : current.answerUnknown
+      ? (
+          <div class="feedback unk" role="status" aria-live="polite">
+            <span class="mark" aria-hidden="true">
+              <Icon name="help" className="icon-lg" />
+            </span>
+            <div>
+              <div class="verdict">{t(lang, "unknownKey")}</div>
+              <div class="detail">{t(lang, "answerUnavailable")}</div>
+            </div>
+            {isMobile && (
+              <button
+                type="button"
+                class="feedback-info"
+                aria-label={t(lang, "questionInfo")}
+                title={t(lang, "questionInfo")}
+                onClick={() => setShowInfo(true)}
+              >
+                <Icon name="help" className="icon-sm" />
+              </button>
+            )}
+          </div>
+        )
+      : selected
+        ? (
+            <div
+              class={`feedback ${
+                selected === correctLetter ? "ok" : "bad"
+              }`}
+              role="status"
+              aria-live="polite"
+            >
+              <span class="mark" aria-hidden="true">
+                <Icon
+                  name={selected === correctLetter ? "check" : "x"}
+                  className="icon-lg"
+                />
+              </span>
+              <div>
+                <div class="verdict">
+                  {selected === correctLetter
+                    ? t(lang, "correct")
+                    : t(lang, "incorrect")}
+                </div>
+                {selected !== correctLetter && correctLetter && (
+                  <div class="detail">
+                    {t(lang, "correctAnswer")}:{" "}
+                    <bdi dir="ltr">
+                      {correctLetter}){" "}
+                      {correctChoice?.turkish.text ?? ""}
+                    </bdi>
+                  </div>
+                )}
+              </div>
+              {isMobile && (
+                <button
+                  type="button"
+                  class="feedback-info"
+                  aria-label={t(lang, "questionInfo")}
+                  title={t(lang, "questionInfo")}
+                  onClick={() => setShowInfo(true)}
+                >
+                  <Icon name="help" className="icon-sm" />
+                </button>
+              )}
+            </div>
+          )
+        : null;
+
   const title = exam.scope
     ? scopeTitle(lang, parseScope(exam.scope))
     : exam.exam;
@@ -363,7 +473,7 @@ export function Quiz({
         </div>
       </header>
 
-      <main class="quiz-main" id="main" tabIndex={-1}>
+      <main class="quiz-main" id="main" ref={mainRef} tabIndex={-1}>
         {exam.scope && exam.sourceExams && (
           <details class="combined-source">
             <summary>
@@ -409,6 +519,19 @@ export function Quiz({
             </span>
             <span class="spacer" />
             <div class="qtools">
+              {isMobile && (
+                <button
+                  type="button"
+                  class={`tool-btn qinfo-btn${
+                    current.review.length > 0 ? " has-note" : ""
+                  }`}
+                  aria-label={t(lang, "questionInfo")}
+                  title={t(lang, "questionInfo")}
+                  onClick={() => setShowInfo(true)}
+                >
+                  <Icon name="help" className="icon-sm" />
+                </button>
+              )}
               {exam.sourceUrl ? (
                 <a
                   class="tool-btn"
@@ -440,16 +563,19 @@ export function Quiz({
               <button
                 type="button"
                 class="tool-btn"
-                aria-pressed={prefs.showArabic}
+                aria-pressed={showArabic}
                 aria-label={t(
                   lang,
-                  prefs.showArabic ? "hideArabic" : "showArabic",
+                  showArabic ? "hideArabic" : "showArabic",
                 )}
                 title={t(
                   lang,
-                  prefs.showArabic ? "hideArabic" : "showArabic",
+                  showArabic ? "hideArabic" : "showArabic",
                 )}
-                onClick={() => updatePref("showArabic", !prefs.showArabic)}
+                onClick={() => {
+                  if (isMobile) setMobileArabic((open) => !open);
+                  else updatePref("showArabic", !prefs.showArabic);
+                }}
               >
                 <span class="ar-glyph" aria-hidden="true">
                   {t(lang, "arScriptGlyph")}
@@ -466,7 +592,7 @@ export function Quiz({
             dir="ltr"
           />
 
-          {prefs.showArabic &&
+          {showArabic &&
             (current.arabic &&
             (current.arabic.text || current.arabic.images.length > 0) ? (
               <div class="ar-block" dir="rtl" lang="ar">
@@ -525,7 +651,7 @@ export function Quiz({
                     </span>
                     <ChoiceContent
                       choice={choice}
-                      showArabic={prefs.showArabic}
+                      showArabic={showArabic}
                     />
                   </button>
                 </li>
@@ -533,51 +659,8 @@ export function Quiz({
             })}
           </ul>
 
-          {revealed && current.answerUnknown && (
-            <div class="feedback unk" role="status" aria-live="polite">
-              <span class="mark" aria-hidden="true">
-                <Icon name="help" className="icon-lg" />
-              </span>
-              <div>
-                <div class="verdict">{t(lang, "unknownKey")}</div>
-                <div class="detail">{t(lang, "answerUnavailable")}</div>
-              </div>
-            </div>
-          )}
-          {revealed && !current.answerUnknown && selected && (
-            <div
-              class={`feedback ${
-                selected === correctLetter ? "ok" : "bad"
-              }`}
-              role="status"
-              aria-live="polite"
-            >
-              <span class="mark" aria-hidden="true">
-                <Icon
-                  name={selected === correctLetter ? "check" : "x"}
-                  className="icon-lg"
-                />
-              </span>
-              <div>
-                <div class="verdict">
-                  {selected === correctLetter
-                    ? t(lang, "correct")
-                    : t(lang, "incorrect")}
-                </div>
-                {selected !== correctLetter && correctLetter && (
-                  <div class="detail">
-                    {t(lang, "correctAnswer")}:{" "}
-                    <bdi dir="ltr">
-                      {correctLetter}){" "}
-                      {current.choices.find(
-                        (choice) => choice.letter === correctLetter,
-                      )?.turkish.text ?? ""}
-                    </bdi>
-                  </div>
-                )}
-              </div>
-            </div>
-          )}
+
+          {!isMobile && feedback}
 
           {current.review.length > 0 && (
             <div class="review-note">
@@ -613,6 +696,10 @@ export function Quiz({
         )}
       </main>
 
+      {isMobile && feedback && (
+        <div class="quiz-feedback">{feedback}</div>
+      )}
+
       <nav class="quiz-nav quiz-actions" aria-label={t(lang, "questionNavigator")}>
         <div class="quiz-nav-inner">
           <button
@@ -634,6 +721,18 @@ export function Quiz({
           >
             <Icon name="grid" />
           </button>
+          {session.mode === "practice" && session.index < total - 1 && (
+            <button
+              type="button"
+              class="btn btn-ghost quiz-nav-finish"
+              aria-label={t(lang, "finish")}
+              title={t(lang, "finish")}
+              disabled={answered === 0 || submitting}
+              onClick={() => void finish()}
+            >
+              <Icon name="check" />
+            </button>
+          )}
           {session.index < total - 1 ? (
             <button
               type="button"
@@ -674,6 +773,66 @@ export function Quiz({
           onSelect={(index) => updateSession(goTo(session, index, total))}
           onClose={() => setShowNavigator(false)}
         />
+      )}
+
+      {showInfo && (
+        <Dialog titleId="qinfo-title" onClose={() => setShowInfo(false)}>
+          <h2 id="qinfo-title">{t(lang, "questionInfo")}</h2>
+          <div class="qinfo">
+            {exam.scope && current.sourceExam && (
+              <p class="qinfo-meta muted small">
+                <DataValue
+                  template={t(lang, "fromExam", { name: "\u0000" })}
+                  value={current.sourceExam}
+                  lang="tr"
+                />
+              </p>
+            )}
+            {revealed && selected && selected !== correctLetter && correctLetter && (
+              <p class="qinfo-answer">
+                <b>{t(lang, "correctAnswer")}:</b>{" "}
+                <bdi dir="ltr">
+                  {correctLetter}) {correctChoice?.turkish.text ?? ""}
+                </bdi>
+              </p>
+            )}
+            {revealed && current.answerUnknown && (
+              <p class="qinfo-answer">{t(lang, "answerUnavailable")}</p>
+            )}
+            {exam.scope && exam.sourceExams && exam.sourceExams.length > 0 && (
+              <div class="qinfo-exams">
+                <div class="qinfo-label">{t(lang, "includedExams")}</div>
+                <ul>
+                  {exam.sourceExams.map((name) => (
+                    <li key={name}>
+                      <bdi lang="tr">{name}</bdi>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {current.review.length > 0 && (
+              <div class="review-note">
+                <span class="rn-label">{t(lang, "translationReview")}:</span>{" "}
+                {current.review.join(" · ")}
+              </div>
+            )}
+            {!revealed && (
+              <p class="qinfo-hint muted small">
+                {t(lang, session.mode === "exam" ? "examHint" : "practiceHint")}
+              </p>
+            )}
+            <div class="dialog-actions">
+              <button
+                type="button"
+                class="btn btn-ghost"
+                onClick={() => setShowInfo(false)}
+              >
+                {t(lang, "mapClose")}
+              </button>
+            </div>
+          </div>
+        </Dialog>
       )}
 
       {confirmSubmit && (

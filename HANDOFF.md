@@ -1,6 +1,6 @@
 # Handoff — AUZEF Quiz PWA ("The Reading Room") + translation corpus
 
-_Last updated: 2026-12-17_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo`
+_Last updated: 2026-12-18_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo`
 
 ## Status at a glance
 
@@ -44,6 +44,12 @@ _Last updated: 2026-12-17_ · Repo: `/home/abdullah/Documents/hdd/auzef-lolonolo
   details).
 - Arabic-first default; Turkish toggle flips `html lang/dir` and strings; both theme
   and language persist and are applied pre-paint by `index.html`.
+- Mobile quiz viewport (≤640 px): the page is locked to one question viewport
+  (verified at 360×640 and 393×740/780); the Turkish stem + all choices fit, Arabic
+  is collapsed by default behind the AR toggle without touching the desktop
+  preference, feedback docks above the bottom nav, review notes/hints/answer details
+  live in the question-info dialog, and only long question cards scroll internally.
+  Desktop layout and behavior are unchanged.
 - Fixed during parity work: results-page mobile horizontal overflow, light-theme warn
   contrast (`.rn-label`), and e2e selectors for the two-button masthead / combined
   cards.
@@ -81,8 +87,8 @@ Current commands and last results:
 ```bash
 npm test                                  # vitest: 8 files, 73 tests passed
 ./node_modules/.bin/tsc --noEmit          # clean (npm run lint wrapper unreliable)
-npm run build                             # Ok; JS 69.23 kB (23.31 gzip), CSS 32.97 kB (6.77 gzip)
-npx playwright test                       # 21 passed (webServer builds + previews)
+npm run build                             # Ok; JS 72.02 kB (23.85 gzip), CSS 36.42 kB (7.44 gzip)
+npx playwright test                       # 27 passed (webServer builds + previews)
 /usr/bin/python3 -m pytest tests -q       # 54 passed
 /usr/bin/python3 scripts/check_batch.py <exam_id> ...   # must print OK
 ```
@@ -90,7 +96,10 @@ npx playwright test                       # 21 passed (webServer builds + previe
 - Playwright covers home/course/quiz/results, theme/lang, bookmarks, offline downloads,
   combined scopes, source link, storage failures, axe accessibility on home/quiz/results,
   and mobile/desktop overflow. The app has axe coverage via
-  `e2e/app.spec.ts` / `e2e/edge.spec.ts`.
+  `e2e/app.spec.ts` / `e2e/edge.spec.ts` / `e2e/mobile-quiz.spec.ts`.
+  `e2e/mobile-quiz.spec.ts` covers 360×640 and 393×740/780 fit, no page scroll,
+  Arabic default/toggle, internal long-card scroll, feedback placement, the info
+  dialog, and desktop preference persistence.
 - `npm run build` runs `tsc --noEmit && vite build`; fonts are emitted and listed in the
   generated service-worker precache.
 
